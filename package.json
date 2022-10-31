@@ -1,0 +1,26 @@
+{
+  "name": "rpp-frontend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "sass --style compressed --no-source-map _resources/main.scss:assets/styles/main.css && sergey --exclude=_resources",
+    "start": "node server",
+    "dev": "sergey --watch & sass --watch --style compressed --no-source-map _resources/main.scss:assets/styles/main.css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agusrdelia/rpp-frontend.git"
+  },
+  "author": "Tahiel Pedevilla",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/agusrdelia/rpp-frontend/issues"
+  },
+  "homepage": "https://github.com/agusrdelia/rpp-frontend#readme",
+  "dependencies": {
+    "node-static": "^0.7.11",
+    "sass": "^1.55.0",
+    "sergey": "0.0.13"
+  }
+}
