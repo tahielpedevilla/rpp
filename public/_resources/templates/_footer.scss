@@ -2,145 +2,149 @@
   width: 100%;
   background-color: #232323;
   border-top: 6px solid $color_institucional;
-  color: rgba(255, 255, 255, 0.6);
-  font-family: "Roobert";
-  font-weight: 400;
-}
-
-.footer-details {
-  padding: 18.66px 20px 25px 20px;
-}
-
-.footer-details__wrap-logo-button {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-bottom: 23px;
-}
-
-.footer-details__logo {
-  width: 59px;
-  height: 59px;
-  & > svg {
-    width: 100%;
-    height: 100%;
-  }
-}
-
-.footer-button {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  padding: 1px 12px;
-  gap: 10px;
-  border: 1px solid #ffffff;
-  border-radius: 20px;
-  cursor: pointer;
-  background: none;
-  color: #ffffff;
-}
-
-.footer-button_text {
-  font-family: "Roobert";
+  color: #ffffff99;
+  font-family: $font_primary;
   font-style: normal;
-  font-weight: 500;
-  font-size: 12px;
-  line-height: 27px;
+  font-weight: 400;
+
+  &-details {
+    padding: 18.66px 0px 25px 0px;
+
+    @media (min-width: 768px) {
+      display: flex;
+      gap: 22px;
+      padding: 21px 0px 19px 0px;
+      align-items: center;
+      position: relative;
+    }
+
+    &__wrap-logo-button {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 23px;
+
+      @media (min-width: 768px) {
+        padding-bottom: 0px;
+      }
+    }
+
+    &__logo {
+      width: 59px;
+      height: 59px;
+
+      @media (min-width: 768px) {
+        width: 98px;
+        height: 98px;
+      }
+
+      & > svg {
+        width: 100%;
+        height: 100%;
+      }
+    }
+  }
+
+  &-button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 1px 12px;
+    gap: 10px;
+    border: 1px solid #ffffff;
+    border-radius: 20px;
+    cursor: pointer;
+    background: none;
+    color: #ffffff;
+
+    @media (min-width: 768px) {
+      position: absolute;
+      right: 0px;
+      top: 26px;
+    }
+
+    &__text {
+      font-family: $font_primary;
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 27px;
+    }
+  }
 }
 
 .contact-info {
   display: flex;
   gap: 35px;
   flex-direction: column;
-  font-family: "Roobert";
+  font-family: $font_primary;
   font-weight: 500;
   font-size: 14px;
   line-height: 24px;
-}
 
-.contact-info__institutional {
-  display: inline;
-}
+  @media (min-width: 768px) {
+    gap: 0;
+    width: 60%;
+  }
 
-.contact-info__institutional > .contact-info__title {
-  display: inline;
-}
+  &__institutional {
+    display: inline;
 
-.contact-info__title {
-  font-weight: 700;
+    & > .contact-info__title {
+      display: inline;
+    }
+  }
+
+  &__title {
+    font-weight: 700;
+
+    @media (min-width: 768px) {
+      display: inline;
+    }
+  }
+
+  &__wrap-links {
+    display: inline;
+  }
 }
 
 .footer-link {
   color: inherit;
   text-decoration: none;
-}
 
-.footer-link__separator {
-  padding: 0 3px;
+  &__separator {
+    padding: 0 3px;
+  }
 }
 
 .footer-icons-contact {
   background-color: #171717;
-  padding: 20px 20px 33px 20px;
+  padding: 20px 0px 33px 0px;
   display: flex;
   flex-direction: column;
   gap: 20px;
-}
 
-.footer-icons-contact__text {
-  font-size: 11px;
-  line-height: 15px;
-}
-
-.footer-icons-contact__wrap-icons {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  height: 20px;
-}
-
-@media (min-width: 768px) {
-  .footer-details {
-    display: flex;
-    gap: 22px;
-    padding: 21px 89px 19px 89px;
-    align-items: center;
-    position: relative;
-  }
-
-  .footer-details__wrap-logo-button {
-    padding-bottom: 0px;
-  }
-
-  .footer-details__logo {
-    width: 98px;
-    height: 98px;
-  }
-
-  .footer-button {
-    position: absolute;
-    right: 89px;
-    top: 26px;
-  }
-
-  .contact-info {
-    gap: 0;
-    width: 60%;
-  }
-
-  .contact-info__title {
-    display: inline;
-  }
-
-  .contact-info__wrap-links {
-    display: inline;
-  }
-
-  .footer-icons-contact {
+  @media (min-width: 768px) {
     flex-direction: row;
     gap: 0;
-    padding: 21.5px 89px 22.5px 89px;
+    padding: 21.5px 0px 22.5px 0px;
     align-items: center;
     justify-content: space-between;
+  }
+
+  &--background {
+    background-color: #171717;
+    width: 100%;
+  }
+
+  &__text {
+    font-size: 11px;
+    line-height: 15px;
+  }
+
+  &__wrap-icons {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    height: 20px;
   }
 }
