@@ -1,0 +1,47 @@
+.fotogalerias {
+  border-top: 6px solid #ffe000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 0px 20px 49px 20px;
+  font-family: "Roobert";
+  font-style: normal;
+  padding-top: 10px;
+}
+
+.fotogalerias__title {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 30px;
+  color: #2b2b2b;
+  margin-bottom: 15px;
+  margin-right: auto;
+}
+
+.fotogalerias__image {
+  width: 320px;
+  height: 320px;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.fotogalerias__text-block {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #666666;
+  margin-bottom: 14px;
+}
+
+.fotogalerias__credits {
+  color: #2b2b2b;
+}
+
+.fotogalerias__secondary-title {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  color: #2b2b2b;
+}
