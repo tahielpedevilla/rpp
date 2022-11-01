@@ -1,0 +1,124 @@
+.sub-header {
+  height: 73px;
+  background: #FFFFFF;
+  box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.05);
+  font-family: $font-primary;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  overflow: hidden;
+
+  @media (min-width: 768px) {
+    height: 129px;
+  }
+
+  &__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+
+    &--left {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 13px;
+    }
+
+    &--center {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    &--right {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+  }
+
+  &__button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+
+    &--search,
+    &--menu {
+      width: fit-content;
+      height: auto;
+      background-color: transparent;
+      color: $texto;
+
+      & span {
+        font-size: 15px;
+        font-weight: 700;
+        display: none;
+
+        @media (min-width: 768px) {
+          display: inline;
+        }
+      }
+    }
+
+    &--search {
+      display: none;
+
+      @media (min-width: 768px) {
+        display: flex;
+      }
+    }
+
+    &--radio {
+      color: #FFFFFF;
+      padding: 10px;
+      gap: 5px;
+      background-color: $color_secundario;
+      border-radius: 9999px;
+
+      @media (min-width: 768px) {
+        display: none;
+      }
+    }
+
+    &--lang {
+      gap: 4px;
+      background-color: transparent;
+
+      @media (min-width: 768px) {
+        display: none;
+      }
+    }
+
+    @media (min-width: 767px) {
+      background-color: #2323231A;
+      border-radius: 56px;
+      width: fit-content;
+      height: 45px;
+      padding: 0px 26px 0px 12px;
+      gap: 10px;
+    }
+  }
+
+  &__logo-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    & svg {
+      width: 107px;
+      height: auto;
+
+      @media (min-width: 768px) {
+        width: 207px;
+      }
+    }
+  }
+}
