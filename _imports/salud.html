@@ -1,23 +1,54 @@
 <section class="container">
-  <div>
-    <header>
-      <h1>Salud</h1>
-      <div>
-        <button>1</button>
-        <button>2</button>
-        <button>3</button>
-        <button>4</button>
-        <button>5</button>
-        <button>6</button>
+  <div class="salud">
+    <header class="salud-header">
+      <h2 class="salud-header__title">Salud</h2>
+      <div class="salud-header__wrap-buttons">
+        <button class="salud-header-button">
+          <span class="salud-header-button__text">Nombre Tag</span>
+        </button>
+        <button class="salud-header-button">
+          <span class="salud-header-button__text">Nombre Tag</span>
+        </button>
+        <button class="salud-header-button">
+          <span class="salud-header-button__text">Nombre Tag</span>
+        </button>
+        <button class="salud-header-button">
+          <span class="salud-header-button__text">Nombre Tag</span>
+        </button>
+        <button class="salud-header-button">
+          <span class="salud-header-button__text">Nombre Tag</span>
+        </button>
+        <button class="salud-header-button">
+          <img class="salud-header-button__icon" src="" alt="Icon" />
+          <span class="salud-header-button__text">Nombre Tag</span>
+        </button>
       </div>
     </header>
-    <div>
-      <div>card</div>
-      <div>card</div>
-      <div>card</div>
-      <div>card</div>
-      <div>card</div>
+    <div class="salud-wrap-cards">
+      <sergey-import src="card-primary">
+        <sergey-template name="image">
+          <img src="../assets/images/img-salud-1.png"" alt="Imagen articulo" />
+        </sergey-template>
+
+        <sergey-template name="topic">Lima</sergey-template>
+
+        <sergey-template name="text">
+          Giovanni Ciccia cuenta cómo grabó su dramática escena en 'Al fondo hay
+          sitio'
+        </sergey-template>
+
+        <sergey-template name="author-name"> Nombre y Apellido</sergey-template>
+
+        <sergey-template name="hour">12:23 hs</sergey-template>
+      </sergey-import>
+
+      <div>
+        <div class="card-secondary">card</div>
+        <div class="card-secondary">card</div>
+        <div class="card-secondary">card</div>
+        <div class="card-secondary">card</div>
+        <div class="card-secondary">card</div>
+      </div>
     </div>
-    <sergey-import src="advertising.html" />
   </div>
 </section>

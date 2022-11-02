@@ -1,0 +1,55 @@
+.salud {
+  border-top: 6px solid $color_institucional;
+  font-family: $font_primary;
+
+  &-header {
+    &__title {
+      font-weight: 700;
+      font-size: 28px;
+      line-height: 30px;
+      padding-top: 10px;
+      margin-bottom: 15px;
+    }
+
+    &__wrap-buttons {
+      display: flex;
+      gap: 7px;
+      width: 100%;
+      overflow-y: scroll;
+      scroll-behavior: smooth;
+      padding-bottom: 15px;
+    }
+
+    &-button {
+      border: 1px solid #e0e0e0;
+      height: 30px;
+      background: transparent;
+      border-radius: 100px;
+      display: flex;
+      gap: 7px;
+      align-items: center;
+      padding: 0 16px;
+      cursor: pointer;
+      min-width: max-content;
+
+      &__text {
+        font-family: $font_primary;
+        font-weight: 500;
+        font-size: 13px;
+        line-height: 16px;
+        color: #232323;
+      }
+    }
+  }
+
+  &-wrap-cards {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.card-primary {
+}
+
+.card-secondary {
+}

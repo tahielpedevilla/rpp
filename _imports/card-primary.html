@@ -1,0 +1,26 @@
+<a href="#">
+  <article class="card-primary">
+    <div class="card-primary__image">
+      <sergey-slot name="image" />
+    </div>
+
+    <div class="card-primary__wrap-texts">
+      <p class="card-primary__topic">
+        <sergey-slot name="topic" />
+      </p>
+      <p class="card-primary__text">
+        <sergey-slot name="text" />
+      </p>
+      <div class="card-primary__details">
+        <span>por</span>
+        <span class="card-primary__name">
+          <sergey-slot name="author-name" />
+        </span>
+        <span class="card-primary__point"></span>
+        <span>
+          <sergey-slot name="hour" />
+        </span>
+      </div>
+    </div>
+  </article>
+</a>

@@ -4,10 +4,8 @@
   font-style: normal;
   color: $texto;
 
-  @media (min-width: 768px) {
-  }
-
   &__wrap-content {
+    border-top: 6px solid $color_institucional;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -17,8 +15,6 @@
   }
 
   &__title {
-    border-top: 6px solid $color_institucional;
-    width: 100%;
     padding-top: 10px;
     font-weight: 700;
     font-size: 28px;
