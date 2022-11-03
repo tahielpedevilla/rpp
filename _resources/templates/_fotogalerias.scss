@@ -3,9 +3,9 @@
   font-family: $font_roobert;
   font-style: normal;
   color: $texto;
+  
 
   &__wrap-content {
-    border-top: 6px solid $color_institucional;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -13,17 +13,11 @@
   }
 
   &__title {
-    padding-top: 10px;
-    font-weight: 700;
-    font-size: 28px;
-    line-height: 30px;
     margin-bottom: 15px;
     margin-right: auto;
-
     @media (min-width: 768px) {
       margin-bottom: 20px;
-      font-size: 34px;
-      line-height: 41px;
+
     }
   }
 

@@ -1,10 +1,8 @@
 .salud {
-  border-top: 6px solid $color_institucional;
   font-family: $font_roobert;
   padding-bottom: 30px;
 
   &-header {
-    padding-top: 10px;
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -13,16 +11,12 @@
       flex-direction: row;
       gap: 20px;
       align-items: center;
-      margin-bottom: 20px;
     }
 
-    &__title {
-      font-weight: 700;
-      font-size: 28px;
-      line-height: 30px;
+    &__title{
+
       @media (min-width: 768px) {
-        font-size: 34px;
-        line-height: 41px;
+        padding-bottom: 20px;
       }
     }
 
@@ -35,7 +29,8 @@
       padding-bottom: 15px;
       @media (min-width: 768px) {
         gap: 8px;
-        padding-bottom: 0px;
+        padding-bottom: 20px;
+        padding-top: 10px;
       }
     }
   }
