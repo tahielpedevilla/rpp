@@ -1,0 +1,29 @@
+.container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+}
+
+.title{
+  font-family: $font_roobert;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 30px;
+  color: $texto;
+  padding-top: 10px;
+  @media (min-width: 768px) {
+    font-size: 34px;
+    line-height: 41px;
+  } 
+}
+
+.border-top{
+  border-top: 6px solid $color_institucional;
+}
