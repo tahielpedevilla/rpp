@@ -1,0 +1,46 @@
+<article class="news-card-large">
+  <sergey-slot name="tag" />
+  <h3 class="news-card-large__title">
+    <a href="#" class="news-card-large__link">
+      <sergey-slot name="title" />
+    </a>
+  </h3>
+  <div class="news-card-large__info">
+    <span>por</span>
+    <div class="news-card-large__author">
+      <a href="#" class="news-card-large__author-link">
+        <strong class="news-card-large__author-name">
+          <sergey-slot name="author" />
+        </strong>
+      </a>
+    </div>
+    <span>·</span>
+    <time class="news-card-large__date">
+      <sergey-slot name="date" />
+    </time>
+  </div>
+  <picture class="news-card-large__picture">
+    <a href="#" class="news-card-large__img-link">
+      <span class="news-card-large__picture-placeholder">
+        <img src="<sergey-slot name="image" />" alt="<sergey-slot name="alt-img" />" class="news-card-large__image" />
+      </span>
+    </a>
+  </picture>
+  <p class="news-card-large__pie-de-foto">
+    <sergey-slot name="pie-de-foto" />
+    <span class="news-card-large__pie-de-foto-fuente">
+      <sergey-slot name="pie-de-foto-fuente" />
+    </span>
+  </p>
+  <p class="news-card-large__descripcion">
+    <sergey-slot name="descripcion" />
+  </p>
+  <sergey-import src="news-audio-player">
+    <sergey-template name="status">
+      Escuchar
+    </sergey-template>
+    <sergey-template name="time">
+      0:23
+    </sergey-template>
+  </sergey-import>
+</article>

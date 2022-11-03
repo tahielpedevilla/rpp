@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,14 +9,23 @@
   </head>
 
   <body>
+    <sergey-import src="banner-top">
+      <sergey-template name="mobileRes">
+        320x100
+      </sergey-template>
+      <sergey-template name="desktopRes">
+        970x250
+      </sergey-template>
+    </sergey-import>
     <sergey-import src="header" />
-
-    <sergey-import src="main-borrar" />
-
-    <sergey-import src="salud" />
-
-    <sergey-import src="fotogalerias" />
-
-    <sergey-import src="footer" />
+    <sergey-import src="sub-header" />
+    <main>
+      <sergey-import src="ultimas-noticias" />
+      <sergey-import src="main-borrar" />
+      <sergey-import src="salud" />
+      <sergey-import src="fotogalerias" />
+      <sergey-import src="footer" />
+    </main>
   </body>
+
 </html>
