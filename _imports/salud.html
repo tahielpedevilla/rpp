@@ -3,35 +3,40 @@
     <header class="salud-header">
       <h2 class="salud-header__title">Salud</h2>
       <div class="salud-header__wrap-buttons">
-        <button class="salud-header-button">
-          <span class="salud-header-button__text">Nombre Tag</span>
-        </button>
-        <button class="salud-header-button">
-          <span class="salud-header-button__text">Nombre Tag</span>
-        </button>
-        <button class="salud-header-button">
-          <span class="salud-header-button__text">Nombre Tag</span>
-        </button>
-        <button class="salud-header-button">
-          <span class="salud-header-button__text">Nombre Tag</span>
-        </button>
-        <button class="salud-header-button">
-          <span class="salud-header-button__text">Nombre Tag</span>
-        </button>
-        <button class="salud-header-button">
-          <img class="salud-header-button__icon" src="" alt="Icon" />
-          <span class="salud-header-button__text">Nombre Tag</span>
-        </button>
+        <sergey-import src="button-secondary-gray">
+          <sergey-template name="text">Nombre Tag</sergey-template>
+        </sergey-import>
+        <sergey-import src="button-secondary-gray">
+          <sergey-template name="text">Nombre Tag</sergey-template>
+        </sergey-import>
+        <sergey-import src="button-secondary-gray">
+          <sergey-template name="text">Nombre Tag</sergey-template>
+        </sergey-import>
+        <sergey-import src="button-secondary-gray">
+          <sergey-template name="text">Nombre Tag</sergey-template>
+        </sergey-import>
+        <sergey-import src="button-secondary-gray">
+          <sergey-template name="text">Nombre Tag</sergey-template>
+        </sergey-import>
+        <sergey-import src="button-secondary-gray">
+          <sergey-template name="text">Nombre Tag</sergey-template>
+        </sergey-import>
+        <sergey-import src="button-secondary-gray">
+          <sergey-template name="icon-forward">
+            <sergey-import src="icon-microphone" />
+          </sergey-template>
+          <sergey-template name="text"> Nombre del Podcast</sergey-template>
+        </sergey-import>
       </div>
     </header>
     <div class="salud-wrap-cards">
       <sergey-import src="card-primary">
-        <sergey-template name="image">
-          <img src="../assets/images/img-salud-1.png"" alt="Imagen articulo" />
+        <sergey-template name="src-image">
+          ../assets/images/img-card-1.png
         </sergey-template>
+        <sergey-template name="alt-img">Imagen artículo</sergey-template>
 
-        <sergey-template name="topic">Lima</sergey-template>
-
+        <sergey-template name="topic">Perú</sergey-template>
         <sergey-template name="text">
           Giovanni Ciccia cuenta cómo grabó su dramática escena en 'Al fondo hay
           sitio'
@@ -42,13 +47,60 @@
         <sergey-template name="hour">12:23 hs</sergey-template>
       </sergey-import>
 
-      <div>
-        <div class="card-secondary">card</div>
-        <div class="card-secondary">card</div>
-        <div class="card-secondary">card</div>
-        <div class="card-secondary">card</div>
-        <div class="card-secondary">card</div>
-      </div>
+      <sergey-import src="card-primary-row">
+        <sergey-template name="src-image">
+          ../assets/images/img-card-2.png
+        </sergey-template>
+        <sergey-template name="alt-img">Imagen artículo</sergey-template>
+
+        <sergey-template name="topic">Netflix</sergey-template>
+        <sergey-template name="text">
+          'Riverdale': actor Ryan Grantham es condenado a cadena perpetua por asesinar a su madre
+        </sergey-template>
+
+        <sergey-template name="author-name">
+          Nombre y Apellido</sergey-template
+        >
+
+        <sergey-template name="hour">12:23 hs</sergey-template>
+      </sergey-import>
+
+      <sergey-import src="card-primary-row">
+        <sergey-template name="src-image">
+          ../assets/images/img-card-3.png
+        </sergey-template>
+        <sergey-template name="alt-img">Imagen artículo</sergey-template>
+
+        <sergey-template name="topic">Netflix</sergey-template>
+        <sergey-template name="text">
+          Netflix revela el primer tráiler de 'Enola Holmes 2', protagonizada por Millie Bobby Brown y Henry Cavill
+        </sergey-template>
+
+        <sergey-template name="author-name">
+          Nombre y Apellido</sergey-template
+        >
+
+        <sergey-template name="hour">12:23 hs</sergey-template>
+      </sergey-import>
+
+      <sergey-import src="card-primary-row">
+        <sergey-template name="src-image">
+          ../assets/images/img-card-4.png
+        </sergey-template>
+        <sergey-template name="alt-img">Imagen artículo</sergey-template>
+
+        <sergey-template name="topic">Internacional</sergey-template>
+        <sergey-template name="text">
+          Taylor Swift rechaza actuar en el medio tiempo del Super Bowl 2023, según TMZ
+        </sergey-template>
+
+        <sergey-template name="author-name">
+          Nombre y Apellido</sergey-template
+        >
+
+        <sergey-template name="hour">12:23 hs</sergey-template>
+      </sergey-import>
+      
     </div>
   </div>
 </section>

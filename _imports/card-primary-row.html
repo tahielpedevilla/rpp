@@ -1,0 +1,33 @@
+<a href="#">
+  <!-- DESCOMENTAR <article class="card-primary card-primary--row"> -->
+  <article class="card-primary">
+    <div class="card-primary__container-image-texts">
+      <img src="<sergey-slot name="src-image" />"
+      alt="<sergey-slot name="alt-img"/>"
+      class="card-primary__image <sergey-slot name="class"/>"
+      />
+      <div class="card-primary__wrap-texts">
+        <p class="card-primary__topic">
+          <sergey-slot name="topic" />
+        </p>
+        <p class="card-primary__text">
+          <sergey-slot name="text" />
+        </p>
+        <div class="card-primary__details">
+          <span>por</span>
+          <span class="card-primary__name">
+            Nombre y Apellido
+          </span>
+          <span class="card-primary__point"></span>
+          <span>
+            12:23 hs
+          </span>
+        </div>
+      </div>
+    </div>
+      
+    <div>
+      <sergey-slot name="button">
+    </div>
+  </article>
+</a>

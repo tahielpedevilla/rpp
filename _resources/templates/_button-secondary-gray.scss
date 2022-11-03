@@ -1,0 +1,53 @@
+.button-secondary-gray {
+  border: 1px solid #d5d5d5;
+  height: 30px;
+  background: transparent;
+  border-radius: 100px;
+  display: flex;
+  gap: 7px;
+  padding: 0 15px;
+  cursor: pointer;
+  min-width: max-content;
+  align-items: center;
+
+  &:focus {
+    border: 3px solid #d5d5d5;
+  }
+
+  &:hover,
+  &:active {
+    background: #f1f3f2;
+    border: 1px solid transparent;
+  }
+
+  &__text {
+    font-family: $font_primary;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 16px;
+    color: #232323;
+  }
+}
+
+// clases para el button inactivo
+
+.button-secondary-gray--inactive {
+  cursor: default;
+  &:focus {
+    border: 1px solid #d5d5d5;
+  }
+
+  &:hover,
+  &:active {
+    border: 1px solid #d5d5d5;
+    background: unset;
+  }
+
+  & > .button-secondary-gray__text {
+    color: #afafaf;
+  }
+
+  & > .button-secondary-gray_wrap-svg > svg > path {
+    fill: #afafaf;
+  }
+}
