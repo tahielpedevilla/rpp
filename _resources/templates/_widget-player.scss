@@ -9,6 +9,10 @@
   align-items: center;
   color: #FFFFFF;
 
+  @media (max-width: 768px) {
+    display: none;
+  }
+
   &__image {
     width: 45px;
     height: 45px;
