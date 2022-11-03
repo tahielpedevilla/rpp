@@ -1,0 +1,24 @@
+.banner-mobile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #F1F3F2;
+  padding: 10px 0;
+
+  @media (min-width: 768px) {
+    display: none;
+  }
+
+  &__content {
+    position: relative;
+  }
+
+  &__text-mobile {
+    margin-top: 6px;
+    font-size: 10px;
+    font-weight: 500;
+    color: #666666;
+    font-family: $font_roobert;
+  }
+}
