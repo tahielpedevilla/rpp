@@ -3,8 +3,7 @@
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  background-color: #F1F3F2;
-  padding: 10px 0;
+  height: 100%;
 
   @media (min-width: 768px) {
     display: flex;
@@ -14,7 +13,7 @@
     position: relative;
   }
 
-  &__text-dektop {
+  &__text {
     font-size: 12px;
     color: #000000;
     background-color: #DBDBDB;
