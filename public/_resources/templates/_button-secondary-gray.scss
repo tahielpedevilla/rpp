@@ -7,19 +7,18 @@
   gap: 7px;
   padding: 0 15px;
   cursor: pointer;
-  min-width: max-content;
+  flex-shrink: 0;
   align-items: center;
-
+  
+  &:hover, &:active {
+    background: $background;
+    border: 1px solid $background;
+  }
   &:focus {
     border: 3px solid #d5d5d5;
+    padding: 0 13px;
+    background: transparent;
   }
-
-  &:hover,
-  &:active {
-    background: $background;
-    border: 1px solid transparent;
-  }
-
   &__text {
     font-family: $font_roobert;
     font-weight: 500;
@@ -28,26 +27,22 @@
     color: #232323;
   }
 }
-
-// clases para el button inactivo
-
+// Si el button está inactivo añadirle la clase button-secondary-gray--inactive
 .button-secondary-gray--inactive {
   cursor: default;
   &:focus {
     border: 1px solid #d5d5d5;
   }
-
   &:hover,
   &:active {
     border: 1px solid #d5d5d5;
     background: unset;
   }
-
   & > .button-secondary-gray__text {
     color: #afafaf;
   }
-
-  & > .button-secondary-gray__wrap-svg > svg > path {
+  & > .button-secondary-gray_wrap-svg > svg > path {
     fill: #afafaf;
   }
 }
+

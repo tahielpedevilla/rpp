@@ -3,18 +3,17 @@
   border-radius: 10px;
   min-width: max-content;
   transition: all 0.5s ease-out;
+  overflow: hidden;
   
   &__image{
     width: 140px;
     height: 220px;
     border-radius: 10px;
-
     @media (min-width: 768px) {
       width: 236px;
       height: 371px;
     }
   }
-
   &__wrap-content{
     position: absolute;
     top: 0;
@@ -27,29 +26,27 @@
     background: linear-gradient(180deg, rgba(0, 0, 0, 0) 35.46%, rgba(0, 0, 0, 0.5) 100%), rgba(0, 0, 0, 0.2);
     border-radius: 10px;
     padding: 12px 20px 20px 20px;
-
     @media (min-width: 768px) {
       padding: 20px 27px 33px 27px;
       &:hover{
+        & > .card-historia__wrap-texts {
+          transform: translate(0);
+        }
         & > .card-historia__wrap-texts > .card-historia__button{
-          display: inline;
-          animation-duration: 0.5s;
-          animation-name: bottomToTop;
+          transform: translate(0);
+          opacity: 1;
         }
       }
     }
   }
-
   &__wrap-icon > svg{
     width: 28px;
     height: 28px;
-
     @media (min-width: 768px) {
       width:48px;
       height:48px;
     }
   }
-
   &__wrap-texts {
     width: 100%;
     display: flex;
@@ -58,55 +55,43 @@
     gap: 12px;
     color: #FFFFFF;
     font-family: $font_roobert;
-
+    transform: translate(0%, 45%);
+    transition: all 0.5s;
     @media (min-width: 768px) {
       gap: 15px;
     }
   }
-
   &__especial{
     font-weight: 500;
     font-size: 13px;
     line-height: 16px;
     padding-bottom: 3px;
-    border-bottom: 2px solid #FFE000;
+    border-bottom: 2px solid $color_institucional;
   }
-
   &__title{
     text-align: center;
     font-weight: 700;
     font-size: 14px;
     line-height: 17px;
-
     @media (min-width: 768px) {
       font-size: 22px;
       line-height: 24px;
     }
   }
-
   &__button{
     font-family: $font_roobert;
     border: none;
     width: 79px;
     height: 35px;
-    background: #FFE000;
+    background: $color_institucional;
     border-radius: 20px;
     font-weight: 500;
     font-size: 13px;
     line-height: 16px;
     color: #2B2B2B;
     cursor: pointer;
-    display: none;
-    transition: all 0.5s ease-out;
-  }
-}
-
-
-@keyframes bottomToTop {
-  from {
-    margin-bottom: 0;
-  }
-  to {
-    margin-bottom: 20px;
+    transform: translate(0%, 55%);
+    opacity: 0;
+    transition: all 0.5s;
   }
 }

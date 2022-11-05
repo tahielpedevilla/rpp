@@ -1,6 +1,5 @@
 .fotogalerias {
   margin-bottom: 49px;
-  margin-top: 50px;
   font-family: $font_roobert;
   font-style: normal;
   color: $texto;
@@ -27,6 +26,10 @@
       display: flex;
       gap: 20px;
     }
+  }
+
+  &__wrap-image{
+    
   }
 
   &__image {
