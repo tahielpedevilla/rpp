@@ -1,0 +1,29 @@
+<article class="video-primary">
+  <div class="video-primary__wrap-video-overlay">
+    <video class="video-primary__video" src="<sergey-slot name="video"/>" poster="<sergey-slot name="video-poster"/>"></video>
+    <div class="video-primary__overlay">
+      <div class="video-primary__timer">
+        <sergey-slot name="timer"/>
+      </div>
+      <div class="video-primary__play">
+        <sergey-import src="icon-play"/>
+      </div>
+    </div>
+  </div>
+  <div class="video-primary__data">
+    <p class="video-primary__description"><sergey-slot name="description"/></p>
+    <a href="#" class="video-primary__tag">
+      <sergey-slot name="tag" />
+    </a>
+    <h2 class="video-primary__title">
+      <a href="#">
+        <sergey-slot name="title" />
+      </a>
+    </h2>
+    <p class="video-primary__more-information">
+      <a href="#">
+        <sergey-slot name="more-information" />
+      </a>
+    </p>
+  </div>
+</article>

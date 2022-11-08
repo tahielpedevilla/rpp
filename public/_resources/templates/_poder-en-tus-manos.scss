@@ -7,6 +7,11 @@
 
   &__container{
     position:relative;
+    border-top: solid 6px #232323;
+    @media (min-width: 768px) {
+      border:none;
+      padding-top: 20px;
+    }
   }
 
   &__background-decoration{
@@ -17,7 +22,7 @@
     left: 0;
     right: 0;
     @media (min-width: 768px) {
-      top: -20px
+      top: 0px
     }
   }
 
@@ -25,7 +30,9 @@
     font-family: $font_roobert;
     padding-bottom: 15px;
     position: relative;
-    border-top: solid 6px #232323;
+    @media (min-width: 768px) {
+      border-top: solid 6px #232323;
+    }
   }
 
   &-header {

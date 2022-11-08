@@ -5,22 +5,35 @@
     border-bottom: none;
   }
 
-  &__image {
-    width: 100%;
-    height: 164.65px;
-    background-color: $background;
-    border-radius: 6px;
-    border: none;
+  &__picture-placeholder{
+    height: 0;
+    position: relative;
+    top: 0px;
+    padding-top: 51.5%;
+    overflow: hidden;
     display: block;
-    object-fit: cover;
-    object-position: center;
+    border-radius: 6px;
+    @media (min-width: 768px) {
+      padding-top: 54.6%;
+    }
   }
 
-  &__wrap-texts {
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    @media (min-width: 768px) {
+    }
+  }
+
+  &__data {
     padding: 14px 0 15px 0;
   }
 
-  &__topic {
+  &__tag {
     font-weight: 500;
     font-size: 13px;
     line-height: 16px;
@@ -29,14 +42,15 @@
     display: inline-block;
   }
 
-  &__text {
+  &__title {
     font-weight: 700;
     font-size: 18px;
     line-height: 22px;
     color: $texto;
     padding: 10px 0 15px 0;
   }
-  &__details {
+
+  &__info {
     font-weight: 500;
     font-size: 12px;
     line-height: 14px;
@@ -46,7 +60,7 @@
     justify-content: flex-start;
   }
   
-  &__name {
+  &__author {
     font-weight: 700;
     padding-left: 4px;
     color: $texto;
@@ -58,7 +72,7 @@
     background: #666;
     display: inline-block;
     position: relative;
-    top: 1px;
+    top: -3px;
     margin-right: 7px;
     margin-left: 6.5px;
   }
