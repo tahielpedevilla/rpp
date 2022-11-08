@@ -1,6 +1,13 @@
 .salud {
+  margin-bottom: 30px;
+  @media (min-width: 768px) {
+  margin-bottom: 54px;
+  }
+
+  &-container {
   font-family: $font_roobert;
   padding-bottom: 40px;
+  }
 
   &-header {
     display: flex;

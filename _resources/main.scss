@@ -7,6 +7,7 @@
 @import "base/_variables";
 @import "base/_fonts";
 @import "base/_grid";
+@import "base/_globals";
 
 /*
   Templates
@@ -33,5 +34,13 @@
 @import "templates/historias-card";
 @import "templates/card-news-primary";
 @import "templates/card-news-secondary";
+@import "templates/entretenimiento";
+@import "templates/poder-en-tus-manos";
+@import "templates/thanks-sponsor";
+@import "templates/videos-imperdibles";
+@import "templates/video-primary";
+@import "templates/video-primary-row";
+
+
 
 
