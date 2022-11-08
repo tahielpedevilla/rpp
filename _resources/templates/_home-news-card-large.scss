@@ -1,5 +1,7 @@
 .news-card-large {
   font-family: $font_roobert;
+  border-bottom: 1px solid #CCCCCC;
+  padding-bottom: 15px;
 
   &__title {
     font-weight: 700;
@@ -38,13 +40,13 @@
     color: #666666;
   }
 
-  &__picture {
+  &__figure {
     border-radius: 6px;
     margin-top: 15px;
     overflow: hidden;
   }
 
-  &__picture-placeholder {
+  &__image-placeholder {
     width: 100%;
     padding-top: 56.25%;
     position: relative;

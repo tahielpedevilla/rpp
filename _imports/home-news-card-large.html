@@ -19,13 +19,13 @@
       <sergey-slot name="date" />
     </time>
   </div>
-  <picture class="news-card-large__picture">
-    <a href="#" class="news-card-large__img-link">
-      <span class="news-card-large__picture-placeholder">
+  <figure class="news-card-large__figure">
+    <a href="#" class="news-card-large__image-link">
+      <span class="news-card-large__image-placeholder">
         <img src="<sergey-slot name="image" />" alt="<sergey-slot name="alt-img" />" class="news-card-large__image" />
       </span>
     </a>
-  </picture>
+  </figure>
   <p class="news-card-large__pie-de-foto">
     <sergey-slot name="pie-de-foto" />
     <span class="news-card-large__pie-de-foto-fuente">
@@ -35,12 +35,5 @@
   <p class="news-card-large__descripcion">
     <sergey-slot name="descripcion" />
   </p>
-  <sergey-import src="news-audio-player">
-    <sergey-template name="status">
-      Escuchar
-    </sergey-template>
-    <sergey-template name="time">
-      0:23
-    </sergey-template>
-  </sergey-import>
+  <sergey-slot name="player" />
 </article>

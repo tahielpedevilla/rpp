@@ -7,7 +7,6 @@
   align-items: center;
   justify-content: space-between;
   flex-direction: row;
-  overflow: hidden;
 
   @media (min-width: 768px) {
     height: 129px;
@@ -117,7 +116,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    height: 73px;
     overflow: hidden;
+
+    @media (min-width: 768px) {
+      height: 129px;
+    }
 
     & svg {
       width: 107px;

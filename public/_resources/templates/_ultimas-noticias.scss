@@ -1,5 +1,9 @@
 .ultimas-noticias {
   padding-top: 27px;
+
+  & .banner-mobile:first-of-type {
+    padding: 20px 0;
+  }
 }
 
 .news-tag {

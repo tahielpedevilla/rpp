@@ -1,5 +1,6 @@
 .card-primary {
   border-bottom: 1px solid #ccc;
+
   @media (min-width: 768px) {
     width: 100%;
     border-bottom: none;
@@ -36,6 +37,7 @@
     color: $texto;
     padding: 10px 0 15px 0;
   }
+
   &__details {
     font-weight: 500;
     font-size: 12px;
@@ -45,13 +47,13 @@
     align-items: center;
     justify-content: flex-start;
   }
-  
+
   &__name {
     font-weight: 700;
     padding-left: 4px;
     color: $texto;
   }
-  
+
   &__point {
     width: 1.5px;
     height: 1.5px;
@@ -63,7 +65,3 @@
     margin-left: 6.5px;
   }
 }
-
-
-
-

@@ -1,10 +1,10 @@
-<div class="widget-player widget-player--open">
+<div class="widget-player widget-player--closed">
   <div class="widget-player__content">
     <div class="widget-player__content--left">
       <img class="widget-player__image" src="/assets/img/la-rotativa-del-aire-mediodia.png" alt="Poster">
       <div class="widget-player__info">
         <div class="widget-player__status">
-          <sergey-import src="status-player-icon.html" />
+          <sergey-import src="widget-pause-icon" />
           <span>Estás escuchando</span>
         </div>
         <div class="widget-player__title">
@@ -30,7 +30,59 @@
       <span class="widget-player__progress-time--total">13:00</span>
     </div>
   </div>
-  <button class="widget-player__toggle-button">
+  <div class="widget-player-dropdown">
+    <div class="widget-player-dropdown__controls">
+      <button class="widget-player-dropdown__controls--back">
+        <sergey-import src="widget-back-icon" />
+        <span>20”</span>
+      </button>
+      <button class="widget-player-dropdown__controls--play">
+        <sergey-import src="widget-play-icon" />
+      </button>
+      <button class="widget-player-dropdown__controls--advance">
+        <sergey-import src="widget-advance-icon" />
+        <span>20”</span>
+      </button>
+    </div>
+    <div class="widget-player-dropdown-accordion">
+      <div class="widget-player-dropdown-accordion__item">
+        <div class="widget-player-dropdown-accordion__item--left">
+          <svg width="21" height="16" viewBox="0 0 21 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M4.3445 0.926099C4.43748 1.01897 4.51124 1.12926 4.56156 1.25066C4.61188 1.37206 4.63779 1.50218 4.63779 1.6336C4.63779 1.76501 4.61188 1.89514 4.56156 2.01654C4.51124 2.13794 4.43748 2.24823 4.3445 2.3411C2.84394 3.84191 2.00095 5.87731 2.00095 7.9996C2.00095 10.1219 2.84394 12.1573 4.3445 13.6581C4.43734 13.751 4.51098 13.8613 4.5612 13.9827C4.61142 14.104 4.63725 14.2341 4.6372 14.3655C4.63716 14.4968 4.61124 14.6269 4.56093 14.7482C4.51062 14.8695 4.43691 14.9798 4.344 15.0726C4.25109 15.1654 4.1408 15.2391 4.01943 15.2893C3.89807 15.3395 3.76799 15.3653 3.63665 15.3653C3.5053 15.3653 3.37524 15.3393 3.25391 15.289C3.13258 15.2387 3.02234 15.165 2.9295 15.0721C-0.9765 11.1661 -0.9765 4.8321 2.9295 0.926099C3.02237 0.833123 3.13266 0.759364 3.25406 0.709039C3.37546 0.658715 3.50558 0.632812 3.637 0.632812C3.76842 0.632812 3.89854 0.658715 4.01994 0.709039C4.14134 0.759364 4.25163 0.833123 4.3445 0.926099V0.926099ZM17.0755 0.926099C20.9815 4.8331 20.9815 11.1661 17.0755 15.0721C16.8869 15.2543 16.6343 15.3551 16.3721 15.3528C16.1099 15.3505 15.8591 15.2453 15.6737 15.0599C15.4883 14.8745 15.3831 14.6237 15.3808 14.3615C15.3785 14.0993 15.4793 13.8467 15.6615 13.6581C17.1621 12.1573 18.005 10.1219 18.005 7.9996C18.005 5.87731 17.1621 3.84191 15.6615 2.3411C15.4739 2.15359 15.3684 1.89922 15.3683 1.63395C15.3682 1.36868 15.4735 1.11424 15.661 0.926599C15.8485 0.738958 16.1029 0.63349 16.3681 0.633397C16.6334 0.633303 16.8879 0.738591 17.0755 0.926099V0.926099ZM7.3115 3.8001C7.49897 3.98763 7.60429 4.24193 7.60429 4.5071C7.60429 4.77226 7.49897 5.02657 7.3115 5.2141C6.94745 5.57811 6.65867 6.01027 6.46165 6.48589C6.26462 6.96151 6.16322 7.47128 6.16322 7.9861C6.16322 8.50091 6.26462 9.01069 6.46165 9.48631C6.65867 9.96193 6.94745 10.3941 7.3115 10.7581C7.40701 10.8503 7.48319 10.9607 7.5356 11.0827C7.58801 11.2047 7.6156 11.3359 7.61675 11.4687C7.6179 11.6015 7.5926 11.7332 7.54232 11.8561C7.49204 11.9789 7.41779 12.0906 7.3239 12.1845C7.23 12.2784 7.11835 12.3526 6.99545 12.4029C6.87256 12.4532 6.74088 12.4785 6.6081 12.4773C6.47532 12.4762 6.3441 12.4486 6.2221 12.3962C6.10009 12.3438 5.98975 12.2676 5.8975 12.1721C4.78733 11.0619 4.16364 9.55615 4.16364 7.9861C4.16364 6.41605 4.78733 4.91031 5.8975 3.8001C6.08503 3.61263 6.33934 3.50731 6.6045 3.50731C6.86966 3.50731 7.12397 3.61263 7.3115 3.8001V3.8001ZM14.2705 3.8001C15.3807 4.91031 16.0044 6.41605 16.0044 7.9861C16.0044 9.55615 15.3807 11.0619 14.2705 12.1721C14.1777 12.265 14.0674 12.3387 13.9461 12.389C13.8248 12.4393 13.6947 12.4653 13.5634 12.4653C13.432 12.4653 13.3019 12.4395 13.1806 12.3893C13.0592 12.3391 12.9489 12.2654 12.856 12.1726C12.7631 12.0798 12.6894 11.9695 12.6391 11.8482C12.5888 11.7269 12.5628 11.5968 12.5628 11.4655C12.5628 11.3341 12.5886 11.204 12.6388 11.0827C12.689 10.9613 12.7627 10.851 12.8555 10.7581C13.2195 10.3941 13.5083 9.96193 13.7054 9.48631C13.9024 9.01069 14.0038 8.50091 14.0038 7.9861C14.0038 7.47128 13.9024 6.96151 13.7054 6.48589C13.5083 6.01027 13.2195 5.57811 12.8555 5.2141C12.668 5.02646 12.5627 4.77202 12.5628 4.50675C12.5629 4.24148 12.6684 3.98711 12.856 3.7996C13.0436 3.61209 13.2981 3.5068 13.5634 3.5069C13.8286 3.50699 14.083 3.61246 14.2705 3.8001V3.8001ZM10.0835 6.5701C10.2805 6.5701 10.4755 6.6089 10.6575 6.68428C10.8395 6.75966 11.0049 6.87015 11.1442 7.00944C11.2834 7.14873 11.3939 7.31409 11.4693 7.49607C11.5447 7.67806 11.5835 7.87312 11.5835 8.0701C11.5835 8.26708 11.5447 8.46214 11.4693 8.64412C11.3939 8.82611 11.2834 8.99147 11.1442 9.13076C11.0049 9.27005 10.8395 9.38054 10.6575 9.45592C10.4755 9.5313 10.2805 9.5701 10.0835 9.5701C9.68568 9.5701 9.30414 9.41206 9.02284 9.13076C8.74153 8.84945 8.5835 8.46792 8.5835 8.0701C8.5835 7.67227 8.74153 7.29074 9.02284 7.00944C9.30414 6.72813 9.68568 6.5701 10.0835 6.5701V6.5701Z"
+              fill="white" />
+          </svg>
+          <span class="widget-player-dropdown-accordion__text">Radio en Vivo</span>
+        </div>
+        <div class="widget-player-dropdown-accordion__item--right">
+          <svg width="17" height="10" viewBox="0 0 17 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8.66667 10L17 1.66667L15.3333 0L8.66667 6.66667L2 0L0.333332 1.66667L8.66667 10Z" fill="white" />
+          </svg>
+        </div>
+      </div>
+      <div class="widget-player-dropdown-accordion__item">
+        <div class="widget-player-dropdown-accordion__item--left">
+          <span class="widget-player-dropdown-accordion__text">El gran resumen de la hora</span>
+        </div>
+        <div class="widget-player-dropdown-accordion__item--right">
+          <svg width="17" height="10" viewBox="0 0 17 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8.66667 10L17 1.66667L15.3333 0L8.66667 6.66667L2 0L0.333332 1.66667L8.66667 10Z" fill="white" />
+          </svg>
+        </div>
+      </div>
+      <div class="widget-player-dropdown-accordion__item">
+        <div class="widget-player-dropdown-accordion__item--left">
+          <span class="widget-player-dropdown-accordion__text">Podcast RPP</span>
+        </div>
+        <div class="widget-player-dropdown-accordion__item--right">
+          <svg width="17" height="10" viewBox="0 0 17 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8.66667 10L17 1.66667L15.3333 0L8.66667 6.66667L2 0L0.333332 1.66667L8.66667 10Z" fill="white" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+  <button class="widget-player__toggle-button" onclick="toggleWidgetDropdown()">
     <sergey-import src="arrow-down-icon" />
   </button>
 </div>

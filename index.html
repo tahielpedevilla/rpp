@@ -22,11 +22,17 @@
     <main>
       <sergey-import src="ultimas-noticias" />
       <sergey-import src="main-borrar" />
-      <sergey-import src="historias"/>
+      <sergey-import src="historias" />
       <sergey-import src="salud" />
       <sergey-import src="fotogalerias" />
-      <sergey-import src="footer" />
     </main>
+    <sergey-import src="footer" />
+    <script>
+      function toggleWidgetDropdown() {
+        document.querySelector(".widget-player").classList.toggle("widget-player--closed")
+        document.querySelector(".widget-player").classList.toggle("widget-player--open");
+      }
+    </script>
   </body>
 
 </html>
