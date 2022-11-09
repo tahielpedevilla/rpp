@@ -1,0 +1,68 @@
+.salud {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  
+  &__separator{
+    max-width: 1300px;
+    margin: 0 20px;
+  }
+
+  &-container {
+  font-family: $font_roobert;
+  padding-bottom: 40px;
+  }
+
+  &-header {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 20px;
+
+    @media (min-width: 768px) {
+      flex-direction: row;
+      gap: 20px;
+      align-items: center;
+    }
+
+    &__title{
+
+      @media (min-width: 768px) {
+        padding-bottom: 20px;
+      }
+    }
+
+    &__wrap-buttons {
+      display: flex;
+      gap: 7px;
+      width: 100%;
+      overflow: scroll;
+      padding-bottom: 15px;
+      padding-right: 20px;
+      @media (min-width: 768px) {
+        gap: 8px;
+        padding-bottom: 20px;
+        padding-top: 10px;
+      }
+    }
+  }
+
+  &-wrap-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    @media (min-width: 768px) {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap:20px;
+    }
+  }
+
+  &__banners{
+    margin-bottom: 30px;
+    @media (min-width: 768px) {
+    margin-bottom: 54px;
+    }
+  }
+}

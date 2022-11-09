@@ -1,0 +1,48 @@
+.podcast-small-child{
+  width: 221px;
+  height: 86px;
+  background: #FFFFFF;
+  border-radius: 6px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-shrink: 0;
+  @media (min-width: 768px) {
+    width: 241px;
+  }
+
+
+
+  &__link{
+  }
+
+  &__picture-placeholder{
+    height: 0;
+    position: relative;
+    padding-top: 100%;
+    overflow: hidden;
+    display: block;
+    border-radius: 6px;
+    width: 70px;
+  }
+
+  &__image{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  &__title{
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 17px;
+    color: $texto;
+  }
+}
+

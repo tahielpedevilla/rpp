@@ -75,23 +75,6 @@
     }
   }
 
-  &__button{
-    border: none;
-    padding: 9px 22px;
-    background: #2057A0;
-    border-radius: 20px;
-    font-weight: 700;
-    font-size: 13px;
-    line-height: 16px;
-    color: #FFFFFF;
-    cursor: pointer;
-    @media (min-width: 768px) {
-      padding: 9px 26px;
-      align-items: center;
-    }
-
-  }
-
   &__wrap-podcasts{
     display: flex;
     gap: 8px;

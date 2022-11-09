@@ -46,6 +46,11 @@
   &__button-yelow > .button-secondary-gray {
     background-color: $color_institucional;
     border: none;
+    padding: 0 15px;
+
+    & > .button-secondary-gray__wrap-svg-before{
+      margin-right: 10px;
+    }
 
     &:hover, &:active {
       background: $color_institucional;

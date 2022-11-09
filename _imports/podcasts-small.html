@@ -10,7 +10,9 @@
         </div>
         <p class="podcasts-small__text"><sergey-slot name="text"/></p>
       </div>
-      <button class="podcasts-small__button">Ingresar</button>
+      <sergey-import src="button-primary-blue">
+        <sergey-template name="text">Ingresar</sergey-template>
+      </sergey-import>
     </div>
     <div class="podcasts-small__wrap-podcasts">
       <sergey-import src="podcast-small-child">
