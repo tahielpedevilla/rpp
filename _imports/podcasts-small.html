@@ -1,0 +1,50 @@
+<section class="podcasts-small container">
+  <div class="podcasts-small__container">
+    <div class="podcasts-small__wrap-texts-and-button">
+      <div class="podcasts-small__wrap-texts">
+        <div class="podcasts-small__icon-and-title">
+          <span class="podcasts-small__icon">
+            <sergey-import src="icon-microphone"/>
+          </span>
+          <h3 class="podcasts-small__title"><sergey-slot name="title"/></h3>
+        </div>
+        <p class="podcasts-small__text"><sergey-slot name="text"/></p>
+      </div>
+      <button class="podcasts-small__button">Ingresar</button>
+    </div>
+    <div class="podcasts-small__wrap-podcasts">
+      <sergey-import src="podcast-small-child">
+        <sergey-template name="image">/assets/img/podcast-small-1.png</sergey-template>
+        <sergey-template name="alt">Imagen Artículo</sergey-template>
+        <sergey-template name="title">Especiales Fútbol Como Cancha (FCC)</sergey-template>
+      </sergey-import>
+      <sergey-import src="podcast-small-child">
+        <sergey-template name="image">/assets/img/podcast-small-2.png</sergey-template>
+        <sergey-template name="alt">Imagen Artículo</sergey-template>
+        <sergey-template name="title">Especiales Fútbol Como Cancha (FCC)</sergey-template>
+      </sergey-import>
+      <sergey-import src="podcast-small-child">
+        <sergey-template name="image">/assets/img/podcast-small-3.png</sergey-template>
+        <sergey-template name="alt">Imagen Artículo</sergey-template>
+        <sergey-template name="title">Especiales Fútbol Como Cancha (FCC)</sergey-template>
+      </sergey-import>
+
+      <div class="podcasts-small--last-child-desktop">
+        <sergey-import src="podcast-small-child">
+          <sergey-template name="image">/assets/img/podcast-small-4.png</sergey-template>
+          <sergey-template name="alt">Imagen Artículo</sergey-template>
+          <sergey-template name="title">Especiales Fútbol Como Cancha (FCC)</sergey-template>
+        </sergey-import>
+      </div>
+      
+    </div>
+    <div class="navigation-arrows">
+      <button class="navigation-arrows__prev">
+        <sergey-import src="icon-arrow-prev"/>
+      </button>
+      <button class="navigation-arrows__next">
+        <sergey-import src="icon-arrow-next"/>
+      </button>
+    </div>
+  </div>
+</section>

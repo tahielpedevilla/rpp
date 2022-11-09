@@ -1,5 +1,6 @@
-<section class="salud container">
-  <div class="salud-container border-top">
+<section class="salud">
+  <div class="border-top salud__separator"></div>
+  <div class="salud-container">
     <header class="salud-header">
       <h2 class="salud-header__title title">Salud</h2>
       <div class="salud-header__wrap-buttons">
@@ -22,14 +23,14 @@
           <sergey-template name="text">Nombre Tag</sergey-template>
         </sergey-import>
         <sergey-import src="button-secondary-gray">
-          <sergey-template name="icon-forward">
+          <sergey-template name="icon-before">
             <sergey-import src="icon-microphone" />
           </sergey-template>
           <sergey-template name="text"> Nombre del Podcast</sergey-template>
         </sergey-import>
       </div>
     </header>
-    <div class="salud-wrap-cards">
+    <div class="salud-wrap-cards  container">
       <sergey-import src="card-primary">
         <sergey-template name="image">
           ../assets/img/card-1.png
@@ -81,7 +82,7 @@
       </sergey-import>   
     </div>
   </div>
-  <div>
+  <div class="salud__banners container">
     <sergey-import src="banner-mobile">
       <sergey-template name="mobileRes">320x600</sergey-template>
     </sergey-import>

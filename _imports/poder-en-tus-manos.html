@@ -1,6 +1,6 @@
-<div class="poder-en-tus-manos__container">
-  <section class="poder-en-tus-manos container">
-    <div class="poder-en-tus-manos__background-decoration"></div>
+<section class="poder-en-tus-manos__container">
+  <div class="poder-en-tus-manos__background-decoration"></div>
+  <div class="poder-en-tus-manos">
     <div class="poder-en-tus-manos__wrap">
       <header class="poder-en-tus-manos-header">
         <div class="poder-en-tus-manos-header__container">
@@ -21,10 +21,10 @@
               <sergey-template name="text">Nombre Tag</sergey-template>
             </sergey-import>
             <sergey-import src="button-secondary-gray">
-              <sergey-template name="icon-forward">
+              <sergey-template name="icon-before">
                 <sergey-import src="icon-microphone" />
               </sergey-template>
-              <sergey-template name="text"> Nombre del Podcast</sergey-template>
+              <sergey-template name="text">Nombre del Podcast</sergey-template>
             </sergey-import>
           </div>
         </div>
@@ -32,7 +32,7 @@
           <sergey-template name="sponsored">Patrocinado</sergey-template>  
         </sergey-import>
       </header>
-      <div class="poder-en-tus-manos-wrap-cards">
+      <div class="poder-en-tus-manos-wrap-cards container">
         <sergey-import src="card-primary">
           <sergey-template name="image">
             ../assets/img/card-5.png
@@ -77,5 +77,5 @@
     <sergey-import src="banner-mobile">
       <sergey-template name="mobileRes">300x250</sergey-template>
     </sergey-import>
-  </section>
-</div>
+  </div>
+</section>
