@@ -1,0 +1,112 @@
+.informative-alert{
+  font-family: $font_roobert;
+  background: #DB0000;
+  color: #FFFFFF;
+
+  &__container{
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    @media (min-width: 768px) {
+      gap: 20px;
+    }
+  } 
+
+  &__wrap-content{
+    width: 100%;
+    @media (min-width: 768px) {
+      display: flex;
+      align-items: center;
+      position: relative;
+      gap: 12px;
+      padding-right: 30px;
+    }
+  }
+
+  &__wrap-button-and-icons{
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    @media (min-width: 768px) {
+      margin-bottom: 0px;
+      flex-shrink: 0;
+    }
+  }
+
+  &__button > .button-primary-black{
+    font-size: 11px;
+    line-height: 13px;
+    padding: 7px 10px;
+    align-items: flex-start;
+    cursor: default;
+    @media (min-width: 768px) {
+      padding: 7px 16px;
+      font-size: 15px;
+      line-height: 18px;
+      align-items: flex-end;
+    }
+
+    &:hover, &:active{
+       background: #232323;
+      color: #FFFFFF;
+  
+      & > .button-primary-black__wrap-svg-before > svg > path {
+        fill: #FFFFFF;
+      }
+    }  
+  
+    &:focus{
+      background: #232323;
+      color: #FFFFFF;
+      & > .button-primary-black__wrap-svg-before > svg > path {
+        fill: #FFFFFF;
+      }
+    }
+
+    & > .button-primary-black__wrap-svg-before{
+      width: 15px;
+      height: 11px;
+      margin-right: 6px;
+      @media (min-width: 768px) {
+        width: 22px;
+        height: 16px;
+      }
+    }
+  }
+
+  &__icon-close{
+    background: none;
+    border: none;
+    cursor: pointer;
+    @media (min-width: 768px) {
+      position: absolute;
+      right: 0;
+    }
+
+      & > svg {
+      width: 13px;
+      height: 13px;
+      @media (min-width: 768px) {
+        width: 16px;
+        height: 16px;
+      }
+
+      & > path {
+        fill: #FFFFFF;
+      }
+    }
+  }
+
+  &__title{
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 17px;
+    @media (min-width: 768px) {
+      font-size: 20px;
+      line-height: 22px;
+    }
+  }
+}
+

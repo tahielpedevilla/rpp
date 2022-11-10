@@ -4,32 +4,49 @@
   background: transparent;
   border-radius: 100px;
   display: flex;
-  gap: 7px;
   padding: 0 15px;
   cursor: pointer;
   flex-shrink: 0;
   align-items: center;
+  font-family: $font_roobert;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 16px;
+  color: #232323;
   
   &:hover, &:active {
     background: $background;
     border: 1px solid $background;
   }
+
   &:focus {
     border: 3px solid #d5d5d5;
     padding: 0 13px;
     background: transparent;
   }
-  &__text {
-    font-family: $font_roobert;
-    font-weight: 500;
-    font-size: 13px;
-    line-height: 16px;
-    color: #232323;
+
+  & > &__wrap-svg-before > svg {
+    margin-right: 10px;
+    & > path{
+      fill: #232323;
+    }
+  }
+
+  & > &__wrap-svg-after > svg {
+    margin-left: 10px;
+    & > path{
+      fill: #232323;
+    }
+  }
+  & > &__text{
+    flex-shrink: 0;
   }
 }
 // Si el button está inactivo añadirle la clase button-secondary-gray--inactive
 .button-secondary-gray--inactive {
   cursor: default;
+  color: #AFAFAF;
+
   &:focus {
     border: 1px solid #d5d5d5;
   }
@@ -38,11 +55,13 @@
     border: 1px solid #d5d5d5;
     background: unset;
   }
-  & > .button-secondary-gray__text {
-    color: #afafaf;
+
+  & > .button-secondary-gray__wrap-svg-before > svg > path{
+    fill:#AFAFAF;
   }
-  & > .button-secondary-gray_wrap-svg > svg > path {
-    fill: #afafaf;
+
+  & > .button-secondary-gray__wrap-svg-after > svg > path{
+      fill:#AFAFAF;
   }
 }
 
