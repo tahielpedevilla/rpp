@@ -36,8 +36,7 @@
     right: 0;
     bottom: 0;
     background-color: #CCCCCC;
-    -webkit-transition: .4s;
-    transition: .4s;
+    transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
     border-radius: 34px;
 
     &:before {
@@ -48,8 +47,7 @@
       left: 4px;
       bottom: 3.5px;
       background-color: #FFFFFF;
-      -webkit-transition: .4s;
-      transition: .4s;
+      transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
       border-radius: 9999px;
     }
   }
