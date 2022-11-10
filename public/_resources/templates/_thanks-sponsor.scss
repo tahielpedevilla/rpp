@@ -1,7 +1,7 @@
-.thanks-sponsor{
+.thanks-sponsor {
   padding-top: 10px;
   display: flex;
-  flex-direction:column;
+  flex-direction: column;
   gap: 11px;
 
   @media (min-width: 768px) {
@@ -11,14 +11,14 @@
     padding-top: 0;
   }
 
-  &__text{
+  &__text {
     font-weight: 500;
     font-size: 12px;
     line-height: 14px;
     color: #707070;
   }
 
-  &__sponsor{
+  &__sponsor {
     background: #E7E7E7;
     font-weight: 400;
     font-size: 11px;

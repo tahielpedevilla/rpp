@@ -1,13 +1,13 @@
-.entretenimiento{
+.entretenimiento {
   margin-bottom: 30px;
 
   @media (min-width: 768px) {
-  margin-bottom: 54px;
+    margin-bottom: 54px;
   }
 
-  &-container{
-  font-family: $font_roobert;
-  padding-bottom: 30px;
+  &-container {
+    font-family: $font_roobert;
+    padding-bottom: 30px;
   }
 
   &-header {
@@ -21,7 +21,7 @@
       align-items: center;
     }
 
-    &__title{
+    &__title {
       padding-bottom: 15px;
 
       @media (min-width: 768px) {
@@ -38,7 +38,7 @@
     @media (min-width: 768px) {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap:20px;
+      gap: 20px;
     }
   }
 }

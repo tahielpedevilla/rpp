@@ -1,9 +1,9 @@
-.podcast{
+.podcast {
   font-family: $font_roobert;
   width: 140px;
   flex-shrink: 0;
 
-  &__picture-placeholder{
+  &__picture-placeholder {
     height: 0;
     position: relative;
     top: 5px;
@@ -13,7 +13,7 @@
     border-radius: 6px;
   }
 
-  &__image{
+  &__image {
     width: 140px;
     height: 140px;
     object-fit: cover;
@@ -22,11 +22,12 @@
     left: 0;
   }
 
-  &__data{
+  &__data {
     margin-top: 20px;
-    
+
   }
-  &__tag{
+
+  &__tag {
     font-weight: 500;
     font-size: 13px;
     line-height: 16px;
@@ -36,7 +37,7 @@
     margin-bottom: 12px;
   }
 
-  &__title{
+  &__title {
     font-weight: 700;
     font-size: 14px;
     line-height: 17px;
@@ -44,7 +45,7 @@
     margin-bottom: 15px;
   }
 
-  &__episode{
+  &__episode {
     font-weight: 500;
     font-size: 12px;
     line-height: 14px;

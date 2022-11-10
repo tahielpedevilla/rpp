@@ -4,24 +4,26 @@
   max-width: 1300px;
   margin: 0 auto;
 
-  &__container{
-    position:relative;
+  &__container {
+    position: relative;
     border-top: solid 6px #232323;
     margin-bottom: 31px;
+
     @media (min-width: 768px) {
-      border:none;
+      border: none;
       padding-top: 20px;
       margin-bottom: 54px;
     }
   }
 
-  &__background-decoration{
+  &__background-decoration {
     background-color: $color_institucional;
     width: 100%;
     height: 241px;
     position: absolute;
     left: 0;
     right: 0;
+
     @media (min-width: 768px) {
       top: 0px
     }
@@ -42,13 +44,15 @@
       border-top: solid 6px #232323;
     }
 
-    & > .thanks-sponsor{
-      display:none;
+    &>.thanks-sponsor {
+      display: none;
+
       @media (min-width: 768px) {
         display: flex;
       }
     }
-    &__container{
+
+    &__container {
       display: flex;
       flex-direction: column;
       gap: 15px;
@@ -60,24 +64,25 @@
       }
     }
 
-    &__title-and-sponsor{
+    &__title-and-sponsor {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 18px;
       padding: 0 20px;
+
       @media (min-width: 768px) {
         padding: 0;
       }
 
-      & > .thanks-sponsor{
+      &>.thanks-sponsor {
         @media (min-width: 768px) {
-          display:none;
+          display: none;
         }
       }
     }
 
-    &__title{
+    &__title {
       @media (min-width: 768px) {
         padding-bottom: 20px;
       }
@@ -89,6 +94,7 @@
       width: 100%;
       overflow: scroll;
       padding: 0 20px 15px 20px;
+
       @media (min-width: 768px) {
         gap: 8px;
         padding-top: 15px;
@@ -96,10 +102,11 @@
         padding-right: 0;
       }
 
-      & > .button-secondary-gray{
+      &>.button-secondary-gray {
         border: 1px solid #2323234d;
 
-        &:hover, &:active {
+        &:hover,
+        &:active {
           background: unset;
           border: 1px solid unset;
         }
@@ -117,13 +124,14 @@
     display: flex;
     flex-direction: column;
     gap: 14px;
+
     @media (min-width: 768px) {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap:20px;
+      gap: 20px;
     }
 
-    & > .banner-desktop{
+    &>.banner-desktop {
       justify-content: flex-start;
     }
   }

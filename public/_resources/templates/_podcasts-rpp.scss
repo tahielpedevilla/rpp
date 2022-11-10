@@ -4,7 +4,7 @@
   max-width: 1300px;
   margin: 0 auto;
 
-  &__separator{
+  &__separator {
     max-width: 1300px;
     margin: 0 20px;
   }
@@ -14,6 +14,7 @@
     display: flex;
     flex-direction: column;
     gap: 15px;
+
     @media (min-width: 768px) {
       flex-direction: row;
       gap: 20px;
@@ -22,8 +23,9 @@
     }
   }
 
-  &__title{
+  &__title {
     white-space: nowrap;
+
     @media (min-width: 768px) {
       padding-top: 20px;
       padding-bottom: 15px;
@@ -37,22 +39,24 @@
     overflow: scroll;
     padding-bottom: 15px;
     padding-right: 20px;
+
     @media (min-width: 768px) {
       gap: 8px;
       padding-top: 20px;
     }
   }
 
-  &__button-yelow > .button-secondary-gray {
+  &__button-yelow>.button-secondary-gray {
     background-color: $color_institucional;
     border: none;
     padding: 0 15px;
 
-    & > .button-secondary-gray__wrap-svg-before{
+    &>.button-secondary-gray__wrap-svg-before {
       margin-right: 10px;
     }
 
-    &:hover, &:active {
+    &:hover,
+    &:active {
       background: $color_institucional;
       border: none;
     }
@@ -62,7 +66,7 @@
       padding: 0 15px;
     }
 
-    & > .button-secondary-gray__wrap-svg-before {
+    &>.button-secondary-gray__wrap-svg-before {
       width: 12px;
       height: 17px;
     }
@@ -70,22 +74,24 @@
 
 
 
-  &__wrap-podcasts{
+  &__wrap-podcasts {
     display: flex;
     gap: 20px;
     width: 100%;
     overflow: scroll;
     padding: 0 20px 20px 20px;
+
     @media (min-width: 768px) {
       padding-bottom: 30px;
     }
   }
 
-  &__download{
+  &__download {
     display: flex;
     flex-direction: column;
     gap: 8px;
     margin-bottom: 30px;
+
     @media (min-width: 768px) {
       margin-bottom: 51px;
       flex-direction: row;
@@ -95,19 +101,19 @@
     }
   }
 
-  &__download-text{
+  &__download-text {
     font-weight: 500;
     font-size: 12px;
     line-height: 14px;
     color: #666666;
   }
 
-  &__wrap-icons{
+  &__wrap-icons {
     display: flex;
     gap: 11px;
   }
 
-  &__download-icon{
+  &__download-icon {
     width: 82px;
     height: 26px;
   }

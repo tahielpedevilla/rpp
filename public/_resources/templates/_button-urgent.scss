@@ -1,4 +1,4 @@
-.button-urgent{
+.button-urgent {
   font-family: $font_roobert;
   font-weight: 700;
   font-size: 15px;
@@ -14,22 +14,24 @@
   cursor: pointer;
 
 
-  & > &__wrap-svg-before > svg {
+  &>&__wrap-svg-before>svg {
     margin-right: 6px;
-    & > path{
+
+    &>path {
       fill: #FFFFFF;
     }
   }
-  
-  & > &__wrap-svg-after > svg {
+
+  &>&__wrap-svg-after>svg {
     margin-left: 6px;
-    & > path{
+
+    &>path {
       fill: #FFFFFF;
     }
-    
+
   }
-  
-  & > &__text{
+
+  &>&__text {
     flex-shrink: 0;
   }
 }

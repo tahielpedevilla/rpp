@@ -1,10 +1,10 @@
-.button-secondary-yelow{
+.button-secondary-yelow {
   font-family: $font_roobert;
   font-weight: 700;
   font-size: 15px;
   line-height: 18px;
   background: $color_institucional;
-  color:  #232323;
+  color: #232323;
   padding: 16px 23px;
   border: none;
   border-radius: 40px;
@@ -14,27 +14,32 @@
   flex-shrink: 0;
   cursor: pointer;
 
-  &:hover, &:active{
+  &:hover,
+  &:active {
     background: linear-gradient(0deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), #FFE000;
   }
 
-  &:focus{
+  &:focus {
     background: linear-gradient(0deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.3)), #FFE000;
   }
 
-  & > &__wrap-svg-before > svg {
+  &>&__wrap-svg-before>svg {
     margin-right: 7px;
-    & > path{
+
+    &>path {
       fill: #232323;
     }
   }
-  & > &__wrap-svg-after > svg {
+
+  &>&__wrap-svg-after>svg {
     margin-left: 7px;
-    & > path{
+
+    &>path {
       fill: #232323;
     }
   }
-  & > &__text{
+
+  &>&__text {
     flex-shrink: 0;
   }
 }
@@ -46,17 +51,19 @@
   cursor: default;
 
   &:focus {
-      background: #D5D5D5;
+    background: #D5D5D5;
   }
 
-  &:hover, &:active {
-      background: #D5D5D5;
+  &:hover,
+  &:active {
+    background: #D5D5D5;
   }
 
-  & > .button-secondary-yelow__wrap-svg-before > svg > path{
-    fill:#AFAFAF
+  &>.button-secondary-yelow__wrap-svg-before>svg>path {
+    fill: #AFAFAF
   }
-  & > .button-secondary-yelow__wrap-svg-after > svg > path{
-    fill:#AFAFAF
+
+  &>.button-secondary-yelow__wrap-svg-after>svg>path {
+    fill: #AFAFAF
   }
 }

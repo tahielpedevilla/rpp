@@ -1,31 +1,34 @@
 .card-primary-row {
   border-bottom: 1px solid #ccc;
   padding-bottom: 20px;
-    @media (min-width: 768px) {
-      padding-bottom: 0;
-      width: 100%;
-      border-bottom: none;
-    }
 
-  &__container{
+  @media (min-width: 768px) {
+    padding-bottom: 0;
+    width: 100%;
+    border-bottom: none;
+  }
+
+  &__container {
     display: flex;
     flex-direction: row-reverse;
     gap: 14px;
     justify-content: space-between;
+
     @media (min-width: 768px) {
       display: unset;
     }
   }
 
-  &__media{
+  &__media {
     width: 75px;
     flex-shrink: 0;
+
     @media (min-width: 768px) {
       width: 100%;
     }
   }
 
-  &__picture-placeholder{
+  &__picture-placeholder {
     height: 0;
     position: relative;
     top: 5px;
@@ -33,6 +36,7 @@
     overflow: hidden;
     display: block;
     border-radius: 6px;
+
     @media (min-width: 768px) {
       top: 0;
       height: 0;
@@ -75,13 +79,14 @@
     padding: 10px 0 15px 0;
     font-size: 14px;
     line-height: 17px;
+
     @media (min-width: 768px) {
       font-size: 18px;
       line-height: 22px;
     }
   }
 
-  &__info{
+  &__info {
     font-weight: 500;
     font-size: 12px;
     line-height: 14px;
@@ -90,6 +95,7 @@
     align-items: center;
     justify-content: flex-start;
     flex-direction: inherit;
+
     @media (min-width: 768px) {
       flex-direction: unset;
     }
@@ -112,6 +118,3 @@
     margin-left: 6.5px;
   }
 }
-
-
-

@@ -3,7 +3,7 @@
   font-family: $font_roobert;
   font-style: normal;
   color: $texto;
-  
+
 
   &__wrap-content {
     display: flex;
@@ -15,6 +15,7 @@
   &__title {
     margin-bottom: 15px;
     margin-right: auto;
+
     @media (min-width: 768px) {
       margin-bottom: 20px;
 
@@ -28,7 +29,7 @@
     }
   }
 
-  &__image-placeholder{
+  &__image-placeholder {
     width: 100%;
     min-height: 320px;
     max-height: 517.58px;
@@ -61,6 +62,7 @@
     line-height: 16px;
     color: #666666;
     margin-bottom: 14px;
+
     @media (min-width: 768px) {
       margin-bottom: 20px;
       line-height: 14px;
@@ -69,6 +71,7 @@
 
   &__credits {
     color: $texto;
+
     @media (min-width: 768px) {
       color: #666666;
     }
@@ -78,14 +81,16 @@
     font-weight: 700;
     font-size: 18px;
     line-height: 22px;
+
     @media (min-width: 768px) {
       font-size: 34px;
       line-height: 39px;
     }
   }
 
-  .fotogalerias-advertising > .advertising {
+  .fotogalerias-advertising>.advertising {
     display: none;
+
     @media (min-width: 768px) {
       display: flex;
       min-width: 300px;

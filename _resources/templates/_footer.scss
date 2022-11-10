@@ -39,7 +39,7 @@
         height: 98px;
       }
 
-      & > svg {
+      &>svg {
         width: 100%;
         height: 100%;
       }
@@ -90,7 +90,7 @@
   &__institutional {
     display: inline;
 
-    & > .contact-info__title {
+    &>.contact-info__title {
       display: inline;
     }
   }

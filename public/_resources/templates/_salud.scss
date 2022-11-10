@@ -2,15 +2,15 @@
   width: 100%;
   max-width: 1300px;
   margin: 0 auto;
-  
-  &__separator{
+
+  &__separator {
     max-width: 1300px;
     margin: 0 20px;
   }
 
   &-container {
-  font-family: $font_roobert;
-  padding-bottom: 40px;
+    font-family: $font_roobert;
+    padding-bottom: 40px;
   }
 
   &-header {
@@ -25,7 +25,7 @@
       align-items: center;
     }
 
-    &__title{
+    &__title {
 
       @media (min-width: 768px) {
         padding-bottom: 20px;
@@ -39,6 +39,7 @@
       overflow: scroll;
       padding-bottom: 15px;
       padding-right: 20px;
+
       @media (min-width: 768px) {
         gap: 8px;
         padding-bottom: 20px;
@@ -55,14 +56,15 @@
     @media (min-width: 768px) {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap:20px;
+      gap: 20px;
     }
   }
 
-  &__banners{
+  &__banners {
     margin-bottom: 30px;
+
     @media (min-width: 768px) {
-    margin-bottom: 54px;
+      margin-bottom: 54px;
     }
   }
 }

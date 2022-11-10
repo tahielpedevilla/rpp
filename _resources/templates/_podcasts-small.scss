@@ -1,13 +1,15 @@
-.podcasts-small{
+.podcasts-small {
   margin-top: 21px;
+
   @media (min-width: 768px) {
     margin-top: 10px;
   }
 
-  &__container{
+  &__container {
     background-color: #232323;
     border-radius: 6px;
     padding: 20px 20px 10px 20px;
+
     @media (min-width: 768px) {
       display: flex;
       align-items: flex-end;
@@ -17,12 +19,13 @@
     }
   }
 
-  &__wrap-texts-and-button{
+  &__wrap-texts-and-button {
     display: flex;
     gap: 28px;
     align-items: flex-end;
     margin-bottom: 21px;
     justify-content: space-between;
+
     @media (min-width: 768px) {
       flex-direction: column;
       align-items: flex-start;
@@ -31,16 +34,17 @@
     }
   }
 
-  &__wrap-texts{
+  &__wrap-texts {
     display: flex;
     flex-direction: column;
     gap: 6px;
+
     @media (min-width: 768px) {
       gap: 5px;
     }
   }
 
-  &__icon-and-title{
+  &__icon-and-title {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -50,7 +54,8 @@
 
   &__icon {
     flex-shrink: 0;
-    & > svg > path{
+
+    &>svg>path {
       fill: #FFFFFF;
       width: 12px;
       height: 17px;
@@ -65,17 +70,18 @@
     flex-shrink: 0;
   }
 
-  &__text{
+  &__text {
     font-size: 16px;
     line-height: 22px;
     color: rgba(255, 255, 255, 0.6);
+
     @media (min-width: 768px) {
       font-size: 15px;
       line-height: 20px;
     }
   }
 
-  &__wrap-podcasts{
+  &__wrap-podcasts {
     display: flex;
     gap: 8px;
     overflow: scroll;
@@ -84,7 +90,8 @@
     z-index: 10;
     position: relative;
     left: -2px;
-    width: calc(100% + 40px );
+    width: calc(100% + 40px);
+
     @media (min-width: 768px) {
       gap: 20px;
       padding-right: 30px;
@@ -93,15 +100,16 @@
     }
   }
 
-  &--last-child-desktop{
+  &--last-child-desktop {
     @media (min-width: 768px) {
-      opacity: 0.3; 
+      opacity: 0.3;
     }
   }
 }
 
-.navigation-arrows{
+.navigation-arrows {
   display: none;
+
   @media (min-width: 768px) {
     display: flex;
     position: absolute;
@@ -110,7 +118,7 @@
     z-index: 20;
   }
 
-  &__prev{
+  &__prev {
     padding: 12px 16px;
     border: none;
     background: #FFFFFF;
@@ -118,7 +126,7 @@
     cursor: pointer;
   }
 
-  &__next{
+  &__next {
     padding: 12px 16px;
     border: none;
     background: #FFFFFF;
@@ -127,5 +135,3 @@
     filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.15));
   }
 }
-
-
