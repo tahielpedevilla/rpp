@@ -8,6 +8,7 @@
 @import "base/_fonts";
 @import "base/_grid";
 @import "base/_globals";
+@import "base/_alert";
 
 /*
   Templates
@@ -49,8 +50,9 @@
 @import "templates/button-primary-blue";
 @import "templates/button-primary-black";
 @import "templates/button-secondary-yelow";
-@import "templates/button-urgent";
-@import "templates/live-broadcast";
-@import "templates/live-broadcast-collapsed";
-@import "templates/informative-alert";
+@import "templates/badge-alert";
 @import "templates/cookies-alerta";
+@import "templates/live-carousel";
+@import "templates/alert--livebroadcast";
+@import "templates/alert--collapsed";
+@import "templates/alert--informative";
