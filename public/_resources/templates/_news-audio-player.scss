@@ -1,0 +1,41 @@
+.news-audio-player {
+  font-family: $font_roobert;
+  background-color: $color_secundario;
+  color: #FFFFFF;
+  cursor: pointer;
+  width: fit-content;
+  height: 35px;
+  border-radius: 20px;
+  border: none;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 15px;
+  padding: 0px 16px 0px 8px;
+
+  &__info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &--status,
+    &--divider,
+    &--time {
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    &--divider {
+      margin: 0px 2px;
+    }
+  }
+
+  &:hover,
+  &:active {
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), #2057A0;
+  }
+
+  &:focus {
+    background: #286CC6;
+  }
+}

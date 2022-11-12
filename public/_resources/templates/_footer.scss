@@ -1,0 +1,153 @@
+.footer {
+  width: 100%;
+  background-color: #232323;
+  color: #ffffff99;
+  font-family: $font_roobert;
+  font-style: normal;
+  font-weight: 400;
+
+  &-details {
+    padding-top: 19px;
+    padding-bottom: 25px;
+
+    @media (min-width: 768px) {
+      display: flex;
+      gap: 22px;
+      padding-top: 21px;
+      padding-bottom: 19px;
+      align-items: center;
+      position: relative;
+    }
+
+    &__wrap-logo-button {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 23px;
+
+      @media (min-width: 768px) {
+        padding-bottom: 0px;
+      }
+    }
+
+    &__logo {
+      width: 59px;
+      height: 59px;
+
+      @media (min-width: 768px) {
+        width: 98px;
+        height: 98px;
+      }
+
+      &>svg {
+        width: 100%;
+        height: 100%;
+      }
+    }
+  }
+
+  &-button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 1px 12px;
+    gap: 10px;
+    border: 1px solid #ffffff;
+    border-radius: 20px;
+    cursor: pointer;
+    background: none;
+    color: #ffffff;
+
+    @media (min-width: 768px) {
+      position: absolute;
+      right: 0px;
+      top: 26px;
+    }
+
+    &__text {
+      font-family: $font_roobert;
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 27px;
+    }
+  }
+  &-link {
+    color: inherit;
+    text-decoration: none;
+  
+    &--separator {
+      padding-right: 7px;
+      margin-right: 7px;
+      border-right: 1px solid #ffffff99;;
+    }
+  }
+  
+  &-icons-contact {
+    background-color: #171717;
+    padding: 20px 0px 33px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  
+    @media (min-width: 768px) {
+      flex-direction: row;
+      gap: 0;
+      padding-top: 22px;
+      padding-bottom: 23px;
+      align-items: center;
+      justify-content: space-between;
+    }
+  
+    &--background {
+      background-color: #171717;
+      width: 100%;
+    }
+  
+    &__text {
+      font-size: 11px;
+      line-height: 15px;
+    }
+  
+    &__wrap-icons {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      height: 20px;
+    }
+  }
+}
+
+.contact-info {
+  display: flex;
+  gap: 35px;
+  flex-direction: column;
+  font-family: $font_roobert;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 24px;
+
+  @media (min-width: 768px) {
+    gap: 0;
+    width: 60%;
+  }
+
+  &__institutional {
+    display: inline;
+
+    &>.contact-info__title {
+      display: inline;
+    }
+  }
+
+  &__title {
+    font-weight: 700;
+
+    @media (min-width: 768px) {
+      display: inline;
+    }
+  }
+
+  &__wrap-links {
+    display: inline;
+  }
+}

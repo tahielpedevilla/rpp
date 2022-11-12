@@ -1,5 +1,6 @@
 .card-primary {
   border-bottom: 1px solid #ccc;
+  color: #2b2b2b;
 
   @media (min-width: 768px) {
     width: 100%;
@@ -32,7 +33,10 @@
   }
 
   &__data {
-    padding: 14px 0 15px 0;
+    padding: 6px 0 15px 0;
+    @media (min-width: 768px) {
+      padding: 7px 0 15px 0;
+    }
   }
 
   &__tag {
@@ -50,6 +54,15 @@
     line-height: 22px;
     color: $texto;
     padding: 10px 0 15px 0;
+    transition: all 0.3s;
+
+    @media (min-width: 768px) {
+      padding: 12px 0 15px 0;
+    }
+
+    &:hover{
+      color: rgba(43, 43, 43, 0.8);
+    }
   }
 
   &__info {
@@ -64,8 +77,14 @@
 
   &__author {
     font-weight: 700;
-    padding-left: 4px;
+    margin-left: 4px;
+    font-size: 12px;
+    line-height: 14px;
     color: $texto;
+    transition: all 0.3s;
+    &:hover{
+      border-bottom: 2px solid #2B2B2B;
+    }
   }
 
   &__point {
@@ -75,7 +94,7 @@
     display: inline-block;
     position: relative;
     top: -3px;
-    margin-right: 7px;
-    margin-left: 6.5px;
+    margin-right: 5px;
+    margin-left: 5px;
   }
 }

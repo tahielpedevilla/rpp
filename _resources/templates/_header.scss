@@ -21,12 +21,16 @@
       display: flex;
       align-items: center;
       justify-content: flex-end;
+      gap: 20px;
     }
 
     &--left {
-      display: flex;
-      align-items: center;
-      justify-content: flex-start;
+      display: none;
+      @media (min-width: 768px) {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+      }
     }
 
     &--desktop {
@@ -34,7 +38,9 @@
       width: 100%;
 
       @media (min-width: 768px) {
-        display: block;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
       }
     }
 
@@ -50,6 +56,16 @@
     }
   }
 
+  .row-left{
+    display: flex;
+    gap: 20px;
+  }
+
+  .row-right{
+    display: flex;
+    gap: 12px;
+  }
+
   &__only-notes-with-audio-text {
     font-size: 14px;
     line-height: 17px;
@@ -57,13 +73,17 @@
   }
 
   &__ultimas-noticias {
-    display: none;
     font-size: 15px;
     font-weight: 700;
+
+    @media (min-width: 768px) {
+   
+
+    }
   }
 
   &__nav-list {
-    display: none;
+    display: flex;
     align-items: center;
     justify-content: space-between;
     list-style: none;
@@ -102,10 +122,6 @@
       }
     }
 
-    &--podcast {
-      margin-left: 20px;
-    }
-
     &--with-icon {
       display: flex;
       align-items: center;
@@ -114,24 +130,6 @@
 
     &:hover {
       color: $color_institucional;
-    }
-
-    &--contenido-esp {
-      cursor: pointer;
-      width: 100%;
-      height: 34px;
-      background-color: #e7e7e7;
-      border: none;
-      outline: none;
-      padding: 0 20px;
-      color: #000000;
-      font-size: 11px;
-      font-weight: 400;
-      margin-left: 12px;
-
-      &:hover {
-        color: #000000;
-      }
     }
   }
 }

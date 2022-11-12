@@ -36,7 +36,7 @@
     display: flex;
     gap: 7px;
     width: 100%;
-    overflow: scroll;
+    overflow-x: scroll;
     padding-bottom: 15px;
     padding-right: 20px;
 
@@ -46,39 +46,25 @@
     }
   }
 
-  &__button-yelow>.button-secondary-gray {
-    background-color: $color_institucional;
-    border: none;
+  &__button-yelow >.button-secondary-yelow{
+    height: 30px;
     padding: 0 15px;
-
-    &>.button-secondary-gray__wrap-svg-before {
-      margin-right: 10px;
-    }
-
-    &:hover,
-    &:active {
-      background: $color_institucional;
-      border: none;
-    }
-
-    &:focus {
-      border: none;
-      padding: 0 15px;
-    }
-
-    &>.button-secondary-gray__wrap-svg-before {
+    align-items: center;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 16px;
+    &>.button-secondary-yelow__wrap-svg-before {
       width: 12px;
       height: 17px;
+      margin-right: 10px;
     }
-  }
-
-
+  } 
 
   &__wrap-podcasts {
     display: flex;
     gap: 20px;
     width: 100%;
-    overflow: scroll;
+    overflow-x: scroll;
     padding: 0 20px 20px 20px;
 
     @media (min-width: 768px) {

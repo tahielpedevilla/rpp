@@ -29,6 +29,10 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      margin-left: 18px;
+      @media (min-width: 768px) {
+        margin-left: 0px;
+      }
     }
 
     &--right {
@@ -36,6 +40,10 @@
       align-items: center;
       justify-content: flex-end;
       gap: 8px;
+      margin-left: 32px;
+      @media (min-width: 768px) {
+        margin-left: 0px;
+      }
     }
   }
 
@@ -47,6 +55,11 @@
     border: none;
     cursor: pointer;
     padding: 0;
+    flex-shrink: 0;
+
+    &:hover{
+      background: #23232326;
+    }
 
     &--search,
     &--menu {
@@ -99,6 +112,10 @@
 
       @media (min-width: 768px) {
         display: none;
+      }
+
+      &>svg>path{
+        fill: #000000; 
       }
     }
 

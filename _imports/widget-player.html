@@ -12,7 +12,7 @@
         </div>
       </div>
     </div>
-    <button class="widget-player__button-play">
+    <button class="widget-player__button-play" aria-label="Pausar reproducción">
       <svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path
           d="M22.5 0C10.0748 0 0 10.0748 0 22.5C0 34.9252 10.0748 45 22.5 45C34.9252 45 45 34.9252 45 22.5C45 10.0748 34.9252 0 22.5 0ZM18.4821 30.1339C18.4821 30.3549 18.3013 30.5357 18.0804 30.5357H15.6696C15.4487 30.5357 15.2679 30.3549 15.2679 30.1339V14.8661C15.2679 14.6451 15.4487 14.4643 15.6696 14.4643H18.0804C18.3013 14.4643 18.4821 14.6451 18.4821 14.8661V30.1339ZM29.7321 30.1339C29.7321 30.3549 29.5513 30.5357 29.3304 30.5357H26.9196C26.6987 30.5357 26.5179 30.3549 26.5179 30.1339V14.8661C26.5179 14.6451 26.6987 14.4643 26.9196 14.4643H29.3304C29.5513 14.4643 29.7321 14.6451 29.7321 14.8661V30.1339Z"
@@ -22,7 +22,7 @@
   </div>
   <div class="widget-player__progress">
     <div class="widget-player__progress-bar">
-      <div class="widget-player__progress-bar--current"></div>
+      <div class="widget-player__progress-bar--current" style="width: 40%;"></div>
     </div>
     <div class="widget-player__progress-time">
       <span class="widget-player__progress-time--current">12:00</span>
@@ -82,7 +82,7 @@
       </div>
     </div>
   </div>
-  <button class="widget-player__toggle-button" onclick="toggleWidgetDropdown()">
+  <button class="widget-player__toggle-button" aria-label=”Expandir reproductor" onclick="toggleWidgetDropdown()">
     <sergey-import src="arrow-down-icon" />
   </button>
 </div>

@@ -1,6 +1,7 @@
 .card-primary-row {
   border-bottom: 1px solid #ccc;
   padding-bottom: 20px;
+  color: #2b2b2b;
 
   @media (min-width: 768px) {
     padding-bottom: 0;
@@ -60,7 +61,7 @@
 
   &__data {
     @media (min-width: 768px) {
-      padding: 14px 0 15px 0;
+      padding: 7px 0 15px 0;
     }
   }
 
@@ -83,6 +84,7 @@
     @media (min-width: 768px) {
       font-size: 18px;
       line-height: 22px;
+      padding: 12px 0 15px 0;
     }
   }
 
@@ -103,7 +105,9 @@
 
   &__author {
     font-weight: 700;
-    padding-left: 4px;
+    margin-left: 4px;
+    font-size: 12px;
+    line-height: 14px;
     color: $texto;
   }
 
