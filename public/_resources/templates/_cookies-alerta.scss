@@ -2,12 +2,20 @@
   font-family: $font_roobert;
   color: $texto;
   position: fixed;
-  top: 40%;
   z-index: 9999;
   width: 100%;
+  bottom: 0px;
+  background: #F1F3F2;
+  border-radius: 6px 6px 0 0;
+
+  @media (min-width: 768px) {
+    top: 40%;
+    bottom: auto;
+    background: transparent;
+  }
 
   &__wrap-content {
-    padding: 20px;
+    padding: 30px 0;
     background: #F1F3F2;
     width: 100%;
     display: flex;
@@ -15,13 +23,21 @@
     align-items: flex-start;
     gap: 15px;
     padding-right: 30px;
+
+    @media (min-width: 768px) {
+      padding: 30px 30px;
+    }
   }
 
   &__wrap-buttons {
     display: flex;
-    flex-direction: row;
-    align-items: center;
+    align-items: flex-start;
     gap: 15px;
+    flex-direction: column;
+
+    @media (min-width: 768px) {
+      flex-direction: row;
+    }
   }
 
   &__link {
@@ -31,12 +47,12 @@
 
   &__title {
     font-weight: 700;
-    font-size: 14px;
-    line-height: 17px;
+    font-size: 18px;
+    line-height: 22px;
+  }
 
-    @media (min-width: 768px) {
-      font-size: 18px;
-      line-height: 22px;
-    }
+  &__description {
+    font-size: 14px;
+    line-height: 18px;
   }
 }
