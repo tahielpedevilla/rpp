@@ -30,6 +30,7 @@
       align-items: center;
       justify-content: center;
       margin-left: 18px;
+
       @media (min-width: 768px) {
         margin-left: 0px;
       }
@@ -41,6 +42,7 @@
       justify-content: flex-end;
       gap: 8px;
       margin-left: 32px;
+
       @media (min-width: 768px) {
         margin-left: 0px;
       }
@@ -57,7 +59,7 @@
     padding: 0;
     flex-shrink: 0;
 
-    &:hover{
+    &:hover {
       background: #23232326;
     }
 
@@ -108,14 +110,15 @@
 
     &--lang {
       gap: 4px;
-      background-color: transparent;
+      background-color: transparent !important;
+      color: #000000;
 
       @media (min-width: 768px) {
         display: none;
       }
 
-      &>svg>path{
-        fill: #000000; 
+      &>svg>path {
+        fill: #000000;
       }
     }
 
