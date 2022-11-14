@@ -1,0 +1,61 @@
+.setup-newsletter {
+  background-color: $color_institucional;
+  padding: 20px;
+  border-radius: 6px;
+  width: 100%;
+  position: relative;
+
+  &__top {
+    display: flex;
+    flex-direction: row;
+
+    &--left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+  }
+
+  &__title {
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 700;
+    color: $texto;
+  }
+
+  &__description {
+    font-size: 15px;
+    line-height: 19px;
+    color: $texto;
+    margin-top: 8px;
+  }
+
+  &__img {
+    object-fit: contain;
+    position: absolute;
+    right: 0;
+  }
+
+  &__buttom {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+    border-radius: 9999px;
+    outline: none;
+    border: none;
+    width: 100%;
+    background-color: #232323;
+    color: #FFFFFF;
+    padding: 10px 0;
+  }
+
+  &__condition {
+    font-size: 12px;
+    line-height: 13px;
+    color: #4D4D4D;
+    position: relative;
+    top: 5px;
+  }
+}

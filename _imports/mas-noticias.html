@@ -3,76 +3,8 @@
     <header class="mas-noticias-header">
       <h2 class="mas-noticias-header__title title">Más noticias</h2>
     </header>
-    <div class="ultimas-noticias__first-block">
-
-      <sergey-import src="home-news-card-large">
-        <sergey-template name="tag">
-          <a href="#" class="news-tag">Actualidad</a>
-        </sergey-template>
-        <sergey-template name="title">
-          Explota un depósito de municiones en Crimea y Rusia afirma que es "un acto de sabotaje"
-        </sergey-template>
-        <sergey-template name="author">Nombre y Apellido</sergey-template>
-        <sergey-template name="date">12:32 hs</sergey-template>
-        <sergey-template name="image">
-          assets/img/explota-deposito-ruso.png
-        </sergey-template>
-        <sergey-template name="alt-img">Imagen artículo</sergey-template>
-        <sergey-template name="pie-de-foto">
-          El incidente se produjo en la ciudad de Kerch, en la península de Crimea, que Moscú anexionó
-          en 2014.
-        </sergey-template>
-        <sergey-template name="pie-de-foto-fuente">Fuente: AFP</sergey-template>
-        <sergey-template name="descripcion">El Ministerio de Defensa ruso reportó la explosión que tuvo lugar este
-          martes
-          en
-          un depósito
-          provisional de municiones del Ejército ruso en Crimea, una semana después de las explosiones
-          en un aerodrómo militar en esa península anexionada por Rusia desde el 2014.
-        </sergey-template>
-
-        <sergey-template name="player">
-          <sergey-import src="news-audio-player" />
-        </sergey-template>
-      </sergey-import>
-
-      <div class="ultimas-noticias__top--cards">
-        <sergey-import src="card-primary">
-          <sergey-template name="image">
-            assets/img/card-9.png
-          </sergey-template>
-          <sergey-template name="alt-img">Imagen artículo</sergey-template>
-          <sergey-template name="tag">Lima</sergey-template>
-          <sergey-template name="title">
-            RPP Verifica | César Combina: "[En San Isidro] hemos pasado de tener 1400 serenazgos a solo 700" [Falso]
-          </sergey-template>
-          <sergey-template name="author">Nombre y Apellido</sergey-template>
-          <sergey-template name="hour">12:23 hs</sergey-template>
-        </sergey-import>
-
-        <sergey-import src="card-primary">
-          <sergey-template name="image">
-            assets/img/card-9.png
-          </sergey-template>
-          <sergey-template name="alt-img">Imagen artículo</sergey-template>
-          <sergey-template name="tag">Lima</sergey-template>
-          <sergey-template name="title">
-            RPP Verifica Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eaque, natus.
-          </sergey-template>
-          <sergey-template name="author">Nombre y Apellido</sergey-template>
-          <sergey-template name="hour">12:23 hs</sergey-template>
-        </sergey-import>
-      </div>
-      <sergey-import src="banner-desktop">
-        <sergey-template name="desktopRes">300x600</sergey-template>
-      </sergey-import>
-      <sergey-import src="banner-mobile">
-        <sergey-template name="mobileRes">300x250</sergey-template>
-      </sergey-import>
-    </div>
-    <div class="ultimas-noticias__second-block">
-
-      <div class="ultimas-noticias__second-block--left">
+    <div class="mas-noticias__second-block">
+      <div class="mas-noticias__second-block--left">
         <sergey-import src="card-primary">
           <sergey-template name="image">
             assets/img/card-9.png
@@ -109,7 +41,7 @@
           <sergey-template name="author">Nombre y Apellido</sergey-template>
           <sergey-template name="hour">12:23 hs</sergey-template>
         </sergey-import>
-        <div class="ultimas-noticias__second-block--left-bottom">
+        <div class="mas-noticias__second-block--left-bottom">
           <sergey-import src="card-primary-row">
             <sergey-template name="image">
               /assets/img/hands.png
@@ -136,17 +68,16 @@
           </sergey-import>
         </div>
       </div>
-
-      <div class="ultimas-noticias__second-block--right">
+      <div class="mas-noticias__second-block--center">
         <sergey-import src="banner-mobile">
           <sergey-template name="mobileRes">320x250</sergey-template>
         </sergey-import>
         <sergey-import src="banner-desktop">
           <sergey-template name="desktopRes">300x250</sergey-template>
         </sergey-import>
-        <div class="ultimas-noticias__tabs">
-          <button class="ultimas-noticias__tabs--item-active">Lo más leído</button>
-          <button class="ultimas-noticias__tabs--item-reposo">
+        <div class="mas-noticias__tabs">
+          <button class="mas-noticias__tabs--item-active">Lo más leído</button>
+          <button class="mas-noticias__tabs--item-reposo">
             <sergey-import src="podcast-icon" />
             <span>Lo más escuchado</span>
           </button>
@@ -214,6 +145,12 @@
         <sergey-import src="banner-mobile">
           <sergey-template name="mobileRes">300x600</sergey-template>
         </sergey-import>
+      </div>
+      <div class="mas-noticias__second-block--right">
+        <sergey-import src="banner-desktop">
+          <sergey-template name="desktopRes">300x600</sergey-template>
+        </sergey-import>
+        <sergey-import src="setup-newsletter"></sergey-import>
       </div>
     </div>
   </div>
