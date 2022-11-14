@@ -97,6 +97,7 @@
     align-items: center;
     justify-content: flex-start;
     flex-direction: inherit;
+    white-space: nowrap;
 
     @media (min-width: 768px) {
       flex-direction: unset;
@@ -117,7 +118,7 @@
     background: #666;
     display: inline-block;
     position: relative;
-    top: -3px;
+    top: 1px;
     margin-right: 7px;
     margin-left: 6.5px;
   }
