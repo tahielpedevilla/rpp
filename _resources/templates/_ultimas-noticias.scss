@@ -6,6 +6,7 @@
     @media (min-width: 768px) {
       display: flex;
       width: 100%;
+      gap: 20px;
     }
   }
 
@@ -19,16 +20,16 @@
     }
   }
 
-  &__first-block {
+  &__block {
     @media (min-width: 768px) {
-      width: fit-content;
       display: flex;
       flex-direction: row;
-      gap: 20px;
+      gap: 25px;
     }
 
     &--left {
       @media (min-width: 768px) {
+        width: 65%;
       }
     }
 
@@ -36,45 +37,48 @@
       @media (min-width: 768px) {
         display: flex;
         flex-direction: column;
+        width: 300px;
       }
-
-      & .card-primary {
-        border-bottom: 1px solid #CCCCCC;
-
-        &:not(:first-of-type) {
-          @media (min-width: 768px) {
-            margin-top: 15px;
-          }
-        }
-      }
-
-
     }
   }
 
-  &__second-block {
-    display: flex;
-    flex-direction: row;
-    gap: 20px;
+  &__first-block--right {
+    & .card-primary {
+      border-bottom: 1px solid #CCCCCC;
 
+      &:not(:first-of-type) {
+        @media (min-width: 768px) {
+          margin-top: 15px;
+        }
+      }
+    }
+
+  }
+  
+
+  &__second-block {
     & .banner-desktop {
       height: fit-content;
     }
 
     &--left-bottom {
       @media (min-width: 768px) {
-        display: flex;
-        flex-direction: row;
+        display: grid;
         gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       }
 
       & .card-primary-row {
         margin-top: 15px;
+        @media (min-width: 768px) {
+          width: 100%;
+        }
+
 
         @media (min-width: 768px) {
           &:first-of-type {
             border-right: 1px solid #D5D5D5;
-            padding-right: 20px;
+            padding-right: 21px;
           }
         }
       }
@@ -115,8 +119,11 @@
       }
     }
 
-
     &--left {
+      @media (min-width: 768px) {
+        padding-top: 5px;
+      }
+
       & .card-primary {
         display: flex;
         flex-direction: row;
@@ -133,22 +140,33 @@
           flex: 1;
           width: 100%;
         }
-
-        &:not(:first-of-type) {
-          @media (min-width: 768px) {
-            margin-top: 15px;
-          }
-        }
       }
     }
+  }
+    
 
-    &__right {
-      display: flex;
-      flex-direction: column;
+  &__right {
+    display: flex;
+    flex-direction: column;
+    @media (min-width: 768px) {
+    }
 
-      & .banner-desktop {
-        margin-top: 15px;
-        height: fit-content;
+    & .banner-desktop {
+      margin-top: 15px;
+      height: fit-content;
+      @media (min-width: 768px) {
+        margin-top: 0px;
+        position: sticky;
+        top: 0;
+        flex-shrink: 0;
+      }
+
+
+      &__content{
+        @media (min-width: 768px) {
+          display: flex;
+          justify-content: flex-start;
+        }
       }
     }
   }
@@ -168,11 +186,12 @@
     gap: 4px;
     margin: 30px 0 15px;
 
-    &--item-active {
-      background-color: $texto;
-      color: #FFFFFF;
+    &--item-active>.button-primary-black {
+      font-weight: 700;
+      font-size: 13px;
+      line-height: 22px;
       flex: 1;
-      padding: 4px 0;
+      padding: 4px 29px;
       border-radius: 9999px;
       display: flex;
       align-items: center;
@@ -226,6 +245,7 @@
       & .card-primary-row__media {
         @media (min-width: 768px) {
           width: 75px;
+          height: 75px;
           flex-shrink: 0;
         }
       }
