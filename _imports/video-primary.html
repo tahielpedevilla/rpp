@@ -1,10 +1,10 @@
 <article class="video-primary">
   <div class="video-primary__wrap-video-overlay">
-    <video class="video-primary__video" src="<sergey-slot name="video"/>" poster="<sergey-slot name="video-poster"/>"></video>
+    <img <img src="<sergey-slot name="video-poster"/>" alt="Video placeholder">
     <div class="video-primary__overlay">
-      <div class="video-primary__timer">
+      <time class="video-primary__timer" datetime="<sergey-slot name="datatime"/>">
         <sergey-slot name="timer"/>
-      </div>
+      </time>
       <div class="video-primary__play">
         <sergey-import src="icon-play"/>
       </div>
