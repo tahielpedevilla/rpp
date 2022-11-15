@@ -8,8 +8,13 @@
   align-items: center;
   border-radius: 6px;
   color: #FFFFFF;
-  background-color: #1A4B8B;
+  background-color: #2057A0;
   overflow: hidden;
+  transition: all cubic-bezier(0.55, 0.055, 0.675, 0.19);
+
+  &--open {
+    background-color: #1A4B8B;
+  }
 
   @media (max-width: 768px) {
     display: none;
@@ -41,13 +46,24 @@
     }
   }
 
-  &__button-play {
+  &__button-play,
+  &__button-pause {
     background-color: transparent;
     border: none;
     outline: none;
     cursor: pointer;
     padding: 0;
     min-width: fit-content;
+
+    &--hidden {
+      display: none;
+    }
+
+    & svg {
+      width: 45px;
+      height: 45px;
+      fill: #FFFFFF;
+    }
   }
 
   &__info {
