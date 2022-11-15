@@ -60,7 +60,9 @@
           </sergey-import>
         </div>
       </div>
-
+      <sergey-import src="banner-mobile">
+        <sergey-template name="mobileRes">300x250</sergey-template>
+      </sergey-import>
       <div class="ultimas-noticias__block ultimas-noticias__second-block">
         <div class="ultimas-noticias__block--left ultimas-noticias__second-block--left">
           <sergey-import src="card-primary">
@@ -74,21 +76,21 @@
             <sergey-template name="author">Nombre y Apellido</sergey-template>
             <sergey-template name="hour">12:23 hs</sergey-template>
           </sergey-import>
-          <sergey-import src="card-primary">
+          <sergey-import src="card-primary-row">
             <sergey-template name="image">assets/img/card-14.png
             </sergey-template>
             <sergey-template name="alt-img">Imagen artículo</sergey-template>
-            <sergey-template name="tag">Actualidad</sergey-template>
+            <sergey-template name="tag">Deportes</sergey-template>
             <sergey-template name="title">
-              ¿Cuáles son las interrogantes que persisten sobre la viruela del mono?
+              Cristiano Ronaldo descartó jugar en Turquía: "No quiere venir a jugar al Fenerbahce"
             </sergey-template>
             <sergey-template name="author">Nombre y Apellido</sergey-template>
             <sergey-template name="hour">12:23 hs</sergey-template>
             <sergey-template name="icon">
-             <sergey-import src="news-audio-player"/>
-            </sergey-template>
+              <sergey-import src="news-audio-player"/>
+             </sergey-template>
           </sergey-import>
-          <sergey-import src="card-primary">
+          <sergey-import src="card-primary-row">
             <sergey-template name="image">assets/img/card-15.png
             </sergey-template>
             <sergey-template name="alt-img">Imagen artículo</sergey-template>
@@ -99,10 +101,11 @@
             <sergey-template name="author">Nombre y Apellido</sergey-template>
             <sergey-template name="hour">12:23 hs</sergey-template>
           </sergey-import>
+          
           <div class="ultimas-noticias__second-block--left-bottom">
             <sergey-import src="card-primary-row">
               <sergey-template name="image">
-                /assets/img/card-1.png
+                /assets/img/card-16.png
               </sergey-template>
               <sergey-template name="alt-img">Imagen artículo</sergey-template>
               <sergey-template name="tag">Actualidad</sergey-template>
@@ -117,7 +120,7 @@
             </sergey-import>
             <sergey-import src="card-primary-row">
               <sergey-template name="image">
-                /assets/img/card-1.png
+                /assets/img/card-17.png
               </sergey-template>
               <sergey-template name="alt-img">Imagen artículo</sergey-template>
               <sergey-template name="tag">Actualidad</sergey-template>
@@ -147,9 +150,6 @@
                 </sergey-template>
               </sergey-import>
             </span>
-            
-
-
             <button class="ultimas-noticias__tabs--item-reposo">
               <sergey-import src="podcast-icon" />
               <span>Lo más escuchado</span>
@@ -294,6 +294,10 @@
     </div>
   </div>
   <div class="ultimas-noticias__bottom-section">
+    <sergey-import src="banner-mobile">
+      <sergey-template name="mobileRes">320x608</sergey-template>
+    </sergey-import>
+    
     <sergey-import src="banner-desktop">
       <sergey-template name="desktopRes">970x180</sergey-template>
     </sergey-import>
