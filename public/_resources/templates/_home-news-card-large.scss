@@ -3,12 +3,20 @@
   border-bottom: 1px solid #CCCCCC;
   padding-bottom: 15px;
   height: 100%;
+  @media (min-width: 768px) {
+    padding-bottom: 20px;
+  }
 
   &__title {
     font-weight: 700;
     font-size: 26px;
     line-height: 29px;
     margin-top: 14px;
+    @media (min-width: 768px) {
+      font-weight: 700;
+      font-size: 39px;
+      line-height: 42px;
+    }
   }
 
   &__link {
@@ -26,6 +34,10 @@
 
     & span {
       color: #666666;
+    }
+
+    @media (min-width: 768px) {
+      margin-top: 24px;
     }
   }
 
@@ -66,21 +78,40 @@
   }
 
   &__pie-de-foto {
-    margin-top: 10px;
+    font-weight: 500;
     font-size: 12px;
     line-height: 16px;
+    margin-top: 10px;
     color: #666666;
+    @media (min-width: 768px) {
+      font-weight: 400;
+      line-height: 14px;
+    }
   }
-
+                     
   &__pie-de-foto-fuente {
-    font-weight: 500;
     color: $texto;
+
+    @media (min-width: 768px) {
+      color: #666666;
+      margin-left: 2px;
+      padding-left: 5px;
+      border-left: 1px solid #666666;
+    }
   }
 
   &__descripcion {
     color: $texto;
+    font-weight: 400;
     font-size: 16px;
     line-height: 22px;
     margin-top: 15px;
+    @media (min-width: 768px) {
+      margin-top: 22px;
+      margin-bottom: 5px;
+      font-size: 17px;
+      line-height: 23px;
+      
+    }
   }
 }
