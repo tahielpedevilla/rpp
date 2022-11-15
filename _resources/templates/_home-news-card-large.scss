@@ -3,6 +3,7 @@
   border-bottom: 1px solid #CCCCCC;
   padding-bottom: 15px;
   height: 100%;
+
   @media (min-width: 768px) {
     padding-bottom: 20px;
   }
@@ -12,6 +13,7 @@
     font-size: 26px;
     line-height: 29px;
     margin-top: 14px;
+
     @media (min-width: 768px) {
       font-weight: 700;
       font-size: 39px;
@@ -22,6 +24,11 @@
   &__link {
     color: $texto;
     text-decoration: none;
+    transition: all 0.15s;
+
+    &:hover {
+      color: rgba(43, 43, 43, 0.8);
+    }
   }
 
   &__info {
@@ -43,6 +50,12 @@
 
   &__author-link {
     text-decoration: none;
+    transition: all 0.15s;
+    border-bottom: 2px solid transparent;
+
+    &:hover {
+      border-bottom: 2px solid #2B2B2B;
+    }
   }
 
   &__author-name {
@@ -83,12 +96,13 @@
     line-height: 16px;
     margin-top: 10px;
     color: #666666;
+
     @media (min-width: 768px) {
       font-weight: 400;
       line-height: 14px;
     }
   }
-                     
+
   &__pie-de-foto-fuente {
     color: $texto;
 
@@ -106,12 +120,13 @@
     font-size: 16px;
     line-height: 22px;
     margin-top: 15px;
+
     @media (min-width: 768px) {
       margin-top: 22px;
       margin-bottom: 5px;
       font-size: 17px;
       line-height: 23px;
-      
+
     }
   }
 }

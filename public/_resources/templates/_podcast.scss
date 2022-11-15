@@ -43,6 +43,10 @@
     line-height: 17px;
     color: $texto;
     margin-bottom: 15px;
+
+    &:hover {
+      color: rgba(43, 43, 43, 0.8);
+    }
   }
 
   &__episode {
