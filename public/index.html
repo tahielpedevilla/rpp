@@ -156,11 +156,16 @@
         </div>
       </div>
     </div>
-    <button class="widget-player__button-play" aria-label="Pausar reproducción">
+    <button onclick="playPauseWidget()" class="widget-player__button-play" aria-label="Play/Pause">
+      <svg width="62" height="62" viewBox="0 0 62 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M23.25 44.95L44.95 31L23.25 17.05V44.95ZM31 62C26.7117 62 22.6817 61.1857 18.91 59.5572C15.1383 57.9307 11.8575 55.7225 9.0675 52.9325C6.2775 50.1425 4.06927 46.8617 2.4428 43.09C0.814267 39.3183 0 35.2883 0 31C0 26.7117 0.814267 22.6817 2.4428 18.91C4.06927 15.1383 6.2775 11.8575 9.0675 9.0675C11.8575 6.2775 15.1383 4.06823 18.91 2.4397C22.6817 0.813233 26.7117 0 31 0C35.2883 0 39.3183 0.813233 43.09 2.4397C46.8617 4.06823 50.1425 6.2775 52.9325 9.0675C55.7225 11.8575 57.9307 15.1383 59.5572 18.91C61.1857 22.6817 62 26.7117 62 31C62 35.2883 61.1857 39.3183 59.5572 43.09C57.9307 46.8617 55.7225 50.1425 52.9325 52.9325C50.1425 55.7225 46.8617 57.9307 43.09 59.5572C39.3183 61.1857 35.2883 62 31 62Z" />
+      </svg>
+    </button>
+    <button onclick="playPauseWidget()" class="widget-player__button-pause widget-player__button-pause--hidden" aria-label="Play/Pause">
       <svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path
-          d="M22.5 0C10.0748 0 0 10.0748 0 22.5C0 34.9252 10.0748 45 22.5 45C34.9252 45 45 34.9252 45 22.5C45 10.0748 34.9252 0 22.5 0ZM18.4821 30.1339C18.4821 30.3549 18.3013 30.5357 18.0804 30.5357H15.6696C15.4487 30.5357 15.2679 30.3549 15.2679 30.1339V14.8661C15.2679 14.6451 15.4487 14.4643 15.6696 14.4643H18.0804C18.3013 14.4643 18.4821 14.6451 18.4821 14.8661V30.1339ZM29.7321 30.1339C29.7321 30.3549 29.5513 30.5357 29.3304 30.5357H26.9196C26.6987 30.5357 26.5179 30.3549 26.5179 30.1339V14.8661C26.5179 14.6451 26.6987 14.4643 26.9196 14.4643H29.3304C29.5513 14.4643 29.7321 14.6451 29.7321 14.8661V30.1339Z"
-          fill="white" />
+          d="M22.5 0C10.0748 0 0 10.0748 0 22.5C0 34.9252 10.0748 45 22.5 45C34.9252 45 45 34.9252 45 22.5C45 10.0748 34.9252 0 22.5 0ZM18.4821 30.1339C18.4821 30.3549 18.3013 30.5357 18.0804 30.5357H15.6696C15.4487 30.5357 15.2679 30.3549 15.2679 30.1339V14.8661C15.2679 14.6451 15.4487 14.4643 15.6696 14.4643H18.0804C18.3013 14.4643 18.4821 14.6451 18.4821 14.8661V30.1339ZM29.7321 30.1339C29.7321 30.3549 29.5513 30.5357 29.3304 30.5357H26.9196C26.6987 30.5357 26.5179 30.3549 26.5179 30.1339V14.8661C26.5179 14.6451 26.6987 14.4643 26.9196 14.4643H29.3304C29.5513 14.4643 29.7321 14.6451 29.7321 14.8661V30.1339Z" />
       </svg>
     </button>
   </div>
@@ -240,7 +245,7 @@
       </div>
     </div>
   </div>
-  <button class="widget-player__toggle-button" aria-label=”Expandir reproductor" onclick="toggleWidgetDropdown()">
+  <button class="widget-player__toggle-button" aria-label="Expandir reproductor" onclick="toggleWidgetDropdown()">
     <svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
   <path d="M5 6L0 1L1 0L5 4L9 0L10 1L5 6Z" fill="currentColor" />
 </svg>
@@ -1329,7 +1334,7 @@
             <a href="#">Casemiro rompió en llanto en su despedida en Real Madrid: "Un día volveré"</a>
           </h2>
           <p class="deportes-card-primary__more-information">
-            <a href="">
+            <a href="#">
               Casemiro recordó sus inicios en el Real Madrid y señaló que un día volverá al club merengue, club donde ganó cinco Champions League.
             </a>
           </p>
@@ -3362,13 +3367,13 @@
         <div class="contact-info__sites">
           <p class="contact-info__title">Nuestros sitios:</p>
           <div class="contact-info__wrap-links">
-            <a class="footer-link footer-link--separator" href="">Studio 92</a><a class="footer-link footer-link--separator" href="">Oxigeno</a><a class="footer-link footer-link--separator" href="">La Zona</a><a class="footer-link footer-link--separator" href="">Corazón</a><a class="footer-link footer-link--separator" href="">Felicidad</a><a class="footer-link footer-link--separator" href="">La Mega</a><a class="footer-link" href="">AudioPlayer</a>
+            <a class="footer-link footer-link--separator" href="#">Studio 92</a><a class="footer-link footer-link--separator" href="#">Oxigeno</a><a class="footer-link footer-link--separator" href="#">La Zona</a><a class="footer-link footer-link--separator" href="#">Corazón</a><a class="footer-link footer-link--separator" href="#">Felicidad</a><a class="footer-link footer-link--separator" href="#">La Mega</a><a class="footer-link" href="#">AudioPlayer</a>
           </div>
         </div>
         <div class="contact-info__institutional">
           <p class="contact-info__title">Institucional:</p>
           <span class="contact-info__wrap-links">
-            <a class="footer-link footer-link--separator" href="">Contáctenos</a><a class="footer-link footer-link--separator" href="">Términos y Condiciones</a><a class="footer-link footer-link--separator" href="">Política de Privacidad</a><a class="footer-link footer-link--separator" href="">Anuncie aquí</a><a class="footer-link" href="">Principios éticos</a>
+            <a class="footer-link footer-link--separator" href="#">Contáctenos</a><a class="footer-link footer-link--separator" href="#">Términos y Condiciones</a><a class="footer-link footer-link--separator" href="#">Política de Privacidad</a><a class="footer-link footer-link--separator" href="#">Anuncie aquí</a><a class="footer-link" href="#">Principios éticos</a>
           </span>
         </div>
       </div>
@@ -3381,25 +3386,25 @@
           Auditado por: Comscore Asociado a: IAB Perú Licenciado por: APDAYC
         </p>
         <div class="footer-icons-contact__wrap-icons">
-          <a href="" target="_blank" rel="noreferrer nofollow">
+          <a href="#" target="_blank" rel="noreferrer nofollow">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path fill-rule="evenodd" clip-rule="evenodd" d="M17.5565 0C18.9051 0 20 1.09492 20 2.44352V17.5565C20 18.9051 18.9051 20 17.5565 20H13.3976V12.4643H15.9991L16.4941 9.23688H13.3976V7.14246C13.3976 6.25953 13.8301 5.39887 15.2171 5.39887H16.625V2.65121C16.625 2.65121 15.3473 2.43316 14.1257 2.43316C11.5754 2.43316 9.90852 3.97883 9.90852 6.77707V9.23688H7.07363V12.4643H9.90852V20H2.44352C1.09492 20 0 18.9051 0 17.5565V2.44352C0 1.09492 1.09488 0 2.44352 0H17.5565V0Z" fill="white"/>
 </svg>
 
           </a>
-          <a href="" target="_blank" rel="noreferrer nofollow">
+          <a href="#" target="_blank" rel="noreferrer nofollow">
             <svg width="23" height="18" viewBox="0 0 23 18" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M22.5152 4.25396C22.5152 2.26188 21.0499 0.659366 19.2393 0.659366C16.7868 0.544268 14.2857 0.5 11.7314 0.5C11.5986 0.5 11.4658 0.5 11.333 0.5C11.2002 0.5 11.0674 0.5 10.9346 0.5C8.38471 0.5 5.87912 0.544268 3.42665 0.659366C1.6205 0.659366 0.155216 2.27073 0.155216 4.26281C0.0445447 5.83877 -0.00415048 7.41472 0.000276358 8.99067C-0.00415048 10.5666 0.0445447 12.1426 0.150789 13.723C0.150789 15.715 1.61607 17.3308 3.42222 17.3308C5.99864 17.4504 8.64146 17.5035 11.3286 17.4991C14.0201 17.5079 16.654 17.4548 19.2349 17.3308C21.0455 17.3308 22.5107 15.715 22.5107 13.723C22.617 12.1426 22.6657 10.5666 22.6613 8.98625C22.6701 7.41029 22.6214 5.83434 22.5152 4.25396ZM9.16383 13.3334V4.63467L15.5827 8.98182L9.16383 13.3334Z" fill="white"/>
 </svg>
 
           </a>
-          <a href="" target="_blank" rel="noreferrer nofollow">
+          <a href="#" target="_blank" rel="noreferrer nofollow">
             <svg width="24" height="20" viewBox="0 0 24 20" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M23.3681 2.96296C22.5331 3.33296 21.6361 3.58296 20.6931 3.69596C21.6661 3.11375 22.3941 2.19742 22.7411 1.11796C21.827 1.66095 20.8265 2.04315 19.7831 2.24796C19.0815 1.49882 18.1522 1.00228 17.1394 0.83543C16.1267 0.668578 15.0872 0.840747 14.1823 1.32521C13.2775 1.80967 12.5579 2.57932 12.1353 3.51466C11.7126 4.45 11.6106 5.49871 11.8451 6.49796C9.9928 6.40495 8.18074 5.92351 6.52653 5.08486C4.87233 4.24622 3.41295 3.06912 2.24311 1.62996C1.84311 2.31996 1.61311 3.11996 1.61311 3.97196C1.61266 4.73895 1.80154 5.4942 2.16299 6.17069C2.52443 6.84718 3.04727 7.42399 3.68511 7.84996C2.94539 7.82642 2.22198 7.62654 1.57511 7.26696V7.32696C1.57503 8.4027 1.94714 9.44533 2.62829 10.278C3.30944 11.1106 4.25768 11.6819 5.31211 11.895C4.62589 12.0807 3.90645 12.108 3.20811 11.975C3.50561 12.9006 4.0851 13.71 4.86548 14.2899C5.64585 14.8698 6.58803 15.1911 7.56011 15.209C5.90994 16.5044 3.872 17.207 1.77411 17.204C1.40249 17.2041 1.03119 17.1824 0.662109 17.139C2.79159 18.5081 5.27045 19.2348 7.80211 19.232C16.3721 19.232 21.0571 12.134 21.0571 5.97796C21.0571 5.77796 21.0521 5.57596 21.0431 5.37596C21.9544 4.71693 22.741 3.90085 23.3661 2.96596L23.3681 2.96296Z" fill="white"/>
 </svg>
 
           </a>
-          <a href="" target="_blank" rel="noreferrer nofollow">
+          <a href="#" target="_blank" rel="noreferrer nofollow">
             <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path fill-rule="evenodd" clip-rule="evenodd" d="M5.96816 0H14.7682C16.2534 0 17.6778 0.589998 18.728 1.6402C19.7782 2.69041 20.3682 4.11479 20.3682 5.6V14.4C20.3682 15.8852 19.7782 17.3096 18.728 18.3598C17.6778 19.41 16.2534 20 14.7682 20H5.96816C4.48295 20 3.05857 19.41 2.00837 18.3598C0.958162 17.3096 0.368164 15.8852 0.368164 14.4V5.6C0.368164 4.11479 0.958162 2.69041 2.00837 1.6402C3.05857 0.589998 4.48295 0 5.96816 0ZM7.70143 13.9911C8.49078 14.5185 9.41881 14.8 10.3682 14.8C11.6412 14.8 12.8621 14.2943 13.7623 13.3941C14.6625 12.4939 15.1682 11.273 15.1682 10C15.1682 9.05065 14.8866 8.12262 14.3592 7.33326C13.8318 6.54391 13.0821 5.92868 12.205 5.56538C11.328 5.20208 10.3628 5.10702 9.43173 5.29223C8.50062 5.47744 7.64534 5.9346 6.97405 6.60589C6.30276 7.27718 5.8456 8.13246 5.6604 9.06357C5.47519 9.99468 5.57024 10.9598 5.93354 11.8369C6.29684 12.714 6.91207 13.4636 7.70143 13.9911ZM14.9015 5.79776C15.0988 5.92962 15.3308 6 15.5682 6C15.8864 6 16.1916 5.87357 16.4167 5.64853C16.6417 5.42348 16.7682 5.11826 16.7682 4.8C16.7682 4.56266 16.6978 4.33066 16.5659 4.13332C16.4341 3.93598 16.2467 3.78217 16.0274 3.69134C15.8081 3.60052 15.5668 3.57676 15.3341 3.62306C15.1013 3.66936 14.8875 3.78365 14.7196 3.95147C14.5518 4.11929 14.4375 4.33311 14.3912 4.56589C14.3449 4.79867 14.3687 5.03995 14.4595 5.25922C14.5503 5.47849 14.7041 5.66591 14.9015 5.79776ZM13.7015 10C13.7015 11.8409 12.2091 13.3333 10.3682 13.3333C8.52722 13.3333 7.03483 11.8409 7.03483 10C7.03483 8.15905 8.52722 6.66667 10.3682 6.66667C12.2091 6.66667 13.7015 8.15905 13.7015 10Z" fill="white"/>
 </svg>
@@ -3415,6 +3420,19 @@
       function toggleWidgetDropdown() {
         document.querySelector(".widget-player").classList.toggle("widget-player--closed")
         document.querySelector(".widget-player").classList.toggle("widget-player--open");
+      }
+
+      function playPauseWidget() {
+        const widgetButtonPlay = document.querySelector(".widget-player__button-play");
+        const widgetButtonPause = document.querySelector(".widget-player__button-pause");
+        
+        if (widgetButtonPause.classList.contains("widget-player__button-pause--hidden")) {
+          widgetButtonPause.classList.remove("widget-player__button-pause--hidden");
+          widgetButtonPlay.classList.add("widget-player__button-play--hidden");
+        } else {
+          widgetButtonPause.classList.add("widget-player__button-pause--hidden");
+          widgetButtonPlay.classList.remove("widget-player__button-play--hidden");
+        }
       }
     </script>
   </body>

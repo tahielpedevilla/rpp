@@ -46,6 +46,19 @@
         document.querySelector(".widget-player").classList.toggle("widget-player--closed")
         document.querySelector(".widget-player").classList.toggle("widget-player--open");
       }
+
+      function playPauseWidget() {
+        const widgetButtonPlay = document.querySelector(".widget-player__button-play");
+        const widgetButtonPause = document.querySelector(".widget-player__button-pause");
+        
+        if (widgetButtonPause.classList.contains("widget-player__button-pause--hidden")) {
+          widgetButtonPause.classList.remove("widget-player__button-pause--hidden");
+          widgetButtonPlay.classList.add("widget-player__button-play--hidden");
+        } else {
+          widgetButtonPause.classList.add("widget-player__button-pause--hidden");
+          widgetButtonPlay.classList.remove("widget-player__button-play--hidden");
+        }
+      }
     </script>
   </body>
 
