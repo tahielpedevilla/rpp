@@ -1,0 +1,135 @@
+.header {
+  background-color: #232323;
+  width: 100%;
+  height: 45px;
+  font-family: $font_roobert;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #ffffff;
+
+  @media (min-width: 768px) {
+    height: 55px;
+  }
+
+  &__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    &--right {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 20px;
+    }
+
+    &--left {
+      display: none;
+      @media (min-width: 768px) {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+      }
+    }
+
+    &--desktop {
+      display: none;
+      width: 100%;
+
+      @media (min-width: 768px) {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    &--mobile {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+
+      @media (min-width: 768px) {
+        display: none;
+      }
+    }
+  }
+
+  .row-left{
+    display: flex;
+    gap: 20px;
+  }
+
+  .row-right{
+    display: flex;
+    gap: 12px;
+  }
+
+  &__only-notes-with-audio-text {
+    font-size: 14px;
+    line-height: 17px;
+    width: fit-content;
+  }
+
+  &__ultimas-noticias {
+    font-size: 15px;
+    font-weight: 700;
+
+    @media (min-width: 768px) {
+   
+
+    }
+  }
+
+  &__nav-list {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    padding: 16px;
+    gap: 16px;
+  }
+
+  &__nav-link {
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+
+    &:hover {
+      color: $color_institucional;
+    }
+  }
+
+  &__nav-button {
+
+    &--radio,
+    &--mas,
+    &--podcast {
+      background-color: transparent;
+      color: inherit;
+      border: none;
+      outline: none;
+      padding: 0;
+      cursor: pointer;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 6px;
+
+      &:hover {
+        color: $color_institucional;
+      }
+    }
+
+    &--with-icon {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    &:hover {
+      color: $color_institucional;
+    }
+  }
+}

@@ -89,7 +89,7 @@
         grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       }
 
-      & .card-primary--row {
+      & .card-primary-row {
         @media (min-width: 768px) {
           width: 100%;
         }
@@ -102,7 +102,7 @@
         }
       }
 
-      & .card-primary--row__container {
+      & .card-primary-row__container {
         @media (min-width: 768px) {
           display: flex;
           flex-direction: row-reverse;
@@ -111,7 +111,7 @@
         }
       }
 
-      & .card-primary--row__media {
+      & .card-primary-row__media {
         @media (min-width: 768px) {
           width: 75px;
           flex-shrink: 0;
@@ -120,7 +120,7 @@
         }
       }
 
-      & .card-primary--row__picture-placeholder {
+      & .card-primary-row__picture-placeholder {
         @media (min-width: 768px) {
           height: 0;
           padding-top: 100%;
@@ -130,7 +130,7 @@
         }
       }
 
-      & .card-primary--row__title {
+      & .card-primary-row__title {
         @media (min-width: 768px) {
           font-size: 15px;
           line-height: 17px;
@@ -177,7 +177,7 @@
         }
       }
 
-      & > .card-primary--row{
+      & > .card-primary-row{
         @media (min-width: 768px) {
           display: flex;
           flex-direction: row;
@@ -186,7 +186,7 @@
           border-bottom: 1px solid #CCCCCC;
         }
 
-        & .card-primary--row__data {
+        & .card-primary-row__data {
           @media (min-width: 768px) {
             flex: 1;
             padding: 0;
@@ -195,13 +195,13 @@
           }
         }
 
-        & .card-primary--row__media{
+        & .card-primary-row__media{
           @media (min-width: 768px) {
             flex: 1;
           }
         }
 
-        & .card-primary--row__container{
+        & .card-primary-row__container{
           @media (min-width: 768px) {
             display: flex;
             flex-direction: row;
@@ -284,7 +284,7 @@
     }
 
     &--lo-mas-escuchado {
-      & .card-primary--row {
+      & .card-primary-row {
         border-bottom: 1px solid #D5D5D5;
 
         &:not(:first-of-type) {
@@ -300,7 +300,7 @@
         }
       }
 
-      & .card-primary--row__container {
+      & .card-primary-row__container {
         @media (min-width: 768px) {
           display: flex;
           flex-direction: row-reverse;
@@ -309,14 +309,14 @@
         }
       }
 
-      & .card-primary--row__media {
+      & .card-primary-row__media {
         @media (min-width: 768px) {
           width: 75px;
           flex-shrink: 0;
         }
       }
 
-      & .card-primary--row__picture-placeholder {
+      & .card-primary-row__picture-placeholder {
         @media (min-width: 768px) {
           height: 0;
           position: relative;
@@ -328,7 +328,7 @@
         }
       }
 
-      & .card-primary--row__title {
+      & .card-primary-row__title {
         @media (min-width: 768px) {
           font-size: 15px;
           line-height: 17px;
@@ -339,7 +339,7 @@
     &--lo-mas-leido {
       display: none;
 
-      & .card-primary--row {
+      & .card-primary-row {
         border-bottom: 1px solid #D5D5D5;
 
         &:not(:first-of-type) {
@@ -355,7 +355,7 @@
         }
       }
 
-      & .card-primary--row__container {
+      & .card-primary-row__container {
         @media (min-width: 768px) {
           display: flex;
           flex-direction: row-reverse;
@@ -364,14 +364,14 @@
         }
       }
 
-      & .card-primary--row__media {
+      & .card-primary-row__media {
         @media (min-width: 768px) {
           width: 75px;
           flex-shrink: 0;
         }
       }
 
-      & .card-primary--row__picture-placeholder {
+      & .card-primary-row__picture-placeholder {
         @media (min-width: 768px) {
           height: 0;
           position: relative;
@@ -383,7 +383,7 @@
         }
       }
 
-      & .card-primary--row__title {
+      & .card-primary-row__title {
         @media (min-width: 768px) {
           font-size: 14px;
           line-height: 17px;

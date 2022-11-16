@@ -1,0 +1,58 @@
+.podcast {
+  font-family: $font_roobert;
+  width: 140px;
+  flex-shrink: 0;
+
+  &__picture-placeholder {
+    height: 0;
+    position: relative;
+    top: 5px;
+    padding-top: 100%;
+    overflow: hidden;
+    display: block;
+    border-radius: 6px;
+  }
+
+  &__image {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  &__data {
+    margin-top: 20px;
+
+  }
+
+  &__tag {
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 16px;
+    padding-bottom: 3px;
+    border-bottom: 2px solid $color_institucional;
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+
+  &__title {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 17px;
+    color: $texto;
+    margin-bottom: 15px;
+
+    &:hover {
+      color: rgba(43, 43, 43, 0.8);
+    }
+  }
+
+  &__episode {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 14px;
+    color: #666666;
+  }
+}

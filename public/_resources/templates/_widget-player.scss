@@ -1,0 +1,232 @@
+.widget-player {
+  position: relative;
+  z-index: 1;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 6px;
+  color: #FFFFFF;
+  background-color: #2057A0;
+  overflow: hidden;
+  transition: all cubic-bezier(0.55, 0.055, 0.675, 0.19);
+
+  &--open {
+    background-color: #1A4B8B;
+  }
+
+  @media (max-width: 768px) {
+    display: none;
+  }
+
+  &__image {
+    width: 45px;
+    height: 45px;
+    border-radius: 6px;
+  }
+
+  &__title {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 19px;
+  }
+
+  &__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 12px 12px 0 12px;
+    width: 100%;
+    background-color: $color_secundario;
+
+    &--left {
+      display: flex;
+      flex-direction: row;
+    }
+  }
+
+  &__button-play,
+  &__button-pause {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 0;
+    min-width: fit-content;
+
+    &--hidden {
+      display: none;
+    }
+
+    & svg {
+      width: 45px;
+      height: 45px;
+      fill: #FFFFFF;
+    }
+  }
+
+  &__info {
+    margin: 0;
+    margin-left: 10px;
+  }
+
+  &__status {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: fit-content;
+    gap: 6px;
+    font-size: 11px;
+  }
+
+  &__toggle-button {
+    background-color: #00000033 !important;
+    color: inherit;
+    cursor: pointer;
+    padding: 6px 0;
+    border-radius: 6px 6px 0px 0px;
+    outline: none;
+    border: none;
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+
+    & svg {
+      width: 12px !important;
+      height: 11px !important;
+    }
+  }
+
+  &__progress {
+    background-color: $color_secundario;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-top: 11px;
+    padding: 4px 12px;
+  }
+
+  &__progress-bar {
+    width: 100%;
+    height: 6px;
+    background-color: #00000033;
+    border-radius: 9999px;
+
+    &--current {
+      height: 100%;
+      background-color: $color_institucional;
+      border-radius: 9999px 0px 0px 9999px;
+    }
+  }
+
+  &__progress-time {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+    line-height: 13px;
+    margin-left: 14px;
+    gap: 2px;
+  }
+
+  &-dropdown {
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 120px;
+    z-index: 999;
+
+    &__controls {
+      background-color: $color_secundario;
+      padding: 6px 0 21px 0;
+      font-family: $font_roboto;
+      font-size: 10px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      gap: 18px;
+
+      & button {
+        cursor: pointer;
+        background-color: transparent;
+        border: none;
+        outline: none;
+      }
+
+      & svg {
+        fill: transparent;
+      }
+
+      &--back {
+        color: #FFFFFF;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        & span {
+          position: absolute;
+        }
+      }
+
+      &--play {
+        color: #FFFFFF;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        & span {
+          position: absolute;
+        }
+      }
+
+      &--advance {
+        color: #FFFFFF;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        & span {
+          position: absolute;
+        }
+      }
+    }
+
+    &-accordion {
+      width: 100%;
+      padding: 0 20px;
+
+      &__item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 18px 0;
+        border-bottom: 1px solid #FFFFFF33;
+
+        &--left {
+          display: flex;
+          align-items: center;
+          gap: 6px;
+        }
+
+        &--right {
+          display: flex;
+          align-items: center;
+        }
+      }
+
+      &__text {
+        font-size: 15px;
+        line-height: 18px;
+        font-weight: 700;
+      }
+    }
+  }
+}
