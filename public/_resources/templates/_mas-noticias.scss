@@ -1,12 +1,18 @@
 .mas-noticias {
   margin-bottom: 30px;
-
+  font-family: $font_roobert;
   @media (min-width: 768px) {
     margin-bottom: 54px;
   }
 
+  &__border-top{
+    @media (min-width: 768px) {
+      width: 74%;
+    }
+  }
+
   & .banner-mobile {
-    padding: 20px 0;
+    padding: 30px 0;
   }
 
   & .card-primary-row {
@@ -37,8 +43,13 @@
     }
 
     &--left {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+
       @media (min-width: 768px) {
         width: 50%;
+        gap: 0;
 
         & .card-primary {
           display: flex;
@@ -60,14 +71,17 @@
     }
 
     &--left-bottom {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
       @media (min-width: 768px) {
-        display: flex;
-        flex-direction: row;
+        display: grid;
         gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       }
 
       & .card-primary-row {
-        margin-top: 15px;
+        margin-top: 0px;
 
         @media (min-width: 768px) {
           &:first-of-type {
@@ -90,14 +104,14 @@
         @media (min-width: 768px) {
           width: 75px;
           flex-shrink: 0;
+          position: relative;
+          top: 15px;
         }
       }
 
       & .card-primary-row__picture-placeholder {
         @media (min-width: 768px) {
           height: 0;
-          position: relative;
-          top: 5px;
           padding-top: 100%;
           overflow: hidden;
           display: block;
@@ -116,6 +130,8 @@
     &--center {
       @media (min-width: 768px) {
         width: 25%;
+        position: relative;
+        top: 15px;
       }
 
       @media (min-width: 768px) {
@@ -169,11 +185,21 @@
     }
 
     &--right {
-      width: 25%;
+      width: 100%;
+      @media (min-width: 768px) {
+        width: 25%;
+        position: relative;
+        top: -62px;
+      }
 
       & .banner-desktop {
         height: fit-content;
         margin-bottom: 20px;
+      }
+
+      & > .setup-newsletter .button-primary-black__text{
+        flex-shrink: unset;
+
       }
     }
   }
@@ -230,7 +256,6 @@
 
   & .card-primary {
     border-bottom: 1px solid #CCCCCC;
-    margin-top: 20px;
 
     @media (min-width: 768px) {
       &:first-of-type {
@@ -256,7 +281,10 @@
     }
 
     &__title {
-      padding-bottom: 20px;
+      margin-bottom: 20px;
+      @media (min-width: 768px) {
+        margin-bottom: 5px;
+      }
     }
   }
 
@@ -269,6 +297,14 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 20px;
+    }
+  }
+
+  &-opinion{
+    border-top: 6px solid #F1F3F2;
+
+    &__title{
+      line-height: 34px;
     }
   }
 }

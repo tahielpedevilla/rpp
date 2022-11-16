@@ -1,0 +1,17 @@
+.card-opinion{
+  margin-top: 16px !important;
+  padding-bottom: 15px;
+
+  &>.card-primary-row__container{
+    align-items: flex-end;
+  }
+
+
+  & .card-primary-row__picture-placeholder{
+    top: 0;
+  }
+
+  & .card-primary-row__title{
+    padding: 0 0 11px 0;
+  }
+}

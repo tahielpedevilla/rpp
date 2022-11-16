@@ -1,61 +1,102 @@
 .setup-newsletter {
   background-color: $color_institucional;
-  padding: 20px;
+  padding: 27px 17px 21px 26px;
   border-radius: 6px;
   width: 100%;
   position: relative;
+  @media (min-width: 768px) {
+    padding: 25px 18px 21px 18px;
+  }
 
   &__top {
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
 
     &--left {
       display: flex;
       flex-direction: column;
       justify-content: center;
+      margin-right: 117px;
+      height: 118px;
+      @media (min-width: 768px) {
+        height: unset;
+        margin-right: 90px;
+      } 
     }
   }
 
   &__title {
-    font-size: 18px;
-    line-height: 22px;
     font-weight: 700;
+    font-size: 17px;
+    line-height: 21px;
     color: $texto;
+    @media (min-width: 768px) {
+      font-size: 18px;
+    } 
   }
 
   &__description {
-    font-size: 15px;
-    line-height: 19px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 17px;
     color: $texto;
-    margin-top: 8px;
+    margin-top: 4px;
+    @media (min-width: 768px) {
+      font-size: 15px;
+      line-height: 19px;
+    } 
   }
 
   &__img {
     object-fit: contain;
+    width: 143px;
+    height: 135px;
     position: absolute;
-    right: 0;
+    right: 10px;
+
+    @media (min-width: 768px) {
+      width: 145px;
+      height: 146px;
+      position: absolute;
+      right: -3px;
+      bottom: 83px;
+    }
+
   }
 
   &__buttom {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    margin-top: 15px;
-    border-radius: 9999px;
-    outline: none;
-    border: none;
+    margin-top: 17px;
     width: 100%;
-    background-color: #232323;
-    color: #FFFFFF;
-    padding: 10px 0;
+    @media (min-width: 768px) {
+      margin-top: 8px;
+    } 
+
+    & .button-primary-black{
+      padding: 11px 0 12px 0;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      font-size: 14px;
+      line-height: 17px;
+
+      @media (min-width: 768px) {
+        padding: 10px 0 9px 0;
+        font-size: 16px;
+        line-height: 21px;
+      } 
+    }
   }
 
   &__condition {
-    font-size: 12px;
+    font-weight: 400;
+    font-size: 11px;
     line-height: 13px;
     color: #4D4D4D;
-    position: relative;
-    top: 5px;
+    margin-top: 11px;
+
+    &-link{
+      border-bottom: solid 1px #4D4D4D;
+    }
   }
 }

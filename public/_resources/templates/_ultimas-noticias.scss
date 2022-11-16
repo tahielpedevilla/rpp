@@ -90,14 +90,9 @@
       }
 
       & .card-primary-row {
-        margin-top: 15px;
-
-       
         @media (min-width: 768px) {
-         
           width: 100%;
         }
-
 
         @media (min-width: 768px) {
           &:first-of-type {
@@ -120,14 +115,14 @@
         @media (min-width: 768px) {
           width: 75px;
           flex-shrink: 0;
+          position: relative;
+          top: 15px;
         }
       }
 
       & .card-primary-row__picture-placeholder {
         @media (min-width: 768px) {
           height: 0;
-          position: relative;
-          top: 5px;
           padding-top: 100%;
           overflow: hidden;
           display: block;
@@ -137,7 +132,7 @@
 
       & .card-primary-row__title {
         @media (min-width: 768px) {
-          font-size: 14px;
+          font-size: 15px;
           line-height: 17px;
         }
       }
@@ -335,7 +330,7 @@
 
       & .card-primary-row__title {
         @media (min-width: 768px) {
-          font-size: 14px;
+          font-size: 15px;
           line-height: 17px;
         }
       }
