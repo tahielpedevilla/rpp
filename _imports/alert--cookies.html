@@ -1,20 +1,20 @@
-<div class="cookies-alerta">
+<div class="alert alert--cookies" id="cookiesAlerta">
   <div class="container">
-    <div class="cookies-alerta__wrap-content">
-      <h3 class="cookies-alerta__title">Privacidad y uso de cookies</h3>
-      <p class="cookies-alerta__description">
+    <div class="alert__wrap-content">
+      <h3 class="alert__title">Privacidad y uso de cookies</h3>
+      <p class="alert__description">
         GRUPORPP gestiona este sitio web y utiliza cookies y tecnologías similares (en adelante “Cookies”) propias y de
         terceros. Acepte las condiciones para continuar navegando en nuestro sitio web sin restricción alguna; de lo
         contrario, algunas
         funciones podrían no estar disponibles. Puede obtener más información en nuestra Política de Cookies.
       </p>
-      <div class="cookies-alerta__wrap-buttons">
+      <div class="alert__wrap-buttons">
         <sergey-import src="button-primary-blue">
           <sergey-template name="text">
             Aceptar todas las cookies
           </sergey-template>
         </sergey-import>
-        <a href="#" class="cookies-alerta__link">
+        <a href="#" class="alert__link" onclick="closeAlert('cookiesAlerta')">
           Más sobre nuestra política de cookies
         </a>
       </div>

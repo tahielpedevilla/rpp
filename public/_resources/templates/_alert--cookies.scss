@@ -1,4 +1,4 @@
-.cookies-alerta {
+.alert--cookies {
   font-family: $font_roobert;
   color: $texto;
   position: fixed;
@@ -14,7 +14,7 @@
     background: transparent;
   }
 
-  &__wrap-content {
+  .alert__wrap-content {
     padding: 30px 0;
     background: #F1F3F2;
     width: 100%;
@@ -29,9 +29,9 @@
     }
   }
 
-  &__wrap-buttons {
+  .alert__wrap-buttons {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: 15px;
     font-size: 13px;
     flex-direction: column;
@@ -41,18 +41,18 @@
     }
   }
 
-  &__link {
+  .alert__link {
     font-weight: 500;
     color: $color_secundario;
   }
 
-  &__title {
+  .alert__title {
     font-weight: 700;
     font-size: 18px;
     line-height: 22px;
   }
 
-  &__description {
+  .alert__description {
     font-size: 14px;
     line-height: 18px;
   }

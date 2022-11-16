@@ -1,4 +1,4 @@
-<article class="alert alert--informative">
+<article class="alert alert--informative" id="alertInformative">
   <div class="alert__container alert--informative__container container">
     <div class="alert--informative__wrap-content" >
       <div class="alert--informative__wrap-button-and-icons">
@@ -10,7 +10,7 @@
             <sergey-template name="text">Alerta informativa</sergey-template>
           </sergey-import>
         </span>
-        <button class="alert--informative__icon-close alert__icon-close" aria-label="Cerrar alerta informativa">
+        <button class="alert--informative__icon-close alert__icon-close" aria-label="Cerrar alerta informativa" onclick="closeAlert('alertInformative')">
           <sergey-import src="icon-close"/>
         </button>
       </div>

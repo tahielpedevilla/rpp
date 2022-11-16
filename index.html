@@ -43,14 +43,21 @@
     <sergey-import src="footer" />
     <script>
       function toggleWidgetDropdown() {
-        document.querySelector(".widget-player").classList.toggle("widget-player--closed")
-        document.querySelector(".widget-player").classList.toggle("widget-player--open");
+        const widgetPlayer = document.querySelector('.widget-player');
+
+        if (widgetPlayer.classList.contains('widget-player--closed')) {
+          widgetPlayer.classList.remove('widget-player--closed');
+          widgetPlayer.classList.add('widget-player--open');
+        } else {
+          widgetPlayer.classList.remove('widget-player--open');
+          widgetPlayer.classList.add('widget-player--closed');
+        }
       }
 
       function playPauseWidget() {
         const widgetButtonPlay = document.querySelector(".widget-player__button-play");
         const widgetButtonPause = document.querySelector(".widget-player__button-pause");
-        
+
         if (widgetButtonPause.classList.contains("widget-player__button-pause--hidden")) {
           widgetButtonPause.classList.remove("widget-player__button-pause--hidden");
           widgetButtonPlay.classList.add("widget-player__button-play--hidden");
@@ -58,6 +65,14 @@
           widgetButtonPause.classList.add("widget-player__button-pause--hidden");
           widgetButtonPlay.classList.remove("widget-player__button-play--hidden");
         }
+      }
+
+      function closeAlert(id) {
+        document.querySelector(`#${id}`).classList.add("alert--closed");
+      }
+
+      function collapseAlert(id) {
+        document.querySelector(`#${id}`).classList.toggle("alert--collapsed");
       }
     </script>
   </body>

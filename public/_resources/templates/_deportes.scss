@@ -132,7 +132,7 @@
       display: flex;
       gap: 7px;
       width: 100%;
-      overflow-x: scroll;
+      overflow-x: auto;
       padding: 0 20px 15px 20px;
 
       @media (min-width: 768px) {
@@ -146,28 +146,30 @@
         border: 1px solid #FFFFFF;
         color: #FFFFFF;
 
+        & svg>path {
+          fill: #FFFFFF;
+        }
+
         &:hover,
         &:active {
-          background: unset;
-          border: 1px solid unset;
+          background: #F1F3F2;
+          border: 1px solid #F1F3F2;
+          color: #232323;
+
+          & svg>path {
+            fill: #232323;
+          }
         }
 
         &:focus {
-          border: 1px solid unset;
+          background: #F1F3F2;
+          border: 1px solid #F1F3F2;
+          color: #232323;
           padding: 0 15px;
-          background: unset;
-        }
 
-        &>.button-secondary-gray__text {
-          color: #FFFFFF;
-        }
-
-        &>.button-secondary-gray__wrap-svg-before>svg>path {
-          fill: white;
-        }
-
-        &>.button-secondary-gray__wrap-svg-after>svg>path {
-          fill: white;
+          & svg>path {
+            fill: #232323;
+          }
         }
       }
     }

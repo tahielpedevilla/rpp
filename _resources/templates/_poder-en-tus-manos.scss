@@ -92,7 +92,8 @@
       display: flex;
       gap: 7px;
       width: 100%;
-      overflow-x: scroll;
+      overflow-x: auto;
+      overflow-y: hidden;
       padding: 0 20px 15px 20px;
 
       @media (min-width: 768px) {
@@ -107,14 +108,24 @@
 
         &:hover,
         &:active {
-          background: unset;
+          background: #484848;
+          color: $color_institucional;
           border: 1px solid unset;
+
+          & svg>path {
+            fill: $color_institucional;
+          }
         }
 
         &:focus {
           border: 1px solid unset;
           padding: 0 15px;
-          background: unset;
+          background: #232323;
+          color: $color_institucional;
+
+          & svg>path {
+            fill: $color_institucional;
+          }
         }
       }
     }
