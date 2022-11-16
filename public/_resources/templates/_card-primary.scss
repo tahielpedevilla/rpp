@@ -15,7 +15,6 @@
     overflow: hidden;
     display: block;
     border-radius: 6px;
-
     @media (min-width: 768px) {
       padding-top: 54.6%;
     }
@@ -28,8 +27,6 @@
     position: absolute;
     top: 0;
     left: 0;
-
-    @media (min-width: 768px) {}
   }
 
   &__data {
