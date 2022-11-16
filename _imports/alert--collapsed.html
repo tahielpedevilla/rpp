@@ -1,4 +1,4 @@
-<article class="alert alert--livebroadcast alert--collapsed">
+<article class="alert alert--livebroadcast alert--collapsed" id="alertLivebroadcast">
   <div class="alert__container alert--collapsed__container container">
     <figure class="alert--collapsed__figure">
       <a href="#" class="alert--collapsed__img-link">
@@ -26,7 +26,7 @@
           <button class="alert--collapsed__icon alert--collapsed__icon-expand" aria-label="Expandir transmisión en vivo">
             <sergey-import src="icon-expand"/>
           </button>
-          <button class="alert--collapsed__icon alert__icon-close" aria-label="Cerrar alerta informativa">
+          <button class="alert--collapsed__icon alert__icon-close" aria-label="Cerrar alerta informativa" onclick="closeAlert('alertLivebroadcast')">
             <sergey-import src="icon-close"/>
           </button>
         </div>

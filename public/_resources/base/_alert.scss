@@ -1,6 +1,10 @@
 .alert {
   font-family: $font_roobert;
 
+  &--closed {
+    display: none;
+  }
+
   &__container {
     padding: 20px;
     display: flex;

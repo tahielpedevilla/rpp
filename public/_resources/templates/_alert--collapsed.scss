@@ -1,5 +1,4 @@
 .alert--collapsed {
-
   &__container {
     padding: 20px;
     display: flex;
@@ -92,9 +91,10 @@
     }
   }
 
-  &__badge >.badge-alert>.badge-alert__wrap-svg-before>svg{
+  &__badge>.badge-alert>.badge-alert__wrap-svg-before>svg {
     width: 15px;
     height: 11px;
+
     @media (min-width: 768px) {
       width: 19px;
       height: 14px;
