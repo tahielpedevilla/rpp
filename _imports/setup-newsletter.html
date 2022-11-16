@@ -2,16 +2,23 @@
   <div class="setup-newsletter__top">
     <div class="setup-newsletter__top--left">
       <h3 class="setup-newsletter__title">
-        Suscribirte al <br> newsletter de tus <br> noticias preferidas
+        Suscribirte al newsletter de tus noticias preferidas
       </h3>
       <p class="setup-newsletter__description">
-        Suscríbete a nuestros <br> newsletter y actualiza <br> tus  preferencias
+        Suscríbete a nuestros newsletter y actualiza tus  preferencias
       </p>
     </div>
     <img src="/assets/img/buzon.png" alt="Buzon" class="setup-newsletter__img" width="145" height="146">
   </div>
-  <button class="button-primary-black setup-newsletter__buttom" type="button">Configurar Newsletter</button>
-  <span class="setup-newsletter__condition">
-    Al suscribirte, aceptas nuestras políticas de privacidad
-  </span>
+  <div class="setup-newsletter__buttom">
+    <sergey-import src="button-primary-black">
+      <sergey-template name="text">
+        Configurar Newsletter
+      </sergey-template>
+    </sergey-import>
+  </div>
+  <div class="setup-newsletter__condition">
+    Al suscribirte, aceptas nuestras
+    <a class="setup-newsletter__condition-link" href="#">políticas de privacidad</a>
+  </div>
 </div>

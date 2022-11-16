@@ -14,7 +14,6 @@
     flex-direction: row-reverse;
     gap: 14px;
     justify-content: space-between;
-
     @media (min-width: 768px) {
       display: unset;
     }
@@ -22,10 +21,12 @@
 
   &__media {
     width: 75px;
+    height: 75px;
     flex-shrink: 0;
 
     @media (min-width: 768px) {
       width: 100%;
+      height: unset;
     }
   }
 
@@ -72,15 +73,17 @@
     padding-bottom: 3px;
     border-bottom: 2px solid $color_institucional;
     display: inline-block;
+    &:hover {
+      color: rgba(43, 43, 43, 0.8);
+    }
   }
 
   &__title {
     font-weight: 700;
     color: $texto;
     padding: 10px 0 15px 0;
-    font-size: 14px;
+    font-size: 15px;
     line-height: 17px;
-
     transition: all 0.15s;
 
     &:hover {

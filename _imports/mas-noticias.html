@@ -1,5 +1,6 @@
 <section class="mas-noticias container">
-  <div class="mas-noticias-container border-top">
+  <div class="mas-noticias-container">
+    <div class=" mas-noticias__border-top border-top"></div>
     <header class="mas-noticias-header">
       <h2 class="mas-noticias-header__title title">Más noticias</h2>
     </header>
@@ -7,7 +8,7 @@
       <div class="mas-noticias__second-block--left">
         <sergey-import src="card-primary">
           <sergey-template name="image">
-            assets/img/card-9.png
+            assets/img/card-13.png
           </sergey-template>
           <sergey-template name="alt-img">Imagen artículo</sergey-template>
           <sergey-template name="tag">Lima</sergey-template>
@@ -19,24 +20,24 @@
         </sergey-import>
         <sergey-import src="card-primary">
           <sergey-template name="image">
-            assets/img/card-9.png
+            assets/img/card-14.png
           </sergey-template>
           <sergey-template name="alt-img">Imagen artículo</sergey-template>
           <sergey-template name="tag">Lima</sergey-template>
           <sergey-template name="title">
-            RPP Verifica | César Combina: "[En San Isidro] hemos pasado de tener 1400 serenazgos a solo 700" [Falso]
+            ¿Cuáles son las interrogantes que persisten sobre la viruela del mono?
           </sergey-template>
           <sergey-template name="author">Nombre y Apellido</sergey-template>
           <sergey-template name="hour">12:23 hs</sergey-template>
         </sergey-import>
         <sergey-import src="card-primary">
           <sergey-template name="image">
-            assets/img/card-9.png
+            assets/img/card-15.png
           </sergey-template>
           <sergey-template name="alt-img">Imagen artículo</sergey-template>
           <sergey-template name="tag">Lima</sergey-template>
           <sergey-template name="title">
-            RPP Verifica | César Combina: "[En San Isidro] hemos pasado de tener 1400 serenazgos a solo 700" [Falso]
+            RCristiano Ronaldo descartó jugar en Turquía: "No quiere venir a jugar al Fenerbahce"
           </sergey-template>
           <sergey-template name="author">Nombre y Apellido</sergey-template>
           <sergey-template name="hour">12:23 hs</sergey-template>
@@ -44,106 +45,99 @@
         <div class="mas-noticias__second-block--left-bottom">
           <sergey-import src="card-primary-row">
             <sergey-template name="image">
-              /assets/img/hands.png
+              /assets/img/card-16.png
             </sergey-template>
             <sergey-template name="alt-img">Imagen artículo</sergey-template>
             <sergey-template name="tag">Actualidad</sergey-template>
             <sergey-template name="title">
-              Huamanga: Germán Martinelli y Percy Rivas debaten sus propuestas para la alcaldía provincial
+              “La pandemia aún no termina”: padres de familia en contra de eliminar el uso obligatorio de mascarillas en colegios
             </sergey-template>
             <sergey-template name="author">Nombre y Apellido</sergey-template>
             <sergey-template name="hour">12:23 hs</sergey-template>
+            <sergey-template name="icon">
+              <sergey-import src="news-audio-player"/>
+             </sergey-template>
           </sergey-import>
           <sergey-import src="card-primary-row">
             <sergey-template name="image">
-              /assets/img/hands.png
+              /assets/img/card-17.png
             </sergey-template>
             <sergey-template name="alt-img">Imagen artículo</sergey-template>
             <sergey-template name="tag">Actualidad</sergey-template>
             <sergey-template name="title">
-              Huamanga: Germán Martinelli y Percy Rivas debaten sus propuestas para la alcaldía provincial
+              Miraflores: ciudadanos se movilizan por los 30 años de la captura del terrorista Abimael Guzmán
             </sergey-template>
             <sergey-template name="author">Nombre y Apellido</sergey-template>
             <sergey-template name="hour">12:23 hs</sergey-template>
+            <sergey-template name="icon">
+              <sergey-import src="news-audio-player"/>
+             </sergey-template>
           </sergey-import>
         </div>
       </div>
       <div class="mas-noticias__second-block--center">
         <sergey-import src="banner-mobile">
-          <sergey-template name="mobileRes">320x250</sergey-template>
+          <sergey-template name="mobileRes">300x250</sergey-template>
         </sergey-import>
         <sergey-import src="banner-desktop">
           <sergey-template name="desktopRes">300x250</sergey-template>
         </sergey-import>
-        <div class="mas-noticias__tabs">
-          <button class="mas-noticias__tabs--item-active">Lo más leído</button>
-          <button class="mas-noticias__tabs--item-reposo">
-            <sergey-import src="podcast-icon" />
-            <span>Lo más escuchado</span>
-          </button>
+
+        <div class="mas-noticias-opinion">
+          <h3 class="mas-noticias-opinion__title title">Opinion</h3>
+          <sergey-import src="card-opinion">
+            <sergey-template name="image">
+              /assets/img/card-opinion-1.png
+            </sergey-template>
+            <sergey-template name="alt-img">Imagen artículo</sergey-template>
+            <sergey-template name="title">
+              Chile: miles de personas homenajean a Salvador Allende a 49 años del golpe militar de Pinochet
+            </sergey-template>
+            <sergey-template name="author">Nombre y Apellido</sergey-template>
+          </sergey-import>
+          <sergey-import src="card-opinion">
+            <sergey-template name="image">
+              /assets/img/card-opinion-2.png
+            </sergey-template>
+            <sergey-template name="alt-img">Imagen artículo</sergey-template>
+            <sergey-template name="title">
+              Al menos 18 muertos en choque entre tráiler y autobús en el noreste de México
+            </sergey-template>
+            <sergey-template name="author">Nombre y Apellido</sergey-template>
+          </sergey-import>
+          <sergey-import src="card-opinion">
+            <sergey-template name="image">
+              /assets/img/card-opinion-3.png
+            </sergey-template>
+            <sergey-template name="alt-img">Imagen artículo</sergey-template>
+            <sergey-template name="title">
+              Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
+            </sergey-template>
+            <sergey-template name="author">Nombre y Apellido</sergey-template>
+          </sergey-import>
+          <sergey-import src="card-opinion">
+            <sergey-template name="image">
+              /assets/img/card-opinion-4.png
+            </sergey-template>
+            <sergey-template name="alt-img">Imagen artículo</sergey-template>
+            <sergey-template name="title">
+              JEE de Trujillo archivó pedidos de exclusión contra César Acuña por audios con Lady Camones
+            </sergey-template>
+            <sergey-template name="author">Nombre y Apellido</sergey-template>
+          </sergey-import>
+          <sergey-import src="card-opinion">
+            <sergey-template name="image">
+              /assets/img/card-opinion-1.png
+            </sergey-template>
+            <sergey-template name="alt-img">Imagen artículo</sergey-template>
+            <sergey-template name="title">
+              Promulgan la Ley del Teletrabajo: ¿qué beneficios trae la norma para los trabajadores?
+            </sergey-template>
+            <sergey-template name="author">Nombre y Apellido</sergey-template>
+          </sergey-import>
         </div>
-        <sergey-import src="card-primary-row">
-          <sergey-template name="image">
-            /assets/img/hands.png
-          </sergey-template>
-          <sergey-template name="alt-img">Imagen artículo</sergey-template>
-          <sergey-template name="tag">Actualidad</sergey-template>
-          <sergey-template name="title">
-            Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-          </sergey-template>
-          <sergey-template name="author">Nombre y Apellido</sergey-template>
-          <sergey-template name="hour">12:23 hs</sergey-template>
-        </sergey-import>
-        <sergey-import src="card-primary-row">
-          <sergey-template name="image">
-            /assets/img/hands.png
-          </sergey-template>
-          <sergey-template name="alt-img">Imagen artículo</sergey-template>
-          <sergey-template name="tag">Actualidad</sergey-template>
-          <sergey-template name="title">
-            Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-          </sergey-template>
-          <sergey-template name="author">Nombre y Apellido</sergey-template>
-          <sergey-template name="hour">12:23 hs</sergey-template>
-        </sergey-import>
-        <sergey-import src="card-primary-row">
-          <sergey-template name="image">
-            /assets/img/hands.png
-          </sergey-template>
-          <sergey-template name="alt-img">Imagen artículo</sergey-template>
-          <sergey-template name="tag">Actualidad</sergey-template>
-          <sergey-template name="title">
-            Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-          </sergey-template>
-          <sergey-template name="author">Nombre y Apellido</sergey-template>
-          <sergey-template name="hour">12:23 hs</sergey-template>
-        </sergey-import>
-        <sergey-import src="card-primary-row">
-          <sergey-template name="image">
-            /assets/img/hands.png
-          </sergey-template>
-          <sergey-template name="alt-img">Imagen artículo</sergey-template>
-          <sergey-template name="tag">Actualidad</sergey-template>
-          <sergey-template name="title">
-            Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-          </sergey-template>
-          <sergey-template name="author">Nombre y Apellido</sergey-template>
-          <sergey-template name="hour">12:23 hs</sergey-template>
-        </sergey-import>
-        <sergey-import src="card-primary-row">
-          <sergey-template name="image">
-            /assets/img/hands.png
-          </sergey-template>
-          <sergey-template name="alt-img">Imagen artículo</sergey-template>
-          <sergey-template name="tag">Actualidad</sergey-template>
-          <sergey-template name="title">
-            Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-          </sergey-template>
-          <sergey-template name="author">Nombre y Apellido</sergey-template>
-          <sergey-template name="hour">12:23 hs</sergey-template>
-        </sergey-import>
         <sergey-import src="banner-mobile">
-          <sergey-template name="mobileRes">300x600</sergey-template>
+          <sergey-template name="mobileRes">300x250</sergey-template>
         </sergey-import>
       </div>
       <div class="mas-noticias__second-block--right">
@@ -155,9 +149,6 @@
     </div>
   </div>
   <div>
-    <sergey-import src="banner-mobile">
-      <sergey-template name="mobileRes">320x608</sergey-template>
-    </sergey-import>
     <sergey-import src="banner-desktop">
       <sergey-template name="desktopRes">970x200</sergey-template>
     </sergey-import>
