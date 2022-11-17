@@ -1,11 +1,12 @@
 .mas-noticias {
   margin-bottom: 30px;
   font-family: $font_roobert;
+
   @media (min-width: 768px) {
     margin-bottom: 54px;
   }
 
-  &__border-top{
+  &__border-top {
     @media (min-width: 768px) {
       width: 74%;
     }
@@ -74,6 +75,7 @@
       display: flex;
       flex-direction: column;
       gap: 15px;
+
       @media (min-width: 768px) {
         display: grid;
         gap: 20px;
@@ -186,6 +188,7 @@
 
     &--right {
       width: 100%;
+
       @media (min-width: 768px) {
         width: 25%;
         position: relative;
@@ -197,7 +200,7 @@
         margin-bottom: 20px;
       }
 
-      & > .setup-newsletter .button-primary-black__text{
+      &>.setup-newsletter .button-primary-black__text {
         flex-shrink: unset;
 
       }
@@ -206,7 +209,7 @@
 
   &__third-block {
     & .banner-desktop {
-      margin: 30px 0 50px;
+      margin: 30px 0 0;
     }
   }
 
@@ -282,6 +285,7 @@
 
     &__title {
       margin-bottom: 20px;
+
       @media (min-width: 768px) {
         margin-bottom: 5px;
       }
@@ -300,10 +304,10 @@
     }
   }
 
-  &-opinion{
+  &-opinion {
     border-top: 6px solid #F1F3F2;
 
-    &__title{
+    &__title {
       line-height: 34px;
     }
   }

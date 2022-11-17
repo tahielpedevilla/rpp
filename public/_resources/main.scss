@@ -9,6 +9,8 @@
 @import "base/_grid";
 @import "base/_globals";
 @import "base/_alert";
+@import "base/_slider";
+@import "base/_tabs";
 
 /*
   Templates
@@ -17,6 +19,7 @@
 @import "templates/banner-top";
 @import "templates/banner-mobile";
 @import "templates/banner-desktop";
+@import "templates/menu";
 @import "templates/header";
 @import "templates/switch";
 @import "templates/main-borrar";
@@ -25,6 +28,7 @@
 @import "templates/salud";
 @import "templates/card-primary";
 @import "templates/button-secondary-gray";
+@import "templates/card-primary-row";
 @import "templates/sub-header";
 @import "templates/widget-player";
 @import "templates/home-news-card-large";
@@ -56,7 +60,5 @@
 @import "templates/alert--informative";
 @import "templates/alert--cookies";
 @import "templates/setup-newsletter";
-@import "templates/card-primary-row";
-@import "templates/card-primary-row--overlay";
 @import "templates/card-opinion";
-@import "templates/menu";
+@import "templates/card-primary-row--overlay";

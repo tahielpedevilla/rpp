@@ -1,19 +1,19 @@
-.card-primary-row--overlay{
+.card-primary-row--overlay {
   padding-bottom: 0;
 
-  &__media{
+  &__media {
     position: relative;
     height: 75px;
   }
 
-  &__overlay{
+  &__overlay {
     position: absolute;
     top: 5px;
     width: 100%;
     height: 100%;
   }
 
-  &__number{
+  &__number {
     font-style: normal;
     font-weight: 700;
     font-size: 33px;
@@ -26,4 +26,3 @@
     padding: 0 8px;
   }
 }
-

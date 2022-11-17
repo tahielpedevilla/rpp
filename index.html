@@ -27,7 +27,6 @@
     <sergey-import src="live-carousel" />
     <sergey-import src="alert--informative" />
     <!-- <sergey-import src="alert--cookies" /> -->
-    <sergey-import src="alert--collapsed" />
     <sergey-import src="alert--livebroadcast" />
     <main>
       <sergey-import src="ultimas-noticias" />
@@ -68,12 +67,50 @@
         }
       }
 
+      function collapseAlert(id) {
+        document.querySelector(`#${id}`).classList.toggle("alert--collapsed");
+      }
+
       function closeAlert(id) {
         document.querySelector(`#${id}`).classList.add("alert--closed");
       }
 
-      function collapseAlert(id) {
-        document.querySelector(`#${id}`).classList.toggle("alert--collapsed");
+      function toggleMenu() {
+        const menu = document.querySelector('.menu');
+
+        menu.classList.toggle('menu--open');
+      }
+
+      /**
+       * Tabs.
+       */
+      window.addEventListener('DOMContentLoaded', onloadTabs);
+
+      function onloadTabs() {
+        var tabs = document.querySelectorAll('[role="tab"]');
+        var tabList = document.querySelector('[role="tablist"]');
+
+        tabs.forEach(function (tab) {
+          tab.addEventListener('click', changeTabs, false);
+        });
+      }
+
+      function changeTabs(e) {
+        var target = e.currentTarget;
+        var parent = target.parentNode;
+        var grandparent = parent.parentNode;
+
+        parent.querySelectorAll('[aria-selected="true"]').forEach(function (tab) {
+          return tab.setAttribute('aria-selected', false);
+        });
+
+        target.setAttribute('aria-selected', true);
+
+        grandparent.querySelectorAll('[role="tabpanel"]').forEach(function (panel) {
+          return panel.setAttribute('hidden', true);
+        });
+
+        grandparent.parentNode.querySelector('#' + target.getAttribute('aria-controls')).removeAttribute('hidden');
       }
     </script>
   </body>

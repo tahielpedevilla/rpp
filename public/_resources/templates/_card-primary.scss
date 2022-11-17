@@ -15,6 +15,7 @@
     overflow: hidden;
     display: block;
     border-radius: 6px;
+
     @media (min-width: 768px) {
       padding-top: 54.6%;
     }
@@ -44,6 +45,7 @@
     padding-bottom: 3px;
     border-bottom: 2px solid $color_institucional;
     display: inline-block;
+
     &:hover {
       color: rgba(43, 43, 43, 0.8);
     }

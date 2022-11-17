@@ -1,60 +1,84 @@
-.menu{
+.menu {
   font-family: $font_roobert;
   color: $texto;
-  position: absolute;
+  position: fixed;
+  right: 100%;
   top: 0;
+  bottom: 0;
   background: #FFFFFF;
   width: 100%;
-  z-index: 10000000000;
+  overflow-y: auto;
+  z-index: 100;
+  transition: transform .25s;
+  transform: translate(-5%, 0);
+
   @media (min-width: 768px) {
     width: 360px;
+
+    &::-webkit-scrollbar-thumb {
+      background: #dadada;
+      background-clip: padding-box;
+      border: 4px solid transparent;
+      border-radius: 8px;
+      box-shadow: none;
+      min-height: 50px;
+    }
+
+    &::-webkit-scrollbar {
+      width: 16px;
+    }
   }
 
-  &__titles{
+  &--open {
+    transform: translate(100%, 0);
+  }
+
+  &__titles {
     font-weight: 700;
     font-size: 15px;
     line-height: 18px;
   }
 
-  &-top{
+  &-top {
     background-color: $color_institucional;
     padding: 9px 25px 30px 20px;
 
-    &__top{
+    &__top {
       display: flex;
       align-items: center;
       justify-content: space-between;
     }
 
-    &__icon-close, &__icon-search{
+    &__icon-close,
+    &__icon-search {
       border: none;
       background: transparent;
       cursor: pointer;
     }
-  
-    &__icon-close > svg{
+
+    &__icon-close>svg {
       width: 16px;
       height: 16px;
     }
-  
-    &__icon-rpp > svg > path:first-of-type{
+
+    &__icon-rpp>svg>path:first-of-type {
       fill: $texto;
     }
-  
-    &__icon-rpp > svg > path:not(:first-child){
-      fill:#FFFFFF;
+
+    &__icon-rpp>svg>path:not(:first-child) {
+      fill: #FFFFFF;
     }
 
-    &__icon-search > svg{
+    &__icon-search>svg {
       width: 14px;
       height: 14px;
     }
 
-    &__center{
+    &__center {
       display: flex;
       position: relative;
 
-      &-text{
+      &-text {
         font-weight: 700;
         font-size: 17px;
         line-height: 21px;
@@ -63,15 +87,15 @@
         margin-bottom: 20px;
       }
 
-      &-image{
+      &-image {
         position: absolute;
 
-        &--left{
+        &--left {
           right: 35px;
 
         }
 
-        &--right{
+        &--right {
           right: 0;
           bottom: 10px;
 
@@ -80,25 +104,27 @@
       }
     }
 
-    &__bottom{
+    &__bottom {
       display: flex;
       align-items: center;
       flex-direction: column;
       gap: 24px;
 
-      & > .button-primary-black{
+      &>.button-primary-black {
         font-size: 14px;
         line-height: 17px;
         padding: 11px 68px 12px 68px;
 
       }
 
-      &-icons{
+      &-icons {
         display: flex;
         align-items: center;
         gap: 30px;
-        &  path{
-          fill:  #2B2B2B;;
+
+        & path {
+          fill: #2B2B2B;
+          ;
         }
       }
 
@@ -106,12 +132,12 @@
     }
   }
 
-  &-center{
+  &-center {
     padding: 24px 11px 18px 20px;
     display: flex;
     gap: 23px;
 
-    &__wrap-list{
+    &__wrap-list {
       display: flex;
       flex-direction: column;
       gap: 7px;
@@ -119,30 +145,30 @@
 
     }
 
-    &__list{
+    &__list {
       list-style: none;
       padding: 0;
     }
 
-    &__link{
+    &__link {
       font-weight: 500;
       font-size: 15px;
       line-height: 35px;
       transition: all 0.2s;
 
-      &:hover{
+      &:hover {
         border-bottom: 2px solid #FFE000;
       }
     }
   }
 
-  &-bottom{
+  &-bottom {
     border-top: 1px solid #CCCCCC;
     margin: 0 20px;
     margin-bottom: 32px;
     padding-top: 26px;
 
-    &__container-boxes{
+    &__container-boxes {
       display: flex;
       flex-direction: column;
       gap: 15px;
@@ -150,12 +176,12 @@
       margin-bottom: 13px;
     }
 
-    &__wrap-boxes{
+    &__wrap-boxes {
       display: flex;
       gap: 15px;
     }
 
-    &__box{
+    &__box {
       box-sizing: border-box;
       width: 100%;
       height: 70px;
@@ -168,28 +194,28 @@
       display: flex;
       align-items: center;
 
-      &--one{
+      &--one {
         background: #4747F5;
       }
 
-      &--two{
+      &--two {
         background: #58BBB5;
       }
 
-      &--three{
+      &--three {
         background: #D35384;
       }
 
-      &--four{
+      &--four {
         background: #4593A8;
       }
 
-      &--five{
+      &--five {
         background: #78A87F;
       }
     }
-    
-    &__legales{
+
+    &__legales {
       font-weight: 400;
       font-size: 11px;
       line-height: 15px;

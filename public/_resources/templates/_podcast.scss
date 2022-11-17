@@ -35,6 +35,10 @@
     border-bottom: 2px solid $color_institucional;
     display: inline-block;
     margin-bottom: 12px;
+
+    &:hover {
+      color: rgba(43, 43, 43, 0.8);
+    }
   }
 
   &__title {

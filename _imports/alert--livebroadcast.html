@@ -1,34 +1,40 @@
-<article class="alert alert--livebroadcast" id="alertLivebroadcast">
-<div class="alert__container alert--livebroadcast__container container">
-  <figure class="alert--livebroadcast__figure">
-    <a href="#" class="alert--livebroadcast__img-link">
-      <span class="alert--livebroadcast__picture-placeholder">
-        <img src="/assets/img/background-deportes.png" class="alert--livebroadcast__image" alt="Imagen artículo"/>
-      </span>
-    </a>
-  </figure>
-  <div class="alert--livebroadcast__wrap-content" >
-    <div class="alert--livebroadcast__wrap-button-and-icons">
-      <span class="alert--livebroadcast__badge">
-        <sergey-import src="badge-alert">
-          <sergey-template name="icon">
-            <sergey-import src="icon-en-vivo"/>
-          </sergey-template>
-          <sergey-template name="text">En vivo</sergey-template>
-        </sergey-import>
-      </span>
-      <div class="alert--livebroadcast__icons">
-        <button class="alert--livebroadcast__icon alert--livebroadcast__icon-collapse" aria-label="Minimizar transmisión en vivo">
-          <sergey-import src="icon-collapse"/>
-        </button>
-        <button class="alert--livebroadcast__icon alert__icon-close" aria-label="Cerrar alerta informativa" onclick="closeAlert('alertLivebroadcast')">
-          <sergey-import src="icon-close"/>
-        </button>
+<article class="alert alert--livebroadcast alert--collapsed" id="alertLivebroadcast">
+  <div class="alert__container container">
+    <figure class="alert__figure">
+      <a href="#" class="alert__img-link">
+        <span class="alert__picture-placeholder">
+          <img src="/assets/img/background-deportes.png" class="alert__image" alt="Imagen artículo" />
+        </span>
+      </a>
+    </figure>
+    <div class="alert__wrap-content">
+      <div class="alert__wrap-button-and-icons">
+        <span class="alert__badge">
+          <sergey-import src="badge-alert">
+            <sergey-template name="icon">
+              <sergey-import src="icon-en-vivo" />
+            </sergey-template>
+            <sergey-template name="text">En vivo</sergey-template>
+          </sergey-import>
+        </span>
+        <div class="alert__icons">
+          <button class="alert__icon alert__icon-expand" aria-label="Expandir transmisión en vivo"
+            onclick="collapseAlert('alertLivebroadcast')">
+            <sergey-import src="icon-expand" />
+          </button>
+          <button class="alert__icon alert__icon-collapse" aria-label="Minimizar transmisión en vivo"
+            onclick="collapseAlert('alertLivebroadcast')">
+            <sergey-import src="icon-collapse" />
+          </button>
+          <button class="alert__icon alert__icon-close" aria-label="Cerrar alerta informativa"
+            onclick="closeAlert('alertLivebroadcast')">
+            <sergey-import src="icon-close" />
+          </button>
+        </div>
       </div>
+      <a href="#">
+        <h2 class="alert__title">Casemiro rompió en llanto en su despedida en Real Madrid: "Un día volveré"</h2>
+      </a>
     </div>
-    <a href="#">
-      <h2 class="alert--livebroadcast__title">Casemiro rompió en llanto en su despedida en Real Madrid: "Un día volveré"</h2>
-    </a>
   </div>
-</div>
 </article>

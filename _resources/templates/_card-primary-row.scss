@@ -14,6 +14,7 @@
     flex-direction: row-reverse;
     gap: 14px;
     justify-content: space-between;
+
     @media (min-width: 768px) {
       display: unset;
     }
@@ -26,7 +27,7 @@
 
     @media (min-width: 768px) {
       width: 100%;
-      height: unset;
+      height: auto;
     }
   }
 
@@ -73,6 +74,7 @@
     padding-bottom: 3px;
     border-bottom: 2px solid $color_institucional;
     display: inline-block;
+
     &:hover {
       color: rgba(43, 43, 43, 0.8);
     }
@@ -84,6 +86,7 @@
     padding: 10px 0 15px 0;
     font-size: 15px;
     line-height: 17px;
+
     transition: all 0.15s;
 
     &:hover {
@@ -136,5 +139,51 @@
     top: 1px;
     margin-right: 7px;
     margin-left: 6.5px;
+  }
+}
+
+[role="tabpanel"] {
+  .card-primary-row {
+    border-bottom: 1px solid #D5D5D5;
+
+    &:not(:first-of-type) {
+      margin-top: 15px;
+    }
+
+    &__container {
+      @media (min-width: 768px) {
+        display: flex;
+        flex-direction: row-reverse;
+        gap: 14px;
+        justify-content: space-between;
+      }
+    }
+
+    &__media {
+      @media (min-width: 768px) {
+        width: 75px;
+        height: 75px;
+        flex-shrink: 0;
+      }
+    }
+
+    &__picture-placeholder {
+      @media (min-width: 768px) {
+        height: 0;
+        position: relative;
+        top: 5px;
+        padding-top: 100%;
+        overflow: hidden;
+        display: block;
+        border-radius: 6px;
+      }
+    }
+
+    &__title {
+      @media (min-width: 768px) {
+        font-size: 14px;
+        line-height: 17px;
+      }
+    }
   }
 }

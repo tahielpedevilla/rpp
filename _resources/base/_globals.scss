@@ -1,4 +1,4 @@
-.title{
+.title {
   font-family: $font_roobert;
   font-style: normal;
   font-weight: 700;
@@ -6,12 +6,14 @@
   line-height: 30px;
   color: $texto;
   padding-top: 10px;
+
   @media (min-width: 768px) {
     font-size: 34px;
     line-height: 41px;
-  } 
+    white-space: nowrap;
+  }
 }
 
-.border-top{
+.border-top {
   border-top: 6px solid $color_institucional;
 }

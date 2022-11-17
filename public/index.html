@@ -84,7 +84,7 @@
   <div class="container">
     <div class="sub-header__wrapper">
       <div class="sub-header__wrapper--left">
-        <button class="sub-header__button sub-header__button--menu">
+        <button class="sub-header__button sub-header__button--menu" onclick="toggleMenu()" aria-label="Abrir menú">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M3 5H21M3 12H21M3 19H21" stroke="black" stroke-width="1.5" stroke-linecap="round"
               stroke-linejoin="round" />
@@ -156,14 +156,14 @@
         </div>
       </div>
     </div>
-    <button onclick="playPauseWidget()" class="widget-player__button-play" aria-label="Play">
+    <button onclick="playPauseWidget()" class="widget-player__button-play" aria-label="Play/Pause">
       <svg width="62" height="62" viewBox="0 0 62 62" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path
           d="M23.25 44.95L44.95 31L23.25 17.05V44.95ZM31 62C26.7117 62 22.6817 61.1857 18.91 59.5572C15.1383 57.9307 11.8575 55.7225 9.0675 52.9325C6.2775 50.1425 4.06927 46.8617 2.4428 43.09C0.814267 39.3183 0 35.2883 0 31C0 26.7117 0.814267 22.6817 2.4428 18.91C4.06927 15.1383 6.2775 11.8575 9.0675 9.0675C11.8575 6.2775 15.1383 4.06823 18.91 2.4397C22.6817 0.813233 26.7117 0 31 0C35.2883 0 39.3183 0.813233 43.09 2.4397C46.8617 4.06823 50.1425 6.2775 52.9325 9.0675C55.7225 11.8575 57.9307 15.1383 59.5572 18.91C61.1857 22.6817 62 26.7117 62 31C62 35.2883 61.1857 39.3183 59.5572 43.09C57.9307 46.8617 55.7225 50.1425 52.9325 52.9325C50.1425 55.7225 46.8617 57.9307 43.09 59.5572C39.3183 61.1857 35.2883 62 31 62Z" />
       </svg>
     </button>
     <button onclick="playPauseWidget()" class="widget-player__button-pause widget-player__button-pause--hidden"
-      aria-label="Pause">
+      aria-label="Play/Pause">
       <svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path
           d="M22.5 0C10.0748 0 0 10.0748 0 22.5C0 34.9252 10.0748 45 22.5 45C34.9252 45 45 34.9252 45 22.5C45 10.0748 34.9252 0 22.5 0ZM18.4821 30.1339C18.4821 30.3549 18.3013 30.5357 18.0804 30.5357H15.6696C15.4487 30.5357 15.2679 30.3549 15.2679 30.1339V14.8661C15.2679 14.6451 15.4487 14.4643 15.6696 14.4643H18.0804C18.3013 14.4643 18.4821 14.6451 18.4821 14.8661V30.1339ZM29.7321 30.1339C29.7321 30.3549 29.5513 30.5357 29.3304 30.5357H26.9196C26.6987 30.5357 26.5179 30.3549 26.5179 30.1339V14.8661C26.5179 14.6451 26.6987 14.4643 26.9196 14.4643H29.3304C29.5513 14.4643 29.7321 14.6451 29.7321 14.8661V30.1339Z" />
@@ -265,14 +265,13 @@
     <div class="menu">
   <div class="menu-top">
     <div class="menu-top__top">
-      <button class="menu-top__icon-close" aria-label="Cerrar menú">
+      <button class="menu-top__icon-close" aria-label="Cerrar menú" onclick="toggleMenu()">
         <svg width="13" height="14" viewBox="0 0 13 14" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M7.46993 7.34074L12.844 1.96665C12.9502 1.84264 13.0057 1.68311 12.9994 1.51996C12.9931 1.35681 12.9255 1.20204 12.81 1.08659C12.6946 0.971141 12.5398 0.903506 12.3767 0.897204C12.2135 0.890902 12.054 0.946398 11.93 1.0526L6.55588 6.42669L1.1818 1.04612C1.05972 0.924047 0.894162 0.855469 0.721529 0.855469C0.548896 0.855469 0.383334 0.924047 0.261264 1.04612C0.139193 1.16819 0.0706152 1.33375 0.0706152 1.50638C0.0706152 1.67902 0.139193 1.84458 0.261264 1.96665L5.64183 7.34074L0.261264 12.7148C0.193402 12.7729 0.138287 12.8445 0.0993762 12.9249C0.0604654 13.0053 0.0385995 13.0929 0.035151 13.1822C0.0317026 13.2715 0.0467458 13.3605 0.0793369 13.4437C0.111928 13.5269 0.161363 13.6024 0.224539 13.6656C0.287716 13.7288 0.363269 13.7782 0.446457 13.8108C0.529645 13.8434 0.618672 13.8584 0.70795 13.855C0.797228 13.8515 0.88483 13.8297 0.965256 13.7908C1.04568 13.7519 1.1172 13.6967 1.17531 13.6289L6.55588 8.25479L11.93 13.6289C12.054 13.7351 12.2135 13.7906 12.3767 13.7843C12.5398 13.778 12.6946 13.7103 12.81 13.5949C12.9255 13.4794 12.9931 13.3247 12.9994 13.1615C13.0057 12.9984 12.9502 12.8388 12.844 12.7148L7.46993 7.34074Z" fill="#232323"/>
 </svg>
 
       </button>
-
-      <a class="menu-top__icon-rpp" href="#" >
+      <a class="menu-top__icon-rpp" href="#">
         <svg
   width="60"
   height="60"
@@ -303,23 +302,19 @@
 </svg>
 
       </a>
-
       <button class="menu-top__icon-search" aria-label="Buscar en el menú">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M11.5 11.5L15 15M1 7C1 7.78793 1.15519 8.56815 1.45672 9.2961C1.75825 10.0241 2.20021 10.6855 2.75736 11.2426C3.31451 11.7998 3.97595 12.2417 4.7039 12.5433C5.43185 12.8448 6.21207 13 7 13C7.78793 13 8.56815 12.8448 9.2961 12.5433C10.0241 12.2417 10.6855 11.7998 11.2426 11.2426C11.7998 10.6855 12.2417 10.0241 12.5433 9.2961C12.8448 8.56815 13 7.78793 13 7C13 5.4087 12.3679 3.88258 11.2426 2.75736C10.1174 1.63214 8.5913 1 7 1C5.4087 1 3.88258 1.63214 2.75736 2.75736C1.63214 3.88258 1 5.4087 1 7V7Z" stroke="#2B2B2B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-
+        
       </button>
     </div>
-
     <div class="menu-top__center">
       <p class="menu-top__center-text">Suscribirte al newsletter de tus noticias preferidas</p>
       <div>
-        <img class="menu-top__center-image menu-top__center-image--left" src="/assets/img/img-menu-1.png" alt="imagen-menu">
-        <img class="menu-top__center-image menu-top__center-image--right" src="/assets/img/img-menu-2.png" alt="imagen-menu">
+        <img class="menu-top__center-image menu-top__center-image--left" src="/assets/img/img-menu-1.png"
+          alt="imagen-menu">
+        <img class="menu-top__center-image menu-top__center-image--right" src="/assets/img/img-menu-2.png"
+          alt="imagen-menu">
       </div>
     </div>
-
     <div class="menu-top__bottom">
       <button class="button-primary-black">
   <span class="button-primary-black__wrap-svg-before">
@@ -332,7 +327,6 @@
     
   </span>
 </button>
-
       <div class="menu-top__bottom-icons">
         <a href="#" target="_blank" rel="noreferrer nofollow">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -361,11 +355,10 @@
       </div>
     </div>
   </div>
-
   <div class="menu-center">
     <div class="menu-center__wrap-list">
       <h3 class="menu__titles">Secciones</h3>
-      <ul class="menu-center__list"> 
+      <ul class="menu-center__list">
         <li><a class="menu-center__link" href="#">Últimas noticias</a></li>
         <li><a class="menu-center__link" href="#">Actualidad</a></li>
         <li><a class="menu-center__link" href="#">Fútbol</a></li>
@@ -383,7 +376,6 @@
         <li><a class="menu-center__link" href="#">Política</a></li>
       </ul>
     </div>
-
     <div class="menu-center__wrap-list">
       <h3 class="menu__titles">Servicios</h3>
       <ul class="menu-center__list">
@@ -392,29 +384,24 @@
       </ul>
     </div>
   </div>
-
   <div class="menu-bottom">
     <h3 class="menu__titles">Destacados</h3>
     <div class="menu-bottom__container-boxes">
       <div class="menu-bottom__wrap-boxes">
-        <a class="menu-bottom__box menu-bottom__box--one">NIUS 
-          Geek</a>
-        <a class="menu-bottom__box menu-bottom__box--two">Mujeres 
-          de cambio</a>
+        <a class="menu-bottom__box menu-bottom__box--one">NIUS Geek</a>
+        <a class="menu-bottom__box menu-bottom__box--two">Mujeres de cambio</a>
       </div>
       <div class="menu-bottom__wrap-boxes">
-        <a class="menu-bottom__box menu-bottom__box--three">Ciudades con 
+        <a class="menu-bottom__box menu-bottom__box--three">Ciudades con
           Futuro</a>
         <a class="menu-bottom__box menu-bottom__box--four">Vital</a>
       </div>
       <a class="menu-bottom__box menu-bottom__box--five">Océanos Saludables</a>
     </div>
-
     <p class="menu-bottom__legales">Auditado por: Comscore Asociado a: IAB Perú Licenciado por: APDAYC</p>
-
   </div>
 </div>
-    <article class="live-carousel">
+    <article class="live-carousel" id="liveCarousel">
   <div class="live-carousel__container container">
     <div class="live-carousel__wrap-top">
       <span class="live-carousel__wrap-button-and-title">
@@ -433,7 +420,7 @@
         </span>
         <h3 class="live-carousel__title">UEFA Champions League</h3>
       </span>
-      <button class="live-carousel__icon-close" aria-label="Cerrar alerta informativa">
+      <button class="live-carousel__icon-close" aria-label="Cerrar alerta informativa" onclick="closeAlert('liveCarousel')">
         <svg width="13" height="14" viewBox="0 0 13 14" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M7.46993 7.34074L12.844 1.96665C12.9502 1.84264 13.0057 1.68311 12.9994 1.51996C12.9931 1.35681 12.9255 1.20204 12.81 1.08659C12.6946 0.971141 12.5398 0.903506 12.3767 0.897204C12.2135 0.890902 12.054 0.946398 11.93 1.0526L6.55588 6.42669L1.1818 1.04612C1.05972 0.924047 0.894162 0.855469 0.721529 0.855469C0.548896 0.855469 0.383334 0.924047 0.261264 1.04612C0.139193 1.16819 0.0706152 1.33375 0.0706152 1.50638C0.0706152 1.67902 0.139193 1.84458 0.261264 1.96665L5.64183 7.34074L0.261264 12.7148C0.193402 12.7729 0.138287 12.8445 0.0993762 12.9249C0.0604654 13.0053 0.0385995 13.0929 0.035151 13.1822C0.0317026 13.2715 0.0467458 13.3605 0.0793369 13.4437C0.111928 13.5269 0.161363 13.6024 0.224539 13.6656C0.287716 13.7288 0.363269 13.7782 0.446457 13.8108C0.529645 13.8434 0.618672 13.8584 0.70795 13.855C0.797228 13.8515 0.88483 13.8297 0.965256 13.7908C1.04568 13.7519 1.1172 13.6967 1.17531 13.6289L6.55588 8.25479L11.93 13.6289C12.054 13.7351 12.2135 13.7906 12.3767 13.7843C12.5398 13.778 12.6946 13.7103 12.81 13.5949C12.9255 13.4794 12.9931 13.3247 12.9994 13.1615C13.0057 12.9984 12.9502 12.8388 12.844 12.7148L7.46993 7.34074Z" fill="#232323"/>
 </svg>
@@ -441,10 +428,14 @@
       </button>
     </div>
     <div class="live-carousel__wrap-bottom">
-      <div class="live-carousel__card live-carousel__card-left">
-        <div class="live-carousel__card-wrap-top">
-          <span class="live-carousel__icon">
-            <svg width="31" height="31" viewBox="0 0 31 31" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <div class="slider">
+        <div class="slider__wrapper">
+          <div class="slider__slide">
+            <div class="live-carousel__card-container">
+              <div class="live-carousel__card live-carousel__card-left">
+                <div class="live-carousel__card-wrap-top">
+                  <span class="live-carousel__icon">
+                    <svg width="31" height="31" viewBox="0 0 31 31" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <path d="M24.5299 0.5H6.46973C3.15602 0.5 0.469727 3.18629 0.469727 6.5V24.5C0.469727 27.8137 3.15602 30.5 6.46973 30.5H24.5299C27.8436 30.5 30.5299 27.8137 30.5299 24.5V6.5C30.5299 3.18629 27.8436 0.5 24.5299 0.5Z" fill="#E7E7E7"/>
 <path d="M24.5299 0.5H6.46973C3.15602 0.5 0.469727 3.18629 0.469727 6.5V24.5C0.469727 27.8137 3.15602 30.5 6.46973 30.5H24.5299C27.8436 30.5 30.5299 27.8137 30.5299 24.5V6.5C30.5299 3.18629 27.8436 0.5 24.5299 0.5Z" fill="url(#pattern0)"/>
 <defs>
@@ -455,16 +446,16 @@
 </defs>
 </svg>
 
-          </span>
-          <span class="live-carousel__number">1</span>
-        </div>
-        <h4 class="live-carousel__team">Atlético de Madrid</h4>
-      </div>
-      <div class="live-carousel__match-time">37’</div>
-      <div class="live-carousel__card live-carousel__card-right">
-        <div class="live-carousel__card-wrap-top">
-          <span class="live-carousel__icon">
-            <svg width="31" height="31" viewBox="0 0 31 31" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                  </span>
+                  <span class="live-carousel__number">1</span>
+                </div>
+                <h4 class="live-carousel__team">Atlético de Madrid</h4>
+              </div>
+              <div class="live-carousel__match-time">37’</div>
+              <div class="live-carousel__card live-carousel__card-right">
+                <div class="live-carousel__card-wrap-top">
+                  <span class="live-carousel__icon">
+                    <svg width="31" height="31" viewBox="0 0 31 31" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <path d="M24.5299 0.5H6.46973C3.15602 0.5 0.469727 3.18629 0.469727 6.5V24.5C0.469727 27.8137 3.15602 30.5 6.46973 30.5H24.5299C27.8436 30.5 30.5299 27.8137 30.5299 24.5V6.5C30.5299 3.18629 27.8436 0.5 24.5299 0.5Z" fill="#E7E7E7"/>
 <path d="M24.5299 0.5H6.46973C3.15602 0.5 0.469727 3.18629 0.469727 6.5V24.5C0.469727 27.8137 3.15602 30.5 6.46973 30.5H24.5299C27.8436 30.5 30.5299 27.8137 30.5299 24.5V6.5C30.5299 3.18629 27.8436 0.5 24.5299 0.5Z" fill="url(#pattern0)"/>
 <defs>
@@ -475,19 +466,26 @@
 </defs>
 </svg>
 
-          </span>
-          <span class="live-carousel__number">0</span>
+                  </span>
+                  <span class="live-carousel__number">0</span>
+                </div>
+                <h4 class="live-carousel__team">C. Brujas</h4>
+              </div>
+            </div>
+          </div>
         </div>
-        <h4 class="live-carousel__team">C. Brujas</h4>
-      </div>
-      <div class="live-carousel-arrows">
-        <button class="live-carousel-arrows__arrow live-carousel-arrows--prev" aria-label="Previo">
+        <div class="slider__pagination">
+          <span class="slider__bullet slider__bullet--clickable slider__bullet--active"></span>
+          <span class="slider__bullet slider__bullet--clickable"></span>
+          <span class="slider__bullet"></span>
+        </div>
+        <button class="slider__button slider__button--prev slider__button--disabled" aria-label="Slide anterior">
           <svg width="10" height="18" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path opacity="0.3" d="M9 17L1 9L9 1" stroke="#2B2B2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 17L1 9L9 1" stroke="#2B2B2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 
         </button>
-        <button class="live-carousel-arrows__arrow live-carousel-arrows--next" aria-label="Siguiente">
+		    <button class="slider__button slider__button--next" aria-label="Slide siguiente">
           <svg width="10" height="18" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M1 1L9 9L1 17" stroke="#2B2B2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
@@ -495,14 +493,8 @@
         </button>
       </div>
     </div>
-    <div class="live-carousel__slide-controls">
-      <span class="live-carousel__slide live-carousel__slide--active"></span>
-      <span class="live-carousel__slide"></span>
-      <span class="live-carousel__slide"></span>
-    </div>
   </div>
 </article>
-
     <article class="alert alert--informative" id="alertInformative">
   <div class="alert__container alert--informative__container container">
     <div class="alert--informative__wrap-content" >
@@ -566,26 +558,17 @@
   </div>
 </div> -->
     <article class="alert alert--livebroadcast alert--collapsed" id="alertLivebroadcast">
-  <div class="alert__container alert--collapsed__container container">
-    <figure class="alert--collapsed__figure">
-      <a href="#" class="alert--collapsed__img-link">
-        <span class="alert--collapsed__picture-placeholder">
-          <img src="/assets/img/background-deportes.png" class="alert--collapsed__image" alt="Imagen artículo"/>
+  <div class="alert__container container">
+    <figure class="alert__figure">
+      <a href="#" class="alert__img-link">
+        <span class="alert__picture-placeholder">
+          <img src="/assets/img/background-deportes.png" class="alert__image" alt="Imagen artículo" />
         </span>
-        <div class="alert--collapsed__overlay">
-            <div class="alert--collapsed__play">
-              <svg width="65" height="65" viewBox="0 0 65 65" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path
-    d="M24.375 47.125L47.125 32.5L24.375 17.875V47.125ZM32.5 65C28.0042 65 23.7792 64.1463 19.825 62.439C15.8708 60.7338 12.4313 58.4188 9.50625 55.4938C6.58125 52.5688 4.26617 49.1292 2.561 45.175C0.853667 41.2208 0 36.9958 0 32.5C0 28.0042 0.853667 23.7792 2.561 19.825C4.26617 15.8708 6.58125 12.4313 9.50625 9.50625C12.4313 6.58125 15.8708 4.26508 19.825 2.55775C23.7792 0.852583 28.0042 0 32.5 0C36.9958 0 41.2208 0.852583 45.175 2.55775C49.1292 4.26508 52.5688 6.58125 55.4938 9.50625C58.4188 12.4313 60.7338 15.8708 62.439 19.825C64.1463 23.7792 65 28.0042 65 32.5C65 36.9958 64.1463 41.2208 62.439 45.175C60.7338 49.1292 58.4188 52.5688 55.4938 55.4938C52.5688 58.4188 49.1292 60.7338 45.175 62.439C41.2208 64.1463 36.9958 65 32.5 65Z"
-    fill="#FFE000" />
-</svg>
-            </div>
-        </div>
       </a>
     </figure>
-    <div class="alert--collapsed__wrap-content" >
-      <div class="alert--collapsed__wrap-button-and-icons">
-        <span class="alert--collapsed__badge">
+    <div class="alert__wrap-content">
+      <div class="alert__wrap-button-and-icons">
+        <span class="alert__badge">
           <div class="badge-alert">
   <span class="badge-alert__wrap-svg-before">
     <svg width="20" height="15" viewBox="0 0 20 15" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -598,8 +581,9 @@
   </span>
 </div >
         </span>
-        <div class="alert--collapsed__icons">
-          <button class="alert--collapsed__icon alert--collapsed__icon-expand" aria-label="Expandir transmisión en vivo">
+        <div class="alert__icons">
+          <button class="alert__icon alert__icon-expand" aria-label="Expandir transmisión en vivo"
+            onclick="collapseAlert('alertLivebroadcast')">
             <svg width="16" height="15" viewBox="0 0 16 15" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M9.40967 1.875H13.1597V5.625" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M5.65967 13.125H1.90967V9.375" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
@@ -608,7 +592,15 @@
 </svg>
 
           </button>
-          <button class="alert--collapsed__icon alert__icon-close" aria-label="Cerrar alerta informativa" onclick="closeAlert('alertLivebroadcast')">
+          <button class="alert__icon alert__icon-collapse" aria-label="Minimizar transmisión en vivo"
+            onclick="collapseAlert('alertLivebroadcast')">
+            <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.60872 9.4269V10.4983H5.26294L0.499023 15.0958L1.28358 15.8555L6.04749 11.2558V14.784H7.15719V9.4269H1.60872ZM16.0347 1.61404L15.2535 0.855469L10.4863 5.45511V1.9269H9.37657V7.28404H14.925V6.21261H11.2708L16.0347 1.61404Z" fill="#232323"/>
+</svg>
+
+          </button>
+          <button class="alert__icon alert__icon-close" aria-label="Cerrar alerta informativa"
+            onclick="closeAlert('alertLivebroadcast')">
             <svg width="13" height="14" viewBox="0 0 13 14" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M7.46993 7.34074L12.844 1.96665C12.9502 1.84264 13.0057 1.68311 12.9994 1.51996C12.9931 1.35681 12.9255 1.20204 12.81 1.08659C12.6946 0.971141 12.5398 0.903506 12.3767 0.897204C12.2135 0.890902 12.054 0.946398 11.93 1.0526L6.55588 6.42669L1.1818 1.04612C1.05972 0.924047 0.894162 0.855469 0.721529 0.855469C0.548896 0.855469 0.383334 0.924047 0.261264 1.04612C0.139193 1.16819 0.0706152 1.33375 0.0706152 1.50638C0.0706152 1.67902 0.139193 1.84458 0.261264 1.96665L5.64183 7.34074L0.261264 12.7148C0.193402 12.7729 0.138287 12.8445 0.0993762 12.9249C0.0604654 13.0053 0.0385995 13.0929 0.035151 13.1822C0.0317026 13.2715 0.0467458 13.3605 0.0793369 13.4437C0.111928 13.5269 0.161363 13.6024 0.224539 13.6656C0.287716 13.7288 0.363269 13.7782 0.446457 13.8108C0.529645 13.8434 0.618672 13.8584 0.70795 13.855C0.797228 13.8515 0.88483 13.8297 0.965256 13.7908C1.04568 13.7519 1.1172 13.6967 1.17531 13.6289L6.55588 8.25479L11.93 13.6289C12.054 13.7351 12.2135 13.7906 12.3767 13.7843C12.5398 13.778 12.6946 13.7103 12.81 13.5949C12.9255 13.4794 12.9931 13.3247 12.9994 13.1615C13.0057 12.9984 12.9502 12.8388 12.844 12.7148L7.46993 7.34074Z" fill="#232323"/>
 </svg>
@@ -617,58 +609,11 @@
         </div>
       </div>
       <a href="#">
-        <h2 class="alert--collapsed__title">Casemiro rompió en llanto en su despedida en Real Madrid: "Un día volveré"</h2>
+        <h2 class="alert__title">Casemiro rompió en llanto en su despedida en Real Madrid: "Un día volveré"</h2>
       </a>
     </div>
   </div>
 </article>
-
-    <article class="alert alert--livebroadcast" id="alertLivebroadcast">
-<div class="alert__container alert--livebroadcast__container container">
-  <figure class="alert--livebroadcast__figure">
-    <a href="#" class="alert--livebroadcast__img-link">
-      <span class="alert--livebroadcast__picture-placeholder">
-        <img src="/assets/img/background-deportes.png" class="alert--livebroadcast__image" alt="Imagen artículo"/>
-      </span>
-    </a>
-  </figure>
-  <div class="alert--livebroadcast__wrap-content" >
-    <div class="alert--livebroadcast__wrap-button-and-icons">
-      <span class="alert--livebroadcast__badge">
-        <div class="badge-alert">
-  <span class="badge-alert__wrap-svg-before">
-    <svg width="20" height="15" viewBox="0 0 20 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M4.62312 0.286517C4.71148 0.374773 4.78157 0.479577 4.82939 0.59494C4.87721 0.710302 4.90183 0.833959 4.90183 0.958841C4.90183 1.08372 4.87721 1.20738 4.82939 1.32274C4.78157 1.4381 4.71148 1.54291 4.62312 1.63116C3.19717 3.05736 2.39609 4.99155 2.39609 7.00833C2.39609 9.0251 3.19717 10.9593 4.62312 12.3855C4.71135 12.4738 4.78133 12.5786 4.82905 12.6939C4.87678 12.8093 4.90132 12.9329 4.90127 13.0577C4.90123 13.1825 4.8766 13.3061 4.82879 13.4214C4.78099 13.5367 4.71094 13.6414 4.62265 13.7297C4.53436 13.8179 4.42955 13.8879 4.31422 13.9356C4.19889 13.9833 4.07528 14.0079 3.95046 14.0078C3.82565 14.0078 3.70206 13.9831 3.58676 13.9353C3.47146 13.8875 3.3667 13.8175 3.27848 13.7292C-0.43332 10.0174 -0.43332 3.99831 3.27848 0.286517C3.36673 0.198164 3.47154 0.128071 3.5869 0.0802493C3.70226 0.0324271 3.82592 0.0078125 3.9508 0.0078125C4.07568 0.0078125 4.19934 0.0324271 4.3147 0.0802493C4.43006 0.128071 4.53487 0.198164 4.62312 0.286517V0.286517ZM16.7211 0.286517C20.4329 3.99926 20.4329 10.0174 16.7211 13.7292C16.5419 13.9023 16.3019 13.9981 16.0527 13.9959C15.8036 13.9937 15.5652 13.8938 15.389 13.7176C15.2128 13.5414 15.1129 13.3031 15.1107 13.0539C15.1086 12.8048 15.2043 12.5647 15.3775 12.3855C16.8034 10.9593 17.6045 9.0251 17.6045 7.00833C17.6045 4.99155 16.8034 3.05736 15.3775 1.63116C15.1991 1.45298 15.0989 1.21126 15.0988 0.959177C15.0987 0.707095 15.1988 0.465303 15.377 0.286992C15.5552 0.108681 15.7969 0.00845669 16.049 0.00836758C16.301 0.00827848 16.5428 0.108332 16.7211 0.286517V0.286517ZM7.44261 3.01762C7.62076 3.19583 7.72084 3.43749 7.72084 3.68947C7.72084 3.94145 7.62076 4.18312 7.44261 4.36132C7.09666 4.70723 6.82224 5.1179 6.63501 5.56988C6.44778 6.02185 6.35142 6.50628 6.35142 6.9955C6.35142 7.48472 6.44778 7.96915 6.63501 8.42112C6.82224 8.8731 7.09666 9.28376 7.44261 9.62968C7.53337 9.71734 7.60576 9.8222 7.65557 9.93813C7.70537 10.0541 7.73158 10.1788 7.73268 10.3049C7.73378 10.4311 7.70973 10.5563 7.66195 10.673C7.61417 10.7898 7.54361 10.8959 7.45439 10.9852C7.36516 11.0744 7.25906 11.1449 7.14227 11.1927C7.02549 11.2405 6.90036 11.2645 6.77418 11.2634C6.648 11.2624 6.5233 11.2361 6.40737 11.1863C6.29143 11.1365 6.18657 11.0641 6.09891 10.9734C5.04394 9.91836 4.45126 8.48748 4.45126 6.9955C4.45126 5.50351 5.04394 4.07263 6.09891 3.01762C6.27711 2.83947 6.51878 2.73939 6.77076 2.73939C7.02274 2.73939 7.2644 2.83947 7.44261 3.01762V3.01762ZM14.0556 3.01762C15.1106 4.07263 15.7033 5.50351 15.7033 6.9955C15.7033 8.48748 15.1106 9.91836 14.0556 10.9734C13.9674 11.0617 13.8626 11.1317 13.7473 11.1795C13.632 11.2273 13.5084 11.252 13.3836 11.252C13.2588 11.252 13.1352 11.2275 13.0199 11.1798C12.9045 11.1321 12.7997 11.0621 12.7114 10.9738C12.6231 10.8856 12.5531 10.7809 12.5053 10.6656C12.4575 10.5503 12.4329 10.4267 12.4328 10.3019C12.4328 10.177 12.4573 10.0534 12.505 9.9381C12.5528 9.82277 12.6227 9.71797 12.711 9.62968C13.0569 9.28376 13.3313 8.8731 13.5186 8.42112C13.7058 7.96915 13.8022 7.48472 13.8022 6.9955C13.8022 6.50628 13.7058 6.02185 13.5186 5.56988C13.3313 5.1179 13.0569 4.70723 12.711 4.36132C12.5328 4.18301 12.4327 3.94122 12.4328 3.68914C12.4329 3.43705 12.5331 3.19533 12.7114 3.01715C12.8897 2.83896 13.1315 2.73891 13.3836 2.739C13.6357 2.73909 13.8774 2.83931 14.0556 3.01762V3.01762ZM10.0768 5.6499C10.264 5.6499 10.4493 5.68677 10.6223 5.7584C10.7952 5.83004 10.9523 5.93503 11.0847 6.0674C11.2171 6.19976 11.3221 6.3569 11.3937 6.52984C11.4653 6.70278 11.5022 6.88813 11.5022 7.07532C11.5022 7.26251 11.4653 7.44787 11.3937 7.62081C11.3221 7.79375 11.2171 7.95088 11.0847 8.08325C10.9523 8.21561 10.7952 8.32061 10.6223 8.39224C10.4493 8.46387 10.264 8.50074 10.0768 8.50074C9.69874 8.50074 9.33618 8.35057 9.06886 8.08325C8.80154 7.81593 8.65136 7.45337 8.65136 7.07532C8.65136 6.69728 8.80154 6.33472 9.06886 6.0674C9.33618 5.80008 9.69874 5.6499 10.0768 5.6499V5.6499Z" fill="#232323"/>
-</svg>
-
-  </span>
-  <span class="badge-alert__text">
-    En vivo
-  </span>
-</div >
-      </span>
-      <div class="alert--livebroadcast__icons">
-        <button class="alert--livebroadcast__icon alert--livebroadcast__icon-collapse" aria-label="Minimizar transmisión en vivo">
-          <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.60872 9.4269V10.4983H5.26294L0.499023 15.0958L1.28358 15.8555L6.04749 11.2558V14.784H7.15719V9.4269H1.60872ZM16.0347 1.61404L15.2535 0.855469L10.4863 5.45511V1.9269H9.37657V7.28404H14.925V6.21261H11.2708L16.0347 1.61404Z" fill="#232323"/>
-</svg>
-
-        </button>
-        <button class="alert--livebroadcast__icon alert__icon-close" aria-label="Cerrar alerta informativa" onclick="closeAlert('alertLivebroadcast')">
-          <svg width="13" height="14" viewBox="0 0 13 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M7.46993 7.34074L12.844 1.96665C12.9502 1.84264 13.0057 1.68311 12.9994 1.51996C12.9931 1.35681 12.9255 1.20204 12.81 1.08659C12.6946 0.971141 12.5398 0.903506 12.3767 0.897204C12.2135 0.890902 12.054 0.946398 11.93 1.0526L6.55588 6.42669L1.1818 1.04612C1.05972 0.924047 0.894162 0.855469 0.721529 0.855469C0.548896 0.855469 0.383334 0.924047 0.261264 1.04612C0.139193 1.16819 0.0706152 1.33375 0.0706152 1.50638C0.0706152 1.67902 0.139193 1.84458 0.261264 1.96665L5.64183 7.34074L0.261264 12.7148C0.193402 12.7729 0.138287 12.8445 0.0993762 12.9249C0.0604654 13.0053 0.0385995 13.0929 0.035151 13.1822C0.0317026 13.2715 0.0467458 13.3605 0.0793369 13.4437C0.111928 13.5269 0.161363 13.6024 0.224539 13.6656C0.287716 13.7288 0.363269 13.7782 0.446457 13.8108C0.529645 13.8434 0.618672 13.8584 0.70795 13.855C0.797228 13.8515 0.88483 13.8297 0.965256 13.7908C1.04568 13.7519 1.1172 13.6967 1.17531 13.6289L6.55588 8.25479L11.93 13.6289C12.054 13.7351 12.2135 13.7906 12.3767 13.7843C12.5398 13.778 12.6946 13.7103 12.81 13.5949C12.9255 13.4794 12.9931 13.3247 12.9994 13.1615C13.0057 12.9984 12.9502 12.8388 12.844 12.7148L7.46993 7.34074Z" fill="#232323"/>
-</svg>
-
-        </button>
-      </div>
-    </div>
-    <a href="#">
-      <h2 class="alert--livebroadcast__title">Casemiro rompió en llanto en su despedida en Real Madrid: "Un día volveré"</h2>
-    </a>
-  </div>
-</div>
-</article>
-
     <main>
       <div class="ultimas-noticias container">
   <div class="ultimas-noticias__top-section">
@@ -677,11 +622,11 @@
         <div class="ultimas-noticias__block--left ultimas-noticias__first-block--left">
           <article class="news-card-large">
   <a href="#" class="news-tag">Actualidad</a>
-  <h1 class="news-card-large__title">
+  <h3 class="news-card-large__title">
     <a href="#" class="news-card-large__link">
       Explota un depósito de municiones en Crimea y Rusia afirma que es "un acto de sabotaje"
     </a>
-  </h1>
+  </h3>
   <div class="news-card-large__info">
     <span>por</span>
     <div class="news-card-large__author">
@@ -1044,186 +989,20 @@
     <img class="banner-desktop__img-desktop" src="https://via.placeholder.com/300x250" alt="Placeholder">
   </div>
 </div>
-          <div class="ultimas-noticias__tabs">
-            <span class="ultimas-noticias__tabs--item-active">
-              <button class="button-primary-black">
-  <span class="button-primary-black__wrap-svg-before">
-    
-  </span>
-  <span class="button-primary-black__text">
-    Lo más leído
-  </span>
-  <span class="button-primary-black__wrap-svg-after">
-    
-  </span>
-</button>
-            </span>
-            <button class="ultimas-noticias__tabs--item-reposo">
-              <svg width="13" height="18" viewBox="0 0 13 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <div class="tabs">
+            <div role="tablist" aria-label="Últimas Noticias">
+              <button role="tab" aria-selected="true" aria-controls="panel-lastnews-1" id="tab-lastnews-1" tabindex="0">
+                <span>Lo más leído</span>
+              </button>
+              <button role="tab" aria-selected="false" aria-controls="panel-lastnews-2" id="tab-lastnews-2" tabindex="0">
+                <svg width="13" height="18" viewBox="0 0 13 18" fill="none" xmlns="http://www.w3.org/2000/svg">
   <path d="M6.92748 11.1875C6.19832 11.1875 5.57852 10.9323 5.06811 10.4219C4.55769 9.91146 4.30248 9.29167 4.30248 8.5625V3.3125C4.30248 2.58333 4.55769 1.96354 5.06811 1.45313C5.57852 0.942708 6.19832 0.6875 6.92748 0.6875C7.65665 0.6875 8.27644 0.942708 8.78686 1.45313C9.29727 1.96354 9.55248 2.58333 9.55248 3.3125V8.5625C9.55248 9.29167 9.29727 9.91146 8.78686 10.4219C8.27644 10.9323 7.65665 11.1875 6.92748 11.1875ZM6.92748 17.3125C6.67957 17.3125 6.4719 17.2285 6.30448 17.0605C6.13648 16.8931 6.05248 16.6854 6.05248 16.4375V14.6C4.69623 14.425 3.54415 13.8635 2.59623 12.9156C1.64831 11.9677 1.07227 10.8302 0.868105 9.50313C0.824355 9.25521 0.889981 9.03646 1.06498 8.84688C1.23998 8.65729 1.47331 8.5625 1.76498 8.5625C1.96915 8.5625 2.15144 8.63892 2.31186 8.79175C2.47227 8.94517 2.57436 9.13125 2.61811 9.35C2.80769 10.3708 3.30352 11.224 4.10561 11.9094C4.90769 12.5948 5.84832 12.9375 6.92748 12.9375C8.00665 12.9375 8.94728 12.5948 9.74936 11.9094C10.5514 11.224 11.0473 10.3708 11.2369 9.35C11.2806 9.13125 11.3865 8.94517 11.5545 8.79175C11.7219 8.63892 11.9077 8.5625 12.1119 8.5625C12.3889 8.5625 12.615 8.65729 12.79 8.84688C12.965 9.03646 13.0306 9.25521 12.9869 9.50313C12.7827 10.8302 12.2067 11.9677 11.2587 12.9156C10.3108 13.8635 9.15873 14.425 7.80248 14.6V16.4375C7.80248 16.6854 7.71877 16.8931 7.55136 17.0605C7.38336 17.2285 7.1754 17.3125 6.92748 17.3125Z" fill="currentColor" />
 </svg>
-              <span>Lo más escuchado</span>
-            </button>
-          </div>
-          <div class="ultimas-noticias__tabs--lo-mas-leido">
-            <article class="card-primary-row">
-  <div class="card-primary-row__container">
-    <figure class="card-primary-row__media">
-      <a href="#" class="card-primary-row__img-link">
-        <span class="card-primary-row__picture-placeholder">
-          <img src="/assets/img/hands.png" alt="Imagen artículo" class="card-primary__image card-primary-row__image"/>
-        </span>
-      </a>
-    </figure>
-    <div class="card-primary-row__data">
-      <a href="#" class="card-primary-row__tag">
-        Actualidad
-      </a>
-      <h2 class="card-primary-row__title">
-        <a href="#">
-          Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-        </a>
-      </h2>
-      <span class="card-primary-row__info">por
-        <a href="#" class="card-primary-row__author">
-          Nombre y Apellido
-        </a>
-        <span class="card-primary-row__point"></span>
-        <time datetime="2022-11-10T12:32">
-          12:23 hs
-        </time>
-      </span>
-      
-    </div>
-  </div>
-</article>
-            <article class="card-primary-row">
-  <div class="card-primary-row__container">
-    <figure class="card-primary-row__media">
-      <a href="#" class="card-primary-row__img-link">
-        <span class="card-primary-row__picture-placeholder">
-          <img src="/assets/img/hands.png" alt="Imagen artículo" class="card-primary__image card-primary-row__image"/>
-        </span>
-      </a>
-    </figure>
-    <div class="card-primary-row__data">
-      <a href="#" class="card-primary-row__tag">
-        Actualidad
-      </a>
-      <h2 class="card-primary-row__title">
-        <a href="#">
-          Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-        </a>
-      </h2>
-      <span class="card-primary-row__info">por
-        <a href="#" class="card-primary-row__author">
-          Nombre y Apellido
-        </a>
-        <span class="card-primary-row__point"></span>
-        <time datetime="2022-11-10T12:32">
-          12:23 hs
-        </time>
-      </span>
-      
-    </div>
-  </div>
-</article>
-            <article class="card-primary-row">
-  <div class="card-primary-row__container">
-    <figure class="card-primary-row__media">
-      <a href="#" class="card-primary-row__img-link">
-        <span class="card-primary-row__picture-placeholder">
-          <img src="/assets/img/hands.png" alt="Imagen artículo" class="card-primary__image card-primary-row__image"/>
-        </span>
-      </a>
-    </figure>
-    <div class="card-primary-row__data">
-      <a href="#" class="card-primary-row__tag">
-        Actualidad
-      </a>
-      <h2 class="card-primary-row__title">
-        <a href="#">
-          Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-        </a>
-      </h2>
-      <span class="card-primary-row__info">por
-        <a href="#" class="card-primary-row__author">
-          Nombre y Apellido
-        </a>
-        <span class="card-primary-row__point"></span>
-        <time datetime="2022-11-10T12:32">
-          12:23 hs
-        </time>
-      </span>
-      
-    </div>
-  </div>
-</article>
-            <article class="card-primary-row">
-  <div class="card-primary-row__container">
-    <figure class="card-primary-row__media">
-      <a href="#" class="card-primary-row__img-link">
-        <span class="card-primary-row__picture-placeholder">
-          <img src="/assets/img/hands.png" alt="Imagen artículo" class="card-primary__image card-primary-row__image"/>
-        </span>
-      </a>
-    </figure>
-    <div class="card-primary-row__data">
-      <a href="#" class="card-primary-row__tag">
-        Actualidad
-      </a>
-      <h2 class="card-primary-row__title">
-        <a href="#">
-          Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-        </a>
-      </h2>
-      <span class="card-primary-row__info">por
-        <a href="#" class="card-primary-row__author">
-          Nombre y Apellido
-        </a>
-        <span class="card-primary-row__point"></span>
-        <time datetime="2022-11-10T12:32">
-          12:23 hs
-        </time>
-      </span>
-      
-    </div>
-  </div>
-</article>
-            <article class="card-primary-row">
-  <div class="card-primary-row__container">
-    <figure class="card-primary-row__media">
-      <a href="#" class="card-primary-row__img-link">
-        <span class="card-primary-row__picture-placeholder">
-          <img src="/assets/img/hands.png" alt="Imagen artículo" class="card-primary__image card-primary-row__image"/>
-        </span>
-      </a>
-    </figure>
-    <div class="card-primary-row__data">
-      <a href="#" class="card-primary-row__tag">
-        Actualidad
-      </a>
-      <h2 class="card-primary-row__title">
-        <a href="#">
-          Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-        </a>
-      </h2>
-      <span class="card-primary-row__info">por
-        <a href="#" class="card-primary-row__author">
-          Nombre y Apellido
-        </a>
-        <span class="card-primary-row__point"></span>
-        <time datetime="2022-11-10T12:32">
-          12:23 hs
-        </time>
-      </span>
-      
-    </div>
-  </div>
-</article>
-          </div>
-          <div class="ultimas-noticias__tabs--lo-mas-escuchado">
-            <article class="card-primary-row card-primary-row--overlay ">
+                <span>Lo más escuchado</span>
+              </button>
+            </div>
+            <div id="panel-lastnews-1" role="tabpanel" tabindex="0" aria-labelledby="tab-lastnews-1">
+              <article class="card-primary-row card-primary-row--overlay ">
   <div class="card-primary-row__container">
     <figure class="card-primary-row__media card-primary-row--overlay__media">
       <a href="#" class="card-primary-row__img-link">
@@ -1257,7 +1036,7 @@
     </div>
   </div>
 </article>
-            <article class="card-primary-row card-primary-row--overlay ">
+              <article class="card-primary-row card-primary-row--overlay ">
   <div class="card-primary-row__container">
     <figure class="card-primary-row__media card-primary-row--overlay__media">
       <a href="#" class="card-primary-row__img-link">
@@ -1291,7 +1070,7 @@
     </div>
   </div>
 </article>
-            <article class="card-primary-row card-primary-row--overlay ">
+              <article class="card-primary-row card-primary-row--overlay ">
   <div class="card-primary-row__container">
     <figure class="card-primary-row__media card-primary-row--overlay__media">
       <a href="#" class="card-primary-row__img-link">
@@ -1325,7 +1104,7 @@
     </div>
   </div>
 </article>
-            <article class="card-primary-row card-primary-row--overlay ">
+              <article class="card-primary-row card-primary-row--overlay ">
   <div class="card-primary-row__container">
     <figure class="card-primary-row__media card-primary-row--overlay__media">
       <a href="#" class="card-primary-row__img-link">
@@ -1359,7 +1138,7 @@
     </div>
   </div>
 </article>
-            <article class="card-primary-row card-primary-row--overlay ">
+              <article class="card-primary-row card-primary-row--overlay ">
   <div class="card-primary-row__container">
     <figure class="card-primary-row__media card-primary-row--overlay__media">
       <a href="#" class="card-primary-row__img-link">
@@ -1393,6 +1172,164 @@
     </div>
   </div>
 </article>
+            </div>
+            <div id="panel-lastnews-2" role="tabpanel" tabindex="0" aria-labelledby="tab-lastnews-2" hidden>
+              <article class="card-primary-row">
+  <div class="card-primary-row__container">
+    <figure class="card-primary-row__media">
+      <a href="#" class="card-primary-row__img-link">
+        <span class="card-primary-row__picture-placeholder">
+          <img src="/assets/img/hands.png" alt="Imagen artículo" class="card-primary__image card-primary-row__image"/>
+        </span>
+      </a>
+    </figure>
+    <div class="card-primary-row__data">
+      <a href="#" class="card-primary-row__tag">
+        Actualidad
+      </a>
+      <h2 class="card-primary-row__title">
+        <a href="#">
+          Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
+        </a>
+      </h2>
+      <span class="card-primary-row__info">por
+        <a href="#" class="card-primary-row__author">
+          Nombre y Apellido
+        </a>
+        <span class="card-primary-row__point"></span>
+        <time datetime="2022-11-10T12:32">
+          12:23 hs
+        </time>
+      </span>
+      
+    </div>
+  </div>
+</article>
+              <article class="card-primary-row">
+  <div class="card-primary-row__container">
+    <figure class="card-primary-row__media">
+      <a href="#" class="card-primary-row__img-link">
+        <span class="card-primary-row__picture-placeholder">
+          <img src="/assets/img/hands.png" alt="Imagen artículo" class="card-primary__image card-primary-row__image"/>
+        </span>
+      </a>
+    </figure>
+    <div class="card-primary-row__data">
+      <a href="#" class="card-primary-row__tag">
+        Actualidad
+      </a>
+      <h2 class="card-primary-row__title">
+        <a href="#">
+          Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
+        </a>
+      </h2>
+      <span class="card-primary-row__info">por
+        <a href="#" class="card-primary-row__author">
+          Nombre y Apellido
+        </a>
+        <span class="card-primary-row__point"></span>
+        <time datetime="2022-11-10T12:32">
+          12:23 hs
+        </time>
+      </span>
+      
+    </div>
+  </div>
+</article>
+              <article class="card-primary-row">
+  <div class="card-primary-row__container">
+    <figure class="card-primary-row__media">
+      <a href="#" class="card-primary-row__img-link">
+        <span class="card-primary-row__picture-placeholder">
+          <img src="/assets/img/hands.png" alt="Imagen artículo" class="card-primary__image card-primary-row__image"/>
+        </span>
+      </a>
+    </figure>
+    <div class="card-primary-row__data">
+      <a href="#" class="card-primary-row__tag">
+        Actualidad
+      </a>
+      <h2 class="card-primary-row__title">
+        <a href="#">
+          Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
+        </a>
+      </h2>
+      <span class="card-primary-row__info">por
+        <a href="#" class="card-primary-row__author">
+          Nombre y Apellido
+        </a>
+        <span class="card-primary-row__point"></span>
+        <time datetime="2022-11-10T12:32">
+          12:23 hs
+        </time>
+      </span>
+      
+    </div>
+  </div>
+</article>
+              <article class="card-primary-row">
+  <div class="card-primary-row__container">
+    <figure class="card-primary-row__media">
+      <a href="#" class="card-primary-row__img-link">
+        <span class="card-primary-row__picture-placeholder">
+          <img src="/assets/img/hands.png" alt="Imagen artículo" class="card-primary__image card-primary-row__image"/>
+        </span>
+      </a>
+    </figure>
+    <div class="card-primary-row__data">
+      <a href="#" class="card-primary-row__tag">
+        Actualidad
+      </a>
+      <h2 class="card-primary-row__title">
+        <a href="#">
+          Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
+        </a>
+      </h2>
+      <span class="card-primary-row__info">por
+        <a href="#" class="card-primary-row__author">
+          Nombre y Apellido
+        </a>
+        <span class="card-primary-row__point"></span>
+        <time datetime="2022-11-10T12:32">
+          12:23 hs
+        </time>
+      </span>
+      
+    </div>
+  </div>
+</article>
+              <article class="card-primary-row">
+  <div class="card-primary-row__container">
+    <figure class="card-primary-row__media">
+      <a href="#" class="card-primary-row__img-link">
+        <span class="card-primary-row__picture-placeholder">
+          <img src="/assets/img/hands.png" alt="Imagen artículo" class="card-primary__image card-primary-row__image"/>
+        </span>
+      </a>
+    </figure>
+    <div class="card-primary-row__data">
+      <a href="#" class="card-primary-row__tag">
+        Actualidad
+      </a>
+      <h2 class="card-primary-row__title">
+        <a href="#">
+          Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
+        </a>
+      </h2>
+      <span class="card-primary-row__info">por
+        <a href="#" class="card-primary-row__author">
+          Nombre y Apellido
+        </a>
+        <span class="card-primary-row__point"></span>
+        <time datetime="2022-11-10T12:32">
+          12:23 hs
+        </time>
+      </span>
+      
+    </div>
+  </div>
+</article>
+            </div>
           </div>
         </div>
       </div>
@@ -1685,7 +1622,10 @@
 
     </div>
     <div class="podcasts-small__wrap-podcasts">
-      <div class="podcast-small-child">
+      <div class="slider">
+        <div class="slider__wrapper">
+          <div class="slider__slide">
+            <div class="podcast-small-child">
   <a class="podcast-small-child__link" href="#">
     <span class="podcast-small-child__picture-placeholder">
       <img src="/assets/img/podcast-small-1.png" alt="Imagen Artículo" class="podcast-small-child__image">
@@ -1700,7 +1640,9 @@
 
 
 
-      <div class="podcast-small-child">
+          </div>
+          <div class="slider__slide">
+            <div class="podcast-small-child">
   <a class="podcast-small-child__link" href="#">
     <span class="podcast-small-child__picture-placeholder">
       <img src="/assets/img/podcast-small-2.png" alt="Imagen Artículo" class="podcast-small-child__image">
@@ -1715,7 +1657,9 @@
 
 
 
-      <div class="podcast-small-child">
+          </div>
+          <div class="slider__slide">
+            <div class="podcast-small-child">
   <a class="podcast-small-child__link" href="#">
     <span class="podcast-small-child__picture-placeholder">
       <img src="/assets/img/podcast-small-3.png" alt="Imagen Artículo" class="podcast-small-child__image">
@@ -1730,9 +1674,9 @@
 
 
 
-
-      <div class="podcasts-small--last-child-desktop">
-        <div class="podcast-small-child">
+          </div>
+          <div class="slider__slide slider__slide--next">
+            <div class="podcast-small-child">
   <a class="podcast-small-child__link" href="#">
     <span class="podcast-small-child__picture-placeholder">
       <img src="/assets/img/podcast-small-4.png" alt="Imagen Artículo" class="podcast-small-child__image">
@@ -1747,22 +1691,21 @@
 
 
 
-      </div>
-      
-    </div>
-    <div class="navigation-arrows">
-      <button class="navigation-arrows__prev" aria-label="Siguiente">
-        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path opacity="0.3" d="M9 17L1 9L9 1" stroke="#2B2B2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </div>
+        </div>
+        <button class="slider__button slider__button--prev slider__button--disabled" aria-label="Slide anterior">
+          <svg width="10" height="18" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 17L1 9L9 1" stroke="#2B2B2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 
-      </button>
-      <button class="navigation-arrows__next" aria-label="Previo">
-        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+        </button>
+		    <button class="slider__button slider__button--next" aria-label="Slide siguiente">
+          <svg width="10" height="18" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M1 1L9 9L1 17" stroke="#2B2B2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 
-      </button>
+        </button>
+      </div>
     </div>
   </div>
 </section>
@@ -1892,7 +1835,8 @@
       </a>
       <h2 class="card-primary-row__title">
         <a href="#">
-          “La pandemia aún no termina”: padres de familia en contra de eliminar el uso obligatorio de mascarillas en colegios
+          “La pandemia aún no termina”: padres de familia en contra de eliminar el uso obligatorio de mascarillas en
+              colegios
         </a>
       </h2>
       <span class="card-primary-row__info">por
@@ -2128,7 +2072,7 @@
         Suscribirte al newsletter de tus noticias preferidas
       </h3>
       <p class="setup-newsletter__description">
-        Suscríbete a nuestros newsletter y actualiza tus  preferencias
+        Suscríbete a nuestros newsletter y actualiza tus preferencias
       </p>
     </div>
     <img src="/assets/img/buzon.png" alt="Buzon" class="setup-newsletter__img" width="145" height="146">
@@ -2154,7 +2098,7 @@
       </div>
     </div>
   </div>
-  <div>
+  <div class="mas-noticias__third-block">
     <div class="banner-desktop">
   <div class="banner-desktop__content">
     <span class="banner-desktop__text">Publicidad</span>
@@ -2464,7 +2408,7 @@
       <div>
         <article class="video-primary">
   <div class="video-primary__wrap-video-overlay">
-    <img <img src="/assets/img/video-1.png" alt="Video placeholder">
+    <img src="/assets/img/video-1.png" alt="Video placeholder">
     <div class="video-primary__overlay">
       <time class="video-primary__timer" datetime="PT13M23S">
         12:23
@@ -3624,12 +3568,50 @@
         }
       }
 
+      function collapseAlert(id) {
+        document.querySelector(`#${id}`).classList.toggle("alert--collapsed");
+      }
+
       function closeAlert(id) {
         document.querySelector(`#${id}`).classList.add("alert--closed");
       }
 
-      function collapseAlert(id) {
-        document.querySelector(`#${id}`).classList.toggle("alert--collapsed");
+      function toggleMenu() {
+        const menu = document.querySelector('.menu');
+
+        menu.classList.toggle('menu--open');
+      }
+
+      /**
+       * Tabs.
+       */
+      window.addEventListener('DOMContentLoaded', onloadTabs);
+
+      function onloadTabs() {
+        var tabs = document.querySelectorAll('[role="tab"]');
+        var tabList = document.querySelector('[role="tablist"]');
+
+        tabs.forEach(function (tab) {
+          tab.addEventListener('click', changeTabs, false);
+        });
+      }
+
+      function changeTabs(e) {
+        var target = e.currentTarget;
+        var parent = target.parentNode;
+        var grandparent = parent.parentNode;
+
+        parent.querySelectorAll('[aria-selected="true"]').forEach(function (tab) {
+          return tab.setAttribute('aria-selected', false);
+        });
+
+        target.setAttribute('aria-selected', true);
+
+        grandparent.querySelectorAll('[role="tabpanel"]').forEach(function (panel) {
+          return panel.setAttribute('hidden', true);
+        });
+
+        grandparent.parentNode.querySelector('#' + target.getAttribute('aria-controls')).removeAttribute('hidden');
       }
     </script>
   </body>

@@ -4,6 +4,7 @@
   border-radius: 6px;
   width: 100%;
   position: relative;
+
   @media (min-width: 768px) {
     padding: 25px 18px 21px 18px;
   }
@@ -19,10 +20,11 @@
       justify-content: center;
       margin-right: 117px;
       height: 118px;
+
       @media (min-width: 768px) {
         height: unset;
         margin-right: 90px;
-      } 
+      }
     }
   }
 
@@ -31,9 +33,10 @@
     font-size: 17px;
     line-height: 21px;
     color: $texto;
+
     @media (min-width: 768px) {
       font-size: 18px;
-    } 
+    }
   }
 
   &__description {
@@ -42,10 +45,11 @@
     line-height: 17px;
     color: $texto;
     margin-top: 4px;
+
     @media (min-width: 768px) {
       font-size: 15px;
       line-height: 19px;
-    } 
+    }
   }
 
   &__img {
@@ -68,11 +72,12 @@
   &__buttom {
     margin-top: 17px;
     width: 100%;
+
     @media (min-width: 768px) {
       margin-top: 8px;
-    } 
+    }
 
-    & .button-primary-black{
+    & .button-primary-black {
       padding: 11px 0 12px 0;
       width: 100%;
       display: flex;
@@ -84,7 +89,7 @@
         padding: 10px 0 9px 0;
         font-size: 16px;
         line-height: 21px;
-      } 
+      }
     }
   }
 
@@ -95,7 +100,7 @@
     color: #4D4D4D;
     margin-top: 11px;
 
-    &-link{
+    &-link {
       border-bottom: solid 1px #4D4D4D;
     }
   }

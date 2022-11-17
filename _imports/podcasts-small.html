@@ -15,38 +15,44 @@
       </sergey-import>
     </div>
     <div class="podcasts-small__wrap-podcasts">
-      <sergey-import src="podcast-small-child">
-        <sergey-template name="image">/assets/img/podcast-small-1.png</sergey-template>
-        <sergey-template name="alt">Imagen Artículo</sergey-template>
-        <sergey-template name="title">Especiales Fútbol Como Cancha (FCC)</sergey-template>
-      </sergey-import>
-      <sergey-import src="podcast-small-child">
-        <sergey-template name="image">/assets/img/podcast-small-2.png</sergey-template>
-        <sergey-template name="alt">Imagen Artículo</sergey-template>
-        <sergey-template name="title">Especiales Fútbol Como Cancha (FCC)</sergey-template>
-      </sergey-import>
-      <sergey-import src="podcast-small-child">
-        <sergey-template name="image">/assets/img/podcast-small-3.png</sergey-template>
-        <sergey-template name="alt">Imagen Artículo</sergey-template>
-        <sergey-template name="title">Especiales Fútbol Como Cancha (FCC)</sergey-template>
-      </sergey-import>
-
-      <div class="podcasts-small--last-child-desktop">
-        <sergey-import src="podcast-small-child">
-          <sergey-template name="image">/assets/img/podcast-small-4.png</sergey-template>
-          <sergey-template name="alt">Imagen Artículo</sergey-template>
-          <sergey-template name="title">Especiales Fútbol Como Cancha (FCC)</sergey-template>
-        </sergey-import>
+      <div class="slider">
+        <div class="slider__wrapper">
+          <div class="slider__slide">
+            <sergey-import src="podcast-small-child">
+              <sergey-template name="image">/assets/img/podcast-small-1.png</sergey-template>
+              <sergey-template name="alt">Imagen Artículo</sergey-template>
+              <sergey-template name="title">Especiales Fútbol Como Cancha (FCC)</sergey-template>
+            </sergey-import>
+          </div>
+          <div class="slider__slide">
+            <sergey-import src="podcast-small-child">
+              <sergey-template name="image">/assets/img/podcast-small-2.png</sergey-template>
+              <sergey-template name="alt">Imagen Artículo</sergey-template>
+              <sergey-template name="title">Especiales Fútbol Como Cancha (FCC)</sergey-template>
+            </sergey-import>
+          </div>
+          <div class="slider__slide">
+            <sergey-import src="podcast-small-child">
+              <sergey-template name="image">/assets/img/podcast-small-3.png</sergey-template>
+              <sergey-template name="alt">Imagen Artículo</sergey-template>
+              <sergey-template name="title">Especiales Fútbol Como Cancha (FCC)</sergey-template>
+            </sergey-import>
+          </div>
+          <div class="slider__slide slider__slide--next">
+            <sergey-import src="podcast-small-child">
+              <sergey-template name="image">/assets/img/podcast-small-4.png</sergey-template>
+              <sergey-template name="alt">Imagen Artículo</sergey-template>
+              <sergey-template name="title">Especiales Fútbol Como Cancha (FCC)</sergey-template>
+            </sergey-import>
+          </div>
+        </div>
+        <button class="slider__button slider__button--prev slider__button--disabled" aria-label="Slide anterior">
+          <sergey-import src="icon-arrow-prev"/>
+        </button>
+		    <button class="slider__button slider__button--next" aria-label="Slide siguiente">
+          <sergey-import src="icon-arrow-next"/>
+        </button>
       </div>
-      
-    </div>
-    <div class="navigation-arrows">
-      <button class="navigation-arrows__prev" aria-label="Siguiente">
-        <sergey-import src="icon-arrow-prev"/>
-      </button>
-      <button class="navigation-arrows__next" aria-label="Previo">
-        <sergey-import src="icon-arrow-next"/>
-      </button>
     </div>
   </div>
 </section>

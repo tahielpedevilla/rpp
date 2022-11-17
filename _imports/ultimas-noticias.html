@@ -142,147 +142,145 @@
           <sergey-import src="banner-desktop">
             <sergey-template name="desktopRes">300x250</sergey-template>
           </sergey-import>
-          <div class="ultimas-noticias__tabs">
-            <span class="ultimas-noticias__tabs--item-active">
-              <sergey-import src="button-primary-black">
-                <sergey-template name="text">
-                  Lo más leído
+          <div class="tabs">
+            <div role="tablist" aria-label="Últimas Noticias">
+              <button role="tab" aria-selected="true" aria-controls="panel-lastnews-1" id="tab-lastnews-1" tabindex="0">
+                <span>Lo más leído</span>
+              </button>
+              <button role="tab" aria-selected="false" aria-controls="panel-lastnews-2" id="tab-lastnews-2" tabindex="0">
+                <sergey-import src="podcast-icon" />
+                <span>Lo más escuchado</span>
+              </button>
+            </div>
+            <div id="panel-lastnews-1" role="tabpanel" tabindex="0" aria-labelledby="tab-lastnews-1">
+              <sergey-import src="card-primary-row--overlay">
+                <sergey-template name="image">
+                  /assets/img/card-lo-mas-leido-1.png
                 </sergey-template>
+                <sergey-template name="alt-img">Imagen artículo</sergey-template>
+                <sergey-template name="tag">Chile</sergey-template>
+                <sergey-template name="title">
+                  Chile: miles de personas homenajean a Salvador Allende a 49 años del golpe militar de Pinochet
+                </sergey-template>
+                <sergey-template name="author">Nombre y Apellido</sergey-template>
+                <sergey-template name="hour">12:23 hs</sergey-template>
+                <sergey-template name="overlay">1</sergey-template>
               </sergey-import>
-            </span>
-            <button class="ultimas-noticias__tabs--item-reposo">
-              <sergey-import src="podcast-icon" />
-              <span>Lo más escuchado</span>
-            </button>
-          </div>
-          <div class="ultimas-noticias__tabs--lo-mas-leido">
-            <sergey-import src="card-primary-row">
-              <sergey-template name="image">
-                /assets/img/hands.png
-              </sergey-template>
-              <sergey-template name="alt-img">Imagen artículo</sergey-template>
-              <sergey-template name="tag">Actualidad</sergey-template>
-              <sergey-template name="title">
-                Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-              </sergey-template>
-              <sergey-template name="author">Nombre y Apellido</sergey-template>
-              <sergey-template name="hour">12:23 hs</sergey-template>
-            </sergey-import>
-            <sergey-import src="card-primary-row">
-              <sergey-template name="image">
-                /assets/img/hands.png
-              </sergey-template>
-              <sergey-template name="alt-img">Imagen artículo</sergey-template>
-              <sergey-template name="tag">Actualidad</sergey-template>
-              <sergey-template name="title">
-                Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-              </sergey-template>
-              <sergey-template name="author">Nombre y Apellido</sergey-template>
-              <sergey-template name="hour">12:23 hs</sergey-template>
-            </sergey-import>
-            <sergey-import src="card-primary-row">
-              <sergey-template name="image">
-                /assets/img/hands.png
-              </sergey-template>
-              <sergey-template name="alt-img">Imagen artículo</sergey-template>
-              <sergey-template name="tag">Actualidad</sergey-template>
-              <sergey-template name="title">
-                Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-              </sergey-template>
-              <sergey-template name="author">Nombre y Apellido</sergey-template>
-              <sergey-template name="hour">12:23 hs</sergey-template>
-            </sergey-import>
-            <sergey-import src="card-primary-row">
-              <sergey-template name="image">
-                /assets/img/hands.png
-              </sergey-template>
-              <sergey-template name="alt-img">Imagen artículo</sergey-template>
-              <sergey-template name="tag">Actualidad</sergey-template>
-              <sergey-template name="title">
-                Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-              </sergey-template>
-              <sergey-template name="author">Nombre y Apellido</sergey-template>
-              <sergey-template name="hour">12:23 hs</sergey-template>
-            </sergey-import>
-            <sergey-import src="card-primary-row">
-              <sergey-template name="image">
-                /assets/img/hands.png
-              </sergey-template>
-              <sergey-template name="alt-img">Imagen artículo</sergey-template>
-              <sergey-template name="tag">Actualidad</sergey-template>
-              <sergey-template name="title">
-                Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-              </sergey-template>
-              <sergey-template name="author">Nombre y Apellido</sergey-template>
-              <sergey-template name="hour">12:23 hs</sergey-template>
-            </sergey-import>
-          </div>
-          <div class="ultimas-noticias__tabs--lo-mas-escuchado">
-            <sergey-import src="card-primary-row--overlay">
-              <sergey-template name="image">
-                /assets/img/card-lo-mas-leido-1.png
-              </sergey-template>
-              <sergey-template name="alt-img">Imagen artículo</sergey-template>
-              <sergey-template name="tag">Chile</sergey-template>
-              <sergey-template name="title">
-                Chile: miles de personas homenajean a Salvador Allende a 49 años del golpe militar de Pinochet
-              </sergey-template>
-              <sergey-template name="author">Nombre y Apellido</sergey-template>
-              <sergey-template name="hour">12:23 hs</sergey-template>
-              <sergey-template name="overlay">1</sergey-template>
-            </sergey-import>
-            <sergey-import src="card-primary-row--overlay">
-              <sergey-template name="image">
-                /assets/img/card-lo-mas-leido-2.png
-              </sergey-template>
-              <sergey-template name="alt-img">Imagen artículo</sergey-template>
-              <sergey-template name="tag">México</sergey-template>
-              <sergey-template name="title">
-                Al menos 18 muertos en choque entre tráiler y autobús en el noreste de México
-              </sergey-template>
-              <sergey-template name="author">Nombre y Apellido</sergey-template>
-              <sergey-template name="hour">12:23 hs</sergey-template>
-              <sergey-template name="overlay">2</sergey-template>
-            </sergey-import>
-            <sergey-import src="card-primary-row--overlay">
-              <sergey-template name="image">
-                /assets/img/card-lo-mas-leido-3.png
-              </sergey-template>
-              <sergey-template name="alt-img">Imagen artículo</sergey-template>
-              <sergey-template name="tag">Actualidad</sergey-template>
-              <sergey-template name="title">
-                Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
-              </sergey-template>
-              <sergey-template name="author">Nombre y Apellido</sergey-template>
-              <sergey-template name="hour">12:23 hs</sergey-template>
-              <sergey-template name="overlay">3</sergey-template>
-            </sergey-import>
-            <sergey-import src="card-primary-row--overlay">
-              <sergey-template name="image">
-                /assets/img/card-lo-mas-leido-4.png
-              </sergey-template>
-              <sergey-template name="alt-img">Imagen artículo</sergey-template>
-              <sergey-template name="tag">Actualidad</sergey-template>
-              <sergey-template name="title">
-                JEE de Trujillo archivó pedidos de exclusión contra César Acuña por audios con Lady Camones
-              </sergey-template>
-              <sergey-template name="author">Nombre y Apellido</sergey-template>
-              <sergey-template name="hour">12:23 hs</sergey-template>
-              <sergey-template name="overlay">4</sergey-template>
-            </sergey-import>
-            <sergey-import src="card-primary-row--overlay">
-              <sergey-template name="image">
-                /assets/img/card-lo-mas-leido-5.png
-              </sergey-template>
-              <sergey-template name="alt-img">Imagen artículo</sergey-template>
-              <sergey-template name="tag">Actualidad</sergey-template>
-              <sergey-template name="title">
-                Promulgan la Ley del Teletrabajo: ¿qué beneficios trae la norma para los trabajadores?
-              </sergey-template>
-              <sergey-template name="author">Nombre y Apellido</sergey-template>
-              <sergey-template name="hour">12:23 hs</sergey-template>
-              <sergey-template name="overlay">5</sergey-template>
-            </sergey-import>
+              <sergey-import src="card-primary-row--overlay">
+                <sergey-template name="image">
+                  /assets/img/card-lo-mas-leido-2.png
+                </sergey-template>
+                <sergey-template name="alt-img">Imagen artículo</sergey-template>
+                <sergey-template name="tag">México</sergey-template>
+                <sergey-template name="title">
+                  Al menos 18 muertos en choque entre tráiler y autobús en el noreste de México
+                </sergey-template>
+                <sergey-template name="author">Nombre y Apellido</sergey-template>
+                <sergey-template name="hour">12:23 hs</sergey-template>
+                <sergey-template name="overlay">2</sergey-template>
+              </sergey-import>
+              <sergey-import src="card-primary-row--overlay">
+                <sergey-template name="image">
+                  /assets/img/card-lo-mas-leido-3.png
+                </sergey-template>
+                <sergey-template name="alt-img">Imagen artículo</sergey-template>
+                <sergey-template name="tag">Actualidad</sergey-template>
+                <sergey-template name="title">
+                  Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
+                </sergey-template>
+                <sergey-template name="author">Nombre y Apellido</sergey-template>
+                <sergey-template name="hour">12:23 hs</sergey-template>
+                <sergey-template name="overlay">3</sergey-template>
+              </sergey-import>
+              <sergey-import src="card-primary-row--overlay">
+                <sergey-template name="image">
+                  /assets/img/card-lo-mas-leido-4.png
+                </sergey-template>
+                <sergey-template name="alt-img">Imagen artículo</sergey-template>
+                <sergey-template name="tag">Actualidad</sergey-template>
+                <sergey-template name="title">
+                  JEE de Trujillo archivó pedidos de exclusión contra César Acuña por audios con Lady Camones
+                </sergey-template>
+                <sergey-template name="author">Nombre y Apellido</sergey-template>
+                <sergey-template name="hour">12:23 hs</sergey-template>
+                <sergey-template name="overlay">4</sergey-template>
+              </sergey-import>
+              <sergey-import src="card-primary-row--overlay">
+                <sergey-template name="image">
+                  /assets/img/card-lo-mas-leido-5.png
+                </sergey-template>
+                <sergey-template name="alt-img">Imagen artículo</sergey-template>
+                <sergey-template name="tag">Actualidad</sergey-template>
+                <sergey-template name="title">
+                  Promulgan la Ley del Teletrabajo: ¿qué beneficios trae la norma para los trabajadores?
+                </sergey-template>
+                <sergey-template name="author">Nombre y Apellido</sergey-template>
+                <sergey-template name="hour">12:23 hs</sergey-template>
+                <sergey-template name="overlay">5</sergey-template>
+              </sergey-import>
+            </div>
+            <div id="panel-lastnews-2" role="tabpanel" tabindex="0" aria-labelledby="tab-lastnews-2" hidden>
+              <sergey-import src="card-primary-row">
+                <sergey-template name="image">
+                  /assets/img/hands.png
+                </sergey-template>
+                <sergey-template name="alt-img">Imagen artículo</sergey-template>
+                <sergey-template name="tag">Actualidad</sergey-template>
+                <sergey-template name="title">
+                  Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
+                </sergey-template>
+                <sergey-template name="author">Nombre y Apellido</sergey-template>
+                <sergey-template name="hour">12:23 hs</sergey-template>
+              </sergey-import>
+              <sergey-import src="card-primary-row">
+                <sergey-template name="image">
+                  /assets/img/hands.png
+                </sergey-template>
+                <sergey-template name="alt-img">Imagen artículo</sergey-template>
+                <sergey-template name="tag">Actualidad</sergey-template>
+                <sergey-template name="title">
+                  Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
+                </sergey-template>
+                <sergey-template name="author">Nombre y Apellido</sergey-template>
+                <sergey-template name="hour">12:23 hs</sergey-template>
+              </sergey-import>
+              <sergey-import src="card-primary-row">
+                <sergey-template name="image">
+                  /assets/img/hands.png
+                </sergey-template>
+                <sergey-template name="alt-img">Imagen artículo</sergey-template>
+                <sergey-template name="tag">Actualidad</sergey-template>
+                <sergey-template name="title">
+                  Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
+                </sergey-template>
+                <sergey-template name="author">Nombre y Apellido</sergey-template>
+                <sergey-template name="hour">12:23 hs</sergey-template>
+              </sergey-import>
+              <sergey-import src="card-primary-row">
+                <sergey-template name="image">
+                  /assets/img/hands.png
+                </sergey-template>
+                <sergey-template name="alt-img">Imagen artículo</sergey-template>
+                <sergey-template name="tag">Actualidad</sergey-template>
+                <sergey-template name="title">
+                  Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
+                </sergey-template>
+                <sergey-template name="author">Nombre y Apellido</sergey-template>
+                <sergey-template name="hour">12:23 hs</sergey-template>
+              </sergey-import>
+              <sergey-import src="card-primary-row">
+                <sergey-template name="image">
+                  /assets/img/hands.png
+                </sergey-template>
+                <sergey-template name="alt-img">Imagen artículo</sergey-template>
+                <sergey-template name="tag">Actualidad</sergey-template>
+                <sergey-template name="title">
+                  Para controlar la ira y el estrés, Will Smith entraría a clínica de rehabilitación
+                </sergey-template>
+                <sergey-template name="author">Nombre y Apellido</sergey-template>
+                <sergey-template name="hour">12:23 hs</sergey-template>
+              </sergey-import>
+            </div>
           </div>
         </div>
       </div>

@@ -2,29 +2,30 @@
   background: $color_institucional;
   color: $texto;
 
-  &__container {
-    padding-bottom: 30px;
+  & .alert__container {
+    padding: 20px 20px 30px 20px;
     display: block;
 
     @media (min-width: 768px) {
       display: flex;
       gap: 25px;
+      padding-bottom: 20px;
     }
   }
 
-  &__figure {
+  & .alert__figure {
     border-radius: 6px;
     overflow: hidden;
     width: 100%;
   }
 
-  &__img-link {
+  & .alert__img-link {
     @media (min-width: 768px) {
       position: relative;
     }
   }
 
-  &__picture-placeholder {
+  & .alert__picture-placeholder {
     width: 100%;
     padding-top: 56.25%;
     position: relative;
@@ -33,7 +34,7 @@
     height: 0;
   }
 
-  &__image {
+  & .alert__image {
     position: absolute;
     top: 0;
     left: 0;
@@ -42,7 +43,7 @@
     object-fit: cover;
   }
 
-  &__overlay {
+  & .alert__overlay {
     display: none;
 
     @media (min-width: 768px) {
@@ -55,7 +56,7 @@
     }
   }
 
-  &__wrap-content {
+  & .alert__wrap-content {
     margin-top: 15px;
     width: 100%;
 
@@ -64,7 +65,7 @@
     }
   }
 
-  &__wrap-button-and-icons {
+  & .alert__wrap-button-and-icons {
     margin-bottom: 12px;
     display: flex;
     justify-content: space-between;
@@ -75,16 +76,17 @@
     }
   }
 
-  &__badge >.badge-alert>.badge-alert__wrap-svg-before>svg{
+  & .alert__badge>.badge-alert>.badge-alert__wrap-svg-before>svg {
     width: 15px;
     height: 11px;
+
     @media (min-width: 768px) {
       width: 19px;
       height: 14px;
     }
   }
 
-  &__icons {
+  & .alert__icons {
     display: flex;
     gap: 15px;
     align-items: center;
@@ -94,21 +96,30 @@
     }
   }
 
-  &__icon {
+  & .alert__icon {
     cursor: pointer;
     background: none;
     border: none;
     padding: 0;
   }
 
-  &__icon-collapse>svg {
+  & .alert__icon-collapse>svg {
     @media (min-width: 768px) {
       width: 19px;
       height: 18px;
     }
   }
 
-  &__title {
+  & .alert__icon-expand>svg {
+    display: none;
+
+    @media (min-width: 768px) {
+      width: 19px;
+      height: 18px;
+    }
+  }
+
+  & .alert__title {
     font-weight: 700;
     font-size: 26px;
     line-height: 29px;
