@@ -1,0 +1,28 @@
+.podcasts-topics-section{
+  font-family: $font_roobert;
+  margin-top: 27px;
+  max-width: 750px;
+  margin-left: 0;
+  margin-bottom: 30px;
+  @media (min-width: 768px) {
+    margin-top: 50px;
+  }
+
+  &__container-podcasts{
+    margin-top: 18px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    @media (min-width: 768px) {
+      margin: 42px 0;
+    }
+  }
+
+  &__wrap-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+

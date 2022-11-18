@@ -1,0 +1,50 @@
+<article class="podcast-topics-section">
+  <h3 class="podcast-topics-section__title">
+    <sergey-slot name="title"/>
+  </h3>
+  <div class="podcast-topics-section__data">
+    <a href="#"><sergey-slot name="episodio"/></a>-<time datetime="2022-07-20"><sergey-slot name="date"/></time>-<span><sergey-slot name="duration"/></span>
+  </div>
+    <p class="podcast-topics-section__text">
+      <a href="">
+        <sergey-slot name="text"/>
+      </a>
+    </p>
+  <div class="podcast-topics-section__button-and-icons">
+    <sergey-import src="news-audio-player"/>
+    <div class="podcast-topics-section__icons">
+      <a class="podcast-topics-section__icon podcast-topics-section__icon--whatsapp" href="#" target="_blank" rel="noreferrer nofollow">
+        <sergey-import src="icon-whatsapp"/>
+      </a>
+      <a class="podcast-topics-section__icon podcast-topics-section__icon--facebook" href="#" target="_blank" rel="noreferrer nofollow">
+        <sergey-import src="icon-facebook-2"/>
+      </a>
+      <a class="podcast-topics-section__icon podcast-topics-section__icon--twitter" href="#" target="_blank" rel="noreferrer nofollow">
+        <sergey-import src="icon-twitter"/>
+      </a>
+      <a class="podcast-topics-section__icon podcast-topics-section__icon--gmail" href="#" target="_blank" rel="noreferrer nofollow">
+        <sergey-import src="icon-gmail" />
+      </a>
+      <a class="podcast-topics-section__icon podcast-topics-section__icon--link" href="#" target="_blank" rel="noreferrer nofollow">
+        <sergey-import src="icon-link" />
+      </a>
+    </div>
+    <div class="podcast-topics-section__show-more">
+      <button class="podcast-topics-section__icon-plus" href="#" aria-label="Ver más opciones de contacto">
+        <sergey-import src="icon-plus"/>
+      </button>
+      <button class="podcast-topics-section__icon-minus" href="#" aria-label="Cerrar más opciones de contacto">
+        <sergey-import src="icon-close.html"/>
+      </button>
+      <div class="podcast-topics-section__pop-up">
+        <a class="podcast-topics-section__icon--gmail podcast-topics-section__icon-pop-up" href="#" target="_blank" rel="noreferrer nofollow">
+          <sergey-import src="icon-gmail" />
+        </a>
+        <a class="podcast-topics-section__icon--link podcast-topics-section__icon-pop-up" href="#" target="_blank" rel="noreferrer nofollow">
+          <sergey-import src="icon-link" />
+        </a>
+        <span class="podcast-topics-section__pop-up-triangle"></span>
+      </div>
+    </div>
+  </div>
+</article>
