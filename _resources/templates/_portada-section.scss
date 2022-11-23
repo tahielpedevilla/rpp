@@ -1,0 +1,124 @@
+.portada-section {
+  position: relative;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+
+  &__container {
+    position: relative;
+    border-top: solid 6px $color_institucional;
+    margin-bottom: 31px;
+
+    @media (min-width: 768px) {
+      border: none;
+      padding-top: 20px;
+      margin-bottom: 54px;
+    }
+  }
+
+  &__wrap {
+    font-family: $font_roobert;
+    padding-bottom: 15px;
+    position: relative;
+  }
+
+  &-header {
+    @media (min-width: 768px) {
+      display: flex;
+      justify-content: space-between;
+      gap: 19px;
+      margin: 0 20px;
+      border-top: solid 6px $color_institucional;
+    }
+
+    &>.thanks-sponsor {
+      display: none;
+
+      @media (min-width: 768px) {
+        display: flex;
+      }
+    }
+
+    &__container {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+
+      @media (min-width: 768px) {
+        flex-direction: row;
+        align-items: center;
+        gap: 19px;
+      }
+    }
+
+    &__title-and-sponsor {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 0 20px;
+
+      @media (min-width: 768px) {
+        padding: 0;
+      }
+
+      &>.thanks-sponsor {
+        @media (min-width: 768px) {
+          display: none;
+        }
+      }
+    }
+
+    &__title {
+      @media (min-width: 768px) {
+        padding-bottom: 20px;
+      }
+    }
+
+    &__wrap-buttons {
+      display: flex;
+      gap: 7px;
+      width: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 0 20px 15px 20px;
+
+      &::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+
+      &::-webkit-scrollbar-thumb {
+        border-radius: 8px;
+        background-color: #535353;
+      }
+
+      &::-webkit-scrollbar-track {
+        background-color: transparent;
+        border-radius: 8px;
+      }
+
+      @media (min-width: 768px) {
+        gap: 8px;
+        padding-top: 15px;
+        padding-left: 0;
+        padding-right: 0;
+      }
+    }
+  }
+
+  &-wrap-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    @media (min-width: 768px) {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+
+    &>.banner-desktop {
+      justify-content: flex-start;
+    }
+  }
+}
