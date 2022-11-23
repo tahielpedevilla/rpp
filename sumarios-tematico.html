@@ -26,10 +26,11 @@
     <sergey-import src="hero-topics-section" />
     
     <main>
-      <div class="espacio-secciones-cards">
-        Secciones con cards
-      </div>
-      <sergey-import src="podcasts-topics-section" />
+      <sergey-import src="block-center-cards"/>
+      <sergey-import src="videos-topics-section"/>
+      <sergey-import src="podcasts-topics-section"/>
+
+ 
     </main>
     <sergey-import src="footer" />
     <script>
@@ -104,17 +105,24 @@
         grandparent.parentNode.querySelector('#' + target.getAttribute('aria-controls')).removeAttribute('hidden');
       }
 
-      const iconPlus = document.querySelector('.podcast-topics-section__icon-plus');
-      const iconMinus = document.querySelector('.podcast-topics-section__icon-minus');
-      const links = document.querySelector('.podcast-topics-section__pop-up');
+      function popUpAdd(event) {
 
-      function popUpAdd() {
+        const iconPlus = event.currentTarget;
+        const parent = iconPlus.parentElement;
+        const iconMinus = parent.querySelector('.podcast-topics-section__icon-minus')
+        const links = parent.querySelector('.podcast-topics-section__pop-up')
+     
         iconPlus.style.display = "none";
         iconMinus.style.display = "inline";
         links.style.display = "flex";
       }
 
-      function popUpRemove(){
+      function popUpRemove(event){
+        const iconMinus = event.currentTarget;
+        const parent = iconMinus.parentElement;
+        const iconPlus = parent.querySelector('.podcast-topics-section__icon-plus')
+        const links = parent.querySelector('.podcast-topics-section__pop-up')
+
         iconPlus.style.display = "inline";
         iconMinus.style.display = "none";
         links.style.display = "none";

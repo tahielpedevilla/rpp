@@ -96,7 +96,6 @@
       & .card-primary-row__container {
         @media (min-width: 768px) {
           display: flex;
-          flex-direction: row-reverse;
           gap: 14px;
           justify-content: space-between;
         }
@@ -147,34 +146,6 @@
         & .card-primary-row {
           margin-top: 15px;
           border-bottom: 1px solid #D5D5D5;
-        }
-      }
-
-      & .card-primary-row__container {
-        @media (min-width: 768px) {
-          display: flex;
-          flex-direction: row-reverse;
-          gap: 14px;
-          justify-content: space-between;
-        }
-      }
-
-      & .card-primary-row__media {
-        @media (min-width: 768px) {
-          width: 75px;
-          flex-shrink: 0;
-        }
-      }
-
-      & .card-primary-row__picture-placeholder {
-        @media (min-width: 768px) {
-          height: 0;
-          position: relative;
-          top: 5px;
-          padding-top: 100%;
-          overflow: hidden;
-          display: block;
-          border-radius: 6px;
         }
       }
 
@@ -309,6 +280,11 @@
 
     &__title {
       line-height: 34px;
+      @media (min-width: 768px) {
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 29px;
+      }
     }
   }
 }

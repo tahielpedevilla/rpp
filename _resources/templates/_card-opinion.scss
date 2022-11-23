@@ -1,21 +1,47 @@
 .card-opinion {
   margin-top: 16px !important;
   padding-bottom: 15px;
+  border-bottom: 1px solid #D5D5D5;
 
   &>.card-primary-row__container {
     align-items: flex-end;
+    @media (min-width: 768px) {
+      gap: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
   }
-
 
   & .card-primary-row__picture-placeholder {
     top: 0;
+    @media (min-width: 768px) {
+      position: relative;
+      top: 5px;
+      padding-top: 100%;
+      overflow: hidden;
+      display: block;
+      border-radius: 6px;
+    }
   }
 
   & .card-primary-row__title {
     padding: 0 0 11px 0;
+    @media (min-width: 768px) {
+      font-weight: 700;
+      font-size: 14px;
+      line-height: 17px;
+    }
+
   }
 
   & .card-primary-row__data {
     padding: 0;
   }
+
+  & .card-primary-row__media, & .card-primary-row__image{
+    width: 77px;
+    height: 77px;
+  }
 }
+
