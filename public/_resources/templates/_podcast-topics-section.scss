@@ -90,17 +90,11 @@
         fill: #000000;
       }
     }
-
   }
 
   &__show-more{
     padding: 10px 10px 0 14px;
     position: relative;
-    &:hover {
-      &>.podcast-topics-section__pop-up {
-        opacity: 1;
-      }
-    }
   }
 
   &__icon-plus {
@@ -133,8 +127,7 @@
     position: absolute;
     top: -40px;
     right: -16px;
-    transition: all 0.3s;
-    opacity: 0;
+    display: none;
     @media (min-width: 768px) {
       display: none;
     }

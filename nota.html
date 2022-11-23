@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/styles/main.css" />
+    <title>Nota</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+  </head>
+
+  <body>
+    <sergey-import src="banner-top">
+      <sergey-template name="mobileRes">
+        320x100
+      </sergey-template>
+      <sergey-template name="desktopRes">
+        970x250
+      </sergey-template>
+    </sergey-import>
+    <sergey-import src="header" />
+    <sergey-import src="sub-header" />
+    <sergey-import src="menu" />
+    
+    <main>
+      <div class="espacio-secciones-cards container">
+        <p>secciones notas</p>
+      </div>
+
+      <sergey-import src="section-audio-note" />
+    </main>
+    <sergey-import src="footer" />
+    <script>
+      function toggleWidgetDropdown() {
+        const widgetPlayer = document.querySelector('.widget-player');
+
+        if (widgetPlayer.classList.contains('widget-player--closed')) {
+          widgetPlayer.classList.remove('widget-player--closed');
+          widgetPlayer.classList.add('widget-player--open');
+        } else {
+          widgetPlayer.classList.remove('widget-player--open');
+          widgetPlayer.classList.add('widget-player--closed');
+        }
+      }
+
+      function playPauseWidget() {
+        const widgetButtonPlay = document.querySelector(".widget-player__button-play");
+        const widgetButtonPause = document.querySelector(".widget-player__button-pause");
+
+        if (widgetButtonPause.classList.contains("widget-player__button-pause--hidden")) {
+          widgetButtonPause.classList.remove("widget-player__button-pause--hidden");
+          widgetButtonPlay.classList.add("widget-player__button-play--hidden");
+        } else {
+          widgetButtonPause.classList.add("widget-player__button-pause--hidden");
+          widgetButtonPlay.classList.remove("widget-player__button-play--hidden");
+        }
+      }
+
+      function collapseAlert(id) {
+        document.querySelector(`#${id}`).classList.toggle("alert--collapsed");
+      }
+
+      function closeAlert(id) {
+        document.querySelector(`#${id}`).classList.add("alert--closed");
+      }
+
+      function toggleMenu() {
+        const menu = document.querySelector('.menu');
+
+        menu.classList.toggle('menu--open');
+      }
+
+      /**
+       * Tabs.
+       */
+      window.addEventListener('DOMContentLoaded', onloadTabs);
+
+      function onloadTabs() {
+        var tabs = document.querySelectorAll('[role="tab"]');
+        var tabList = document.querySelector('[role="tablist"]');
+
+        tabs.forEach(function (tab) {
+          tab.addEventListener('click', changeTabs, false);
+        });
+      }
+
+      function changeTabs(e) {
+        var target = e.currentTarget;
+        var parent = target.parentNode;
+        var grandparent = parent.parentNode;
+
+        parent.querySelectorAll('[aria-selected="true"]').forEach(function (tab) {
+          return tab.setAttribute('aria-selected', false);
+        });
+
+        target.setAttribute('aria-selected', true);
+
+        grandparent.querySelectorAll('[role="tabpanel"]').forEach(function (panel) {
+          return panel.setAttribute('hidden', true);
+        });
+
+        grandparent.parentNode.querySelector('#' + target.getAttribute('aria-controls')).removeAttribute('hidden');
+      }
+    </script>
+  </body>
+
+</html>
