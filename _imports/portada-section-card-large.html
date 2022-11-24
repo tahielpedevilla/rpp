@@ -1,0 +1,35 @@
+<article class="portada-section-card-large">
+  <div class="portada-section-card-large__content">
+    <sergey-slot name="tag" />
+    <h3 class="portada-section-card-large__title">
+      <a href="#" class="portada-section-card-large__link">
+        <sergey-slot name="title" />
+      </a>
+    </h3>
+    <p class="portada-section-card-large__descripcion">
+      <sergey-slot name="descripcion" />
+    </p>
+    <div class="portada-section-card-large__info">
+      <span>por</span>
+      <div class="portada-section-card-large__author">
+        <a href="#" class="portada-section-card-large__author-link">
+          <strong class="portada-section-card-large__author-name">
+            <sergey-slot name="author" />
+          </strong>
+        </a>
+      </div>
+      <span>·</span>
+      <time class="portada-section-card-large__date" datetime="2022-11-10T12:32">
+        <sergey-slot name="date" />
+      </time>
+    </div>
+    <sergey-slot name="player" />
+  </div>
+  <figure class="portada-section-card-large__figure">
+    <a href="#" class="portada-section-card-large__image-link">
+      <span class="portada-section-card-large__image-placeholder">
+        <img src="<sergey-slot name="image" />" alt="<sergey-slot name="alt-img" />" class="portada-section-card-large__image" />
+      </span>
+    </a>
+  </figure>
+</article>

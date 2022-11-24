@@ -1,0 +1,98 @@
+.block-center-cards{
+  font-family: $font_roobert;
+  margin-top: 30px;
+  margin-bottom: 28px;
+  @media (min-width: 768px) {
+    margin-top: 50px;
+    margin-bottom: 30px;
+  }
+
+  &__container-content{
+    @media (min-width: 768px) {
+      display: flex;
+      gap: 26px;
+    }
+  }
+
+  &__container-cards{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 19px;
+    @media (min-width: 768px) {
+      margin-bottom: 29px;
+    }
+
+    & .card-primary{
+      @media (min-width: 768px) {
+        display: flex;
+        gap: 20px;
+        border-bottom: 1px solid #ccc;
+        padding-bottom: 15px;
+      }
+
+      &__image{
+        @media (min-width: 768px) {
+          width: 300px;
+          height: 165px;
+        }
+      }
+
+      &__picture-placeholder{
+        @media (min-width: 768px) {
+          width: 300px;
+          height: 165px;
+        }
+      }
+
+      &__data{
+        @media (min-width: 768px) {
+          padding-top: 0px !important;
+        }
+
+      }
+    }
+  }
+
+  & .card-primary .card-primary__tag{
+    display: none;
+  }
+
+  & .card-primary .card-primary__data{
+    display: flex;
+    flex-direction: column;
+    padding-top: 14px;
+
+  }
+
+  & .card-primary .card-primary__tag-image{
+    width: 58px;
+    height: 24px;
+  }
+
+  &__button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    @media (min-width: 768px) {
+      margin-top: 15px;
+    }
+  }
+
+  &__opinion{
+    margin: 30px 0;
+    @media (min-width: 768px) {
+      margin: 0;
+      max-width: 300px;
+    }
+
+    &-title{
+      border-top: 6px solid #f1f3f2;
+      @media (min-width: 768px) {
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 29px;
+      }
+    }
+  }
+}

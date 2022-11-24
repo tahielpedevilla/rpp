@@ -1,0 +1,62 @@
+.videos-imperdibles {
+  color: #FFFFFF;
+  background: #232323;
+  font-family: $font_roobert;
+  margin-bottom: 31px;
+
+  @media (min-width: 768px) {
+    margin-bottom: 50px;
+  }
+
+  &__container {
+    padding-bottom: 54px;
+  }
+
+  &__title {
+    color: #FFFFFF;
+    padding-top: 15px;
+    padding-bottom: 12px;
+  }
+
+  &__wrap-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    @media (min-width: 768px) {
+      flex-direction: row;
+      gap: 20px;
+    }
+  }
+
+
+  &__wrap-cards-row {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    @media (min-width: 768px) {
+      gap: 20px;
+      width: 300px;
+      flex-shrink: 0;
+    }
+  }
+
+  &__see-more {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 18px;
+  }
+
+  &__banners {
+    background-color: #FFFFFF;
+    padding-top: 30px;
+
+    @media (min-width: 768px) {
+      padding-top: 41px;
+    }
+  }
+}

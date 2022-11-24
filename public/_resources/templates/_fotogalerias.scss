@@ -1,0 +1,101 @@
+.fotogalerias {
+  margin-bottom: 49px;
+  font-family: $font_roobert;
+  font-style: normal;
+  color: $texto;
+
+
+  &__wrap-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  &__title {
+    margin-bottom: 15px;
+    margin-right: auto;
+
+    @media (min-width: 768px) {
+      margin-bottom: 20px;
+
+    }
+  }
+
+  &__content-and-advertising {
+    @media (min-width: 768px) {
+      display: flex;
+      gap: 20px;
+    }
+  }
+
+  &__image-placeholder {
+    width: 100%;
+    min-height: 320px;
+    max-height: 517.58px;
+    padding-top: 56.25%;
+    position: relative;
+    overflow: hidden;
+    display: block;
+    height: 0;
+    border-radius: 6px;
+    margin-bottom: 10px;
+  }
+
+  &__image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    @media (min-width: 768px) {
+      height: 518px;
+      margin-bottom: 8px;
+    }
+  }
+
+  &__text-block {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    color: #666666;
+    margin-bottom: 14px;
+
+    @media (min-width: 768px) {
+      margin-bottom: 20px;
+      line-height: 14px;
+    }
+  }
+
+  &__credits {
+    color: $texto;
+
+    @media (min-width: 768px) {
+      color: #666666;
+    }
+  }
+
+  &__secondary-title {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 22px;
+
+    @media (min-width: 768px) {
+      font-size: 34px;
+      line-height: 39px;
+    }
+  }
+
+  .fotogalerias-advertising>.advertising {
+    display: none;
+
+    @media (min-width: 768px) {
+      display: flex;
+      min-width: 300px;
+      height: 608px;
+      background-image: url("https://via.placeholder.com/300x608");
+    }
+  }
+}
