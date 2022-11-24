@@ -1,0 +1,76 @@
+.section-note{
+  font-family: $font_roobert;
+  padding-top: 24px;
+  margin-bottom: 55px;
+
+  &__text{
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 29px;
+    color: $texto;
+    margin-bottom: 24px;
+
+    @media (min-width: 768px) {
+      line-height: 28px;
+    }
+  }
+
+  &__container-block-center{
+    margin-top: 40px;
+  }
+
+  & .recommended{
+    margin-top: 55px;
+
+    & .recommended__container-cards-bottom{
+      display: none;
+      @media (min-width: 768px) {
+        display: flex;
+      }
+    }
+  }
+
+  &__text-and-list{
+    margin-top: 46px;
+    margin-bottom: 23px;
+
+    & .section-note__text-and-list-title{
+      font-weight: 700;
+      font-size: 22px;
+      line-height: 29px;
+      margin-bottom: 4px;
+      @media (min-width: 768px) {
+        font-size: 24px;
+        margin-bottom: 9px;
+      }
+    }
+
+    & .section-note__text{
+      margin-bottom: 16px;
+      @media (min-width: 768px) {
+        margin-bottom: 30px;
+      }
+    }
+
+    & .section-note__container-list{
+
+      & .section-note__text-and-list-title{
+        margin-bottom: 14px;
+        @media (min-width: 768px) {
+          margin-bottom: 9px;
+        }
+      }
+
+      & .section-note__text{
+        padding-left: 24px;
+      }
+
+      ul li::marker {
+        font-size: 14px;
+        color: $texto;
+      }
+
+
+    }
+  }
+}
