@@ -1,0 +1,28 @@
+.recommended-section {
+  font-family: $font_roobert;
+  margin-bottom: 45px;
+
+  & .border-top {
+    border-top: 6px solid #F1F3F2;
+  }
+
+  & .title {
+    margin-bottom: 10px;
+
+    @media (min-width: 768px) {
+      margin-bottom: 20px;
+    }
+  }
+
+  &__wrap-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    @media (min-width: 768px) {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+  }
+}

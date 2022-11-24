@@ -1,0 +1,201 @@
+.portada-section--base {
+  font-family: $font_roobert;
+
+  & .banner-mobile {
+    margin-bottom: 30px;
+  }
+
+  &-header {
+    @media (min-width: 768px) {
+      display: flex;
+      justify-content: space-between;
+      gap: 19px;
+      margin: 0 20px;
+      border-top: solid 6px $color_institucional;
+    }
+
+    &>.thanks-sponsor {
+      display: none;
+
+      @media (min-width: 768px) {
+        display: flex;
+      }
+    }
+
+    &__container {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+
+      @media (min-width: 768px) {
+        flex-direction: row;
+        align-items: center;
+        gap: 19px;
+      }
+    }
+
+    &__title-and-sponsor {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 0 20px;
+
+      @media (min-width: 768px) {
+        padding: 0;
+      }
+
+      &>.thanks-sponsor {
+        @media (min-width: 768px) {
+          display: none;
+        }
+      }
+    }
+
+    &__title {
+      @media (min-width: 768px) {
+        padding-bottom: 20px;
+      }
+    }
+
+    &__wrap-buttons {
+      display: flex;
+      gap: 7px;
+      width: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 0 20px 15px 20px;
+
+      &::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+
+      &::-webkit-scrollbar-thumb {
+        border-radius: 8px;
+        background-color: #535353;
+      }
+
+      &::-webkit-scrollbar-track {
+        background-color: transparent;
+        border-radius: 8px;
+      }
+
+      @media (min-width: 768px) {
+        gap: 8px;
+        padding-top: 15px;
+        padding-left: 0;
+        padding-right: 0;
+      }
+
+      &>.button-secondary-gray {
+        border: 1px solid #2323234d;
+
+        &:hover,
+        &:active {
+          background: #484848;
+          color: $color_institucional;
+          border: 1px solid unset;
+
+          & svg>path {
+            fill: $color_institucional;
+          }
+        }
+
+        &:focus {
+          border: 1px solid unset;
+          padding: 0 15px;
+          background: #232323;
+          color: $color_institucional;
+
+          & svg>path {
+            fill: $color_institucional;
+          }
+        }
+      }
+    }
+  }
+
+  & .card-primary {
+    @media (min-width: 768px) {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    &__data {
+      display: flex;
+      flex-direction: column;
+      padding-top: 14px;
+
+      @media (min-width: 768px) {
+        padding: 0px;
+        flex: 1;
+      }
+    }
+
+    &__media {
+      @media (min-width: 768px) {
+        flex: 1;
+      }
+    }
+
+    &__picture-placeholder {
+      @media (min-width: 768px) {
+        padding-top: 56.0%;
+      }
+    }
+
+    &__title {
+      padding: 15px 0 15px 0;
+
+      @media (min-width: 768px) {
+        font-weight: 700;
+        font-size: 34px;
+        line-height: 39px;
+      }
+    }
+
+    &__text {
+      display: none;
+
+      @media (min-width: 768px) {
+        display: inline;
+        padding-bottom: 15px;
+      }
+    }
+  }
+
+  & .card-primary-row {
+    &__title {
+      padding: 10px 0 0 0;
+    }
+
+    &__info {
+      display: none;
+
+      @media (min-width: 768px) {
+        display: flex;
+        margin-top: 15px;
+      }
+
+    }
+  }
+
+  & .card-primary__tag,
+  & .card-primary-row__tag {
+    width: fit-content;
+  }
+
+  & .card-primary__tag-image,
+  & .card-primary-row__tag-image {
+    display: none;
+  }
+
+  & .portada-section__wrap {
+    @media (min-width: 768px) {
+      padding-bottom: 30px;
+    }
+  }
+
+}
