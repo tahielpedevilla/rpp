@@ -11,7 +11,7 @@
 
     @media (min-width: 768px) {
       border: none;
-      padding-top: 20px;
+      padding-top: 30px;
       margin-bottom: 54px;
     }
   }
@@ -107,10 +107,17 @@
     }
   }
 
+  & .card-primary-row:first-child{
+    padding-top: 15px;
+    @media (min-width: 768px) {
+      padding-top: 0;
+    }
+  }
+
   &-wrap-cards {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 20px;
 
     @media (min-width: 768px) {
       display: grid;
