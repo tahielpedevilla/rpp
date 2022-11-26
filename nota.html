@@ -25,10 +25,59 @@
     <sergey-import src="menu" />
     
     <main>
-
       <sergey-import src="section-note" />
-      <sergey-import src="note-podcast" />
+      <div class="container">
+        <div class="container-notes">
+          <sergey-import src="recommended-cards" /> 
+        </div>
+        <div class="section-note__text-and-list container-notes">
+          <div class="section-note__container-text">
+            <h2 class="section-note__text-and-list-title">Tras la ventaja</h2>
+            <p class="section-note__text">“Tengo contrato hasta diciembre. Lo ideal es terminar bien, no se me ha comunicado nada de no seguir. Si no entro en planes ya me lo harán saber, pero ahorita no es el momento. De aquí a fin de año pueden pasar muchas cosas”, señaló.</p>
+          </div>
+          <div class="section-note__container-list">
+            <h2 class="section-note__text-and-list-title">Subtitulo con lista</h2>
+            <ul class="section-note__text">
+              <li>Tengo contrato hasta diciembre</li>
+              <li>Lo ideal es terminar bien</li>
+              <li>Si no entro en planes</li>
+              <li>Tengo contrato hasta diciembre</li>
+              <li>Lo ideal es terminar bien</li>
+              <li>Si no entro en planes</li>
+            </ul>
+          </div>
+        </div>
+        <div class="container-notes">
+          <sergey-import src="banner-mobile">
+            <sergey-template name="mobileRes">320x460</sergey-template>
+          </sergey-import>
+          <sergey-import src="banner-desktop">
+            <sergey-template name="desktopRes">320x460</sergey-template>
+          </sergey-import>
+        </div>
+      </div>
+      <sergey-import src="note-podcast" /> 
+      <div class="container">
+        <sergey-import src="section-note-video" />
+        <sergey-import src="user-poll" />
+        <p class="section-note__text container-notes">
+          Después de tres derrotas consecutivas en el Torneo Clausura, Universitario de Deportes regresó al triunfo en la Liga 1 Betsson al vencer a Binacional en el Estadio Monumental. Los cremas contaron con el panameño Alberto Quintero como uno de sus jugadores claves, quien resaltó el objetivo de mejorar la actual posición del club. “Estoy centrado en el día a día, en sacar a la ‘U’ de la zona en la que se encuentra, a mitad de tabla. 
+        </p>
+        <sergey-import src="author-info" />
+        <div class="container-notes">
+          <sergey-import src="recommended-cards" />
+          <sergey-import src="section-notes-bottom" />
+        </div>
+      </div>
+      <sergey-import src="recommended" />
 
+      <sergey-import src="recommended" />
+
+
+
+
+      
+   
     </main>
     <sergey-import src="footer" />
     <script>

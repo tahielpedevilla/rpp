@@ -1,4 +1,5 @@
 .recommended-cards {
+  font-family: $font_roobert;
 
   &__title{
     font-weight: 700;
@@ -81,7 +82,6 @@
     & .card-primary-row{
       @media (min-width: 768px) {
         padding: 15px 0 20px 0;
-
         border-bottom: 1px solid #D5D5D5;
 
       }
