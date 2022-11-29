@@ -25,8 +25,26 @@
     <sergey-import src="menu" />
     
     <main>
-      <div class="section-note section-note--long">
-        <section class="section-note__top container">
+      <div class="section-note-title container">
+        <div class="section-note-title__container">
+          <div class="section-note-title__wrap-tags">
+            <a href="#" class="card-primary__tag">
+              Actualidad
+            </a>
+            <span class="card-primary__point"></span>
+            <a href="#" class="card-primary__tag">
+              Descentralizado 
+            </a>
+          </div>
+          <h1 class="section-note-title__title">
+            <a href="#">
+              Explota un depósito de municiones en Crimea y Rusia afirma que es "un acto de sabotaje"
+            </a>
+          </h1>
+        </div>
+      </div>
+      <div class="section-note section-note--long container">
+        <section class="section-note__top">
           <sergey-import src="card-primary--note">
             <sergey-template name="image">assets/img/card-29.png</sergey-template>
             <sergey-template name="alt">Imagen artículo</sergey-template>
@@ -111,17 +129,11 @@
             </sergey-import>
           </div>
         </section>
-       
-
-
-
-        <div class="container">
-          <div class="container-notes-center">
-            <sergey-import src="recommended-cards" />
-            <sergey-import src="section-notes-bottom" />
-          </div>
+        <div class="container-notes-center">
+          <sergey-import src="recommended-cards" />
+          <sergey-import src="section-notes-bottom" />
         </div>
-        <div class="section-note__banner-bottom container">
+        <div class="section-note__banner-bottom">
           <sergey-import src="banner-desktop">
             <sergey-template name="desktopRes">970x200</sergey-template>
           </sergey-import>
