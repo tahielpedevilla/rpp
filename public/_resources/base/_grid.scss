@@ -13,9 +13,12 @@
 .container-notes{
   @media (min-width: 768px) {
     margin-left: 90px;
-    margin-right: 33.3%;
+    max-width: 750px;
+ 
   }
 }
+
+
 
 .container-notes-center{
   max-width: 750px;
