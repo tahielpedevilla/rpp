@@ -16,3 +16,10 @@
     margin-right: 33.3%;
   }
 }
+
+.container-notes-center{
+  max-width: 750px;
+  @media (min-width: 768px) {
+    margin: 0 auto;
+  }
+}
