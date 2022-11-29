@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nota</title>
+    <title>Nota Lista</title>
     <link rel="stylesheet" href="assets/styles/main.css" />
     <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
@@ -23,97 +23,84 @@
     <sergey-import src="header" />
     <sergey-import src="sub-header" />
     <sergey-import src="menu" />
-    
     <main>
       <div class="section-note-title container">
         <div class="section-note-title__container">
           <div class="section-note-title__wrap-tags">
             <a href="#" class="card-primary__tag">
-              Actualidad
-            </a>
-            <span class="card-primary__point"></span>
-            <a href="#" class="card-primary__tag">
-              Descentralizado 
+              Internacional
             </a>
           </div>
           <h1 class="section-note-title__title">
             <a href="#">
-              Explota un depósito de municiones en Crimea y Rusia afirma que es "un acto de sabotaje"
+              "Un verano sin ti": Los récords que el disco de Bad Bunny ha logrado hasta el momento
             </a>
           </h1>
         </div>
-      </div>
-      
-      <div class="section-note container">      
+      </div>   
+      <div class="section-note container section-note--list">      
         <div class="section-note__left">
           <section class="section-note__top">
             <sergey-import src="card-primary--note">
-              <sergey-template name="image">assets/img/explota-deposito-ruso.png</sergey-template>
+              <sergey-template name="image">assets/img/card-30.png</sergey-template>
               <sergey-template name="alt">Imagen artículo</sergey-template>
               <sergey-template name="pie-de-foto">Imágen Ilustrativa (AP/Archivo)</sergey-template>
-              <sergey-template name="tag">Actualidad</sergey-template>
-              <sergey-template name="tag-secondary">Descentralizado</sergey-template>
-              <sergey-template name="title">Explota un depósito de municiones en Crimea y Rusia afirma que es "un acto de sabotaje"</sergey-template> 
+              <sergey-template name="tag">Internacional</sergey-template>
+              <sergey-template name="title">"Un verano sin ti": Los récords que el disco de Bad Bunny ha logrado hasta el momento</sergey-template> 
             </sergey-import> 
             <sergey-import src="section-audio-note">
-              <sergey-template name="text">El Ministerio de Defensa ruso reportó la explosión que tuvo lugar este martes en un depósito provisional de municiones del Ejército ruso en Crimea, una semana después de las explosiones en un aerodrómo militar en esa península anexionada por Rusia desde el 2014.</sergey-template>
+              <sergey-template name="text">"Un verano sin ti" de Bad Bunny es también el álbum con la mayoría de reproducciones en su primera semana de estreno en comparación a cualquier disco de este año de cualquier género.</sergey-template>
               <sergey-template name="tag">Actualidad</sergey-template>
-              <sergey-template name="title">Ciudadanos se movilizan por los 30 años de la captura del terrorista Abimael Guzmán</sergey-template>
-              <sergey-template name="image-audio">/assets/img/card-17.png</sergey-template>
+              <sergey-template name="title">"Un verano sin ti": Los récords que el disco de Bad Bunny ha logrado hasta el momento</sergey-template>
+              <sergey-template name="image-audio">/assets/img/card-33.png</sergey-template>
               <sergey-template name="pie-de-audio">lorem ipsum dolor sit amet</sergey-template> 
             </sergey-import> 
             <div class="section-note__top-container-block-center container-notes">
-              <p class="section-note__text">
-                Después de tres derrotas consecutivas en el Torneo Clausura, Universitario de Deportes regresó al triunfo en la Liga 1 Betsson al vencer a Binacional en el Estadio Monumental. Los cremas contaron con el panameño Alberto Quintero como uno de sus jugadores claves, quien resaltó el objetivo de mejorar la actual posición del club. “Estoy centrado en el día a día, en sacar a la ‘U’ de la zona en la que se encuentra, a mitad de tabla. 
-              </p>
+              <sergey-import src="ranking-card">
+                <sergey-template name="title">1.“Top Latin Albums”</sergey-template>
+                <sergey-template name="text-top">"Un verano sin ti", igualmente, es el quinto disco consecutivo del artista en debutar #1 en el listado "Top Latin Albums" al igual que en el listado "Latin Rhythm Albums".</sergey-template>
+                <sergey-template name="text-bottom">El disco vendió además 274.000 unidades, equivalentes a más de 356,55 millones de reproducciones.</sergey-template>
+                <sergey-template name="image">assets/img/card-31.png</sergey-template>
+              </sergey-import>
               <sergey-import src="banner-mobile">
                 <sergey-template name="mobileRes">320x460</sergey-template>
               </sergey-import>
               <sergey-import src="banner-desktop">
                 <sergey-template name="desktopRes">320x460</sergey-template>
               </sergey-import>
+              <div class="ranking-card--no-image">
+                <sergey-import src="ranking-card">
+                  <sergey-template name="title">2.Récord en billboard</sergey-template>
+                  <sergey-template name="text-top">Además, todas las 23 canciones de "Un verano sin ti" debutaron en el listado Hot 100 de Billboard, siendo el mayor número de entradas simultáneas a dicho listado hechas por un artista que canta completamente en español.</sergey-template>
+                  <sergey-template name="text-bottom">Esas 23 canciones también debutaron simultáneamente en el listado de "Hot Latin Songs" de Billboard, otro récord de Bad Bunny por la mayor cantidad de entradas simultáneas al mismo listado, y empatando su propio récord por posicionar 9 de estas canciones en el top 10 del listado, con el éxito "Moscow Mule" ocupando la posición #1.</sergey-template>
+                </sergey-import>
+              </div>
+              <sergey-import src="banner-mobile">
+                <sergey-template name="mobileRes">320x460</sergey-template>
+              </sergey-import>
+              <sergey-import src="banner-desktop">
+                <sergey-template name="desktopRes">320x460</sergey-template>
+              </sergey-import>
+              <div class="ranking-card--image-small">
+                <sergey-import src="ranking-card">
+                  <sergey-template name="title">3.El éxito en streaming</sergey-template>
+                  <sergey-template name="text-top">3. "Un verano sin ti" también es el álbum con la mayoría de reproducciones en su primera semana de estreno en comparación a cualquier álbum de este año de cualquier género, aseguraron los representantes de Bad Bunny en el comunicado. En Spotify, el álbum ya cuenta con la mayoría de reproducciones para el año 2022 y logró hacer de Bad Bunny el artista más escuchado globalmente en un solo día con más de 183 millones de reproducciones.</sergey-template>
+                  <sergey-template name="text-bottom">Asimismo, todas sus 23 canciones debutaron en el listado global Top 200 de la plataforma, con 9 de las canciones posicionadas en el Top 10. Por otro lado, en Apple Music, "Un Verano Sin Ti" rompió el récord mundial como el álbum con la mayoría de reproducciones en la plataforma para un disco latino en su primer día de lanzamiento, sustituyendo el récord de "YHLQMDLG". Bad Bunny, incluso, es dueño de cinco de los seis álbumes latinos con mayor</sergey-template>
+                  <sergey-template name="image">assets/img/card-32.png</sergey-template>
+                </sergey-import> 
+              </div>
+              <sergey-import src="banner-mobile">
+                <sergey-template name="mobileRes">320x460</sergey-template>
+              </sergey-import>
+              <sergey-import src="banner-desktop">
+                <sergey-template name="desktopRes">320x460</sergey-template>
+              </sergey-import>
+              <sergey-import src="author-info" /> 
+              <sergey-import src="banner-mobile">
+                <sergey-template name="mobileRes">320x460</sergey-template>
+              </sergey-import>
             </div>
           </section>
-          <div class="container-notes">
-            <sergey-import src="recommended-cards" /> 
-          </div>
-          <div class="section-note__text-and-list container-notes">
-            <div class="section-note__container-text">
-              <h2 class="section-note__text-and-list-title">Tras la ventaja</h2>
-              <p class="section-note__text">“Tengo contrato hasta diciembre. Lo ideal es terminar bien, no se me ha comunicado nada de no seguir. Si no entro en planes ya me lo harán saber, pero ahorita no es el momento. De aquí a fin de año pueden pasar muchas cosas”, señaló.</p>
-            </div>
-            <div class="section-note__container-list">
-              <h2 class="section-note__text-and-list-title">Subtitulo con lista</h2>
-              <ul class="section-note__text">
-                <li>Tengo contrato hasta diciembre</li>
-                <li>Lo ideal es terminar bien</li>
-                <li>Si no entro en planes</li>
-                <li>Tengo contrato hasta diciembre</li>
-                <li>Lo ideal es terminar bien</li>
-                <li>Si no entro en planes</li>
-              </ul>
-            </div>
-          </div>
-          <div class="container-notes">
-            <sergey-import src="banner-mobile">
-              <sergey-template name="mobileRes">320x460</sergey-template>
-            </sergey-import>
-            <sergey-import src="banner-desktop">
-              <sergey-template name="desktopRes">320x460</sergey-template>
-            </sergey-import>
-          </div>
-          <sergey-import src="note-podcast" /> 
-          <sergey-import src="section-note-video" />
-          <sergey-import src="user-poll" />
-          <p class="section-note__text container-notes">
-            Después de tres derrotas consecutivas en el Torneo Clausura, Universitario de Deportes regresó al triunfo en la Liga 1 Betsson al vencer a Binacional en el Estadio Monumental. Los cremas contaron con el panameño Alberto Quintero como uno de sus jugadores claves, quien resaltó el objetivo de mejorar la actual posición del club. “Estoy centrado en el día a día, en sacar a la ‘U’ de la zona en la que se encuentra, a mitad de tabla. 
-          </p>
-          <div class="container-notes">
-            <sergey-import src="author-info" />
-          </div>
-          <sergey-import src="banner-mobile">
-            <sergey-template name="mobileRes">320x460</sergey-template>
-          </sergey-import>
           <div class="container-notes">
             <sergey-import src="recommended-cards" />
             <sergey-import src="section-notes-bottom" />
@@ -136,7 +123,6 @@
           <sergey-template name="desktopRes">970x200</sergey-template>
         </sergey-import>
       </div>
-
       <sergey-import src="recommended">
         <sergey-template name="title">
           Ultimas noticias

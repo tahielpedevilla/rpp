@@ -1,0 +1,14 @@
+.section-note--list{
+
+  & .section-note__top-container-block-center .author-info{
+    margin: 30px 0;
+
+    @media (min-width: 768px) {
+      margin: 40px 0 0 0;
+    }
+  }
+
+  & .section-note__top{
+    margin-bottom: 0;
+  }
+}

@@ -1,0 +1,115 @@
+.ranking-card{
+  margin: 40px 0;
+  padding: 20px;
+  border: 1px solid #D5D5D5;
+  border-radius: 6px;
+  color: $texto;
+  @media (min-width: 768px) {
+    padding: 30px;
+  }
+
+  &__title{
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 29px;
+    margin-bottom: 15px;
+    @media (min-width: 768px) {
+      font-size: 24px;
+    }
+
+  }
+
+  & .section-note__text{
+    margin: 0;
+  }
+
+  &__media{
+    margin-top: 20px;
+    @media (min-width: 768px) {
+      margin-top: 30px;
+    }
+  }
+
+  &__picture-placeholder{
+    height: 0;
+    position: relative;
+    top: 0px;
+    padding-top: 88.5%;
+    overflow: hidden;
+    display: block;
+    @media (min-width: 768px) {
+      padding-top: 87.3%;
+    }
+  }
+
+  &__image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+
+  &__icons{
+    display: flex;
+    gap: 24px;
+    margin-top: 20px;
+    align-items: center;
+    @media (min-width: 768px) {
+      margin-top: 30px;
+    }
+  }
+
+
+  &__icon{
+
+    &--whatsapp path{
+      fill: #5CC23E;
+    }
+  
+    &--facebook path{
+      fill: #2B62B4;
+    }
+  
+    &--twitter > svg{
+      width: 19px;
+      height: 16px;
+      & path{
+      fill: #4AA1EB;
+      }
+    }
+    
+    &--link > svg{
+      width: 15px;
+      height: 15px;
+    }
+  
+    &--gmail > svg {
+      width: 18px;
+      height: 13px;
+    }
+  
+    &--link path, &--gmail path{  
+      fill: #000000;
+    }
+  }
+}
+
+.ranking-card--no-image{
+   & .ranking-card__media{
+    display: none;
+   }
+}
+
+.ranking-card--image-small{
+
+  & .ranking-card__picture-placeholder{
+    padding-top: 71.4%;
+
+    @media (min-width: 768px) {
+      padding-top: 68%;
+    }
+  }
+}
