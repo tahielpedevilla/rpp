@@ -30,6 +30,11 @@
   }
 
   & .section-audio-note{
+    @media (min-width: 768px) {
+      max-width: 862px;
+      margin: auto;
+      margin-top: 28px;
+    }
 
     & .container-notes{
       margin: 0 auto;
@@ -42,6 +47,9 @@
     }
     &__icons{
       margin-bottom: 34px;
+      @media (min-width: 768px) {
+        left: -30px;
+      }
     }
   }
 
@@ -53,8 +61,6 @@
       @media (min-width: 768px) {
         margin: 40px 0;
       }
-
-
     }
 
     & .section-note__text:first-child{
