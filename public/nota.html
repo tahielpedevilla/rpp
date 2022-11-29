@@ -402,10 +402,11 @@
 </div>
     
     <main>
-      <section class="section-note container">
-  <article class="card-primary card-primary--note">
+      <div class="section-note">
+        <section class="section-note__top container">
+          <article class="card-primary card-primary--note">
   <div class="card-primary__container-image-and-banner">
-    <div class="card-primary__container-left">
+    <div class="card-primary__container-image">
       <figure class="card-primary__media">
         <a href="#" class="card-primary__img-link">
           <span class="card-primary__picture-placeholder">
@@ -420,23 +421,33 @@
         Imágen Ilustrativa (AP/Archivo)
       </p>
     </div>
-    <!-- <div class="card-primary__container-right">
-      <div class="banner-desktop">
+    <div class="card-primary__banner-right-container">
+      <div class="card-primary__banner-right">
+        <div class="banner-desktop">
   <div class="banner-desktop__content">
     <span class="banner-desktop__text">Publicidad</span>
     <img class="banner-desktop__img-desktop" src="https://via.placeholder.com/300x608" alt="Placeholder">
   </div>
 </div>
 
-      <div class="setup-newsletter">
+        <div class="setup-newsletter">
   <div class="setup-newsletter__top">
     <div class="setup-newsletter__top--left">
       <h3 class="setup-newsletter__title">
-        Suscribirte al newsletter de tus noticias preferidas
+        Suscribirte al newsletter de #categoría
       </h3>
       <p class="setup-newsletter__description">
-        Suscríbete a nuestros newsletter y actualiza tus preferencias
+        Todas las novedades del mundo de la (categoria o temas de interés)
       </p>
+      <div class="setup-newsletter__update-disclaimer">
+        <svg width="9" height="9" viewBox="0 0 9 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4.26074 2.10938C4.26074 1.87559 4.43707 1.6875 4.65625 1.6875C4.87543 1.6875 5.05176 1.87559 5.05176 2.10938V4.275L6.45746 5.27344C6.63873 5.40352 6.68817 5.66543 6.55304 5.85879C6.44592 6.05215 6.20038 6.10488 6.0191 5.96074L4.43707 4.83574C4.32666 4.77246 4.26074 4.64062 4.26074 4.48418V2.10938ZM4.65625 0C6.98645 0 8.875 2.01445 8.875 4.5C8.875 6.98555 6.98645 9 4.65625 9C2.32605 9 0.4375 6.98555 0.4375 4.5C0.4375 2.01445 2.32605 0 4.65625 0ZM1.22852 4.5C1.22852 6.51973 2.76276 8.15625 4.65625 8.15625C6.54974 8.15625 8.08398 6.51973 8.08398 4.5C8.08398 2.48027 6.54974 0.84375 4.65625 0.84375C2.76276 0.84375 1.22852 2.48027 1.22852 4.5Z" fill="#2B2B2B"/>
+</svg>
+
+        <span class="setup-newsletter__update-disclaimer-text">
+          Enviado cada martes
+        </span>
+      </div>
     </div>
     <img src="/assets/img/buzon.png" alt="Buzon" class="setup-newsletter__img" width="145" height="146">
   </div>
@@ -458,17 +469,19 @@
     <a class="setup-newsletter__condition-link" href="#">políticas de privacidad</a>
   </div>
 </div>
-    </div> -->
+      </div>
+    </div>
   </div>
   <div class="card-primary__data">
-    <a href="#" class="card-primary__tag">
-      Actualidad
-    </a>
-    <span class="card-primary__point card-primary__point--tag"></span>
-    <a href="#" class="card-primary__tag card-primary__tag--secondary">
-      Descentralizado
-    </a>
-
+    <div class="card-primary__wrap-tags">
+      <a href="#" class="card-primary__tag">
+        Actualidad
+      </a>
+      <span class="card-primary__point card-primary__point--tag"></span>
+      <a href="#" class="card-primary__tag card-primary__tag--secondary">
+        Descentralizado
+      </a>
+    </div>
     <img src=""
       alt=""
       class="card-primary__tag-image"
@@ -490,98 +503,101 @@
     
   </div>
 </article> 
-  <section class="section-audio-note">
-  <div  class="section-audio-note__wrap-container">
-    <div class="section-audio-note__container container-notes">
-      <div class="banner-mobile">
+          <section class="section-audio-note">
+  <div class="section-audio-note__container container-notes">
+    <div class="banner-mobile">
   <div class="banner-mobile__content">
     <span class="banner-mobile__text">Publicidad</span>
     <img class="banner-mobile__img-mobile" src="https://via.placeholder.com/300x250" alt="Placeholder">
   </div>
 </div>
-      <div class="section-audio-note__author">
-        <img class="section-audio-note__author-image" src="/assets/img/card-opinion-1.png" alt="Imagen autor">
-        <div class="section-audio-note__info">
-          <span>por<a href="#" class="card-primary__author">Nombre y Apellido</a>
-            <span class="card-primary__point"></span>
-            <time datetime="12:32">12:23 hs</time>
-          </span>
-          <span>
-            <a href="#"><time datetime="2022-09-22">22 de Septiembre de 2022</time></a>
-            <span class="card-primary__point"></span>
-            <time datetime="12:15">12:15 PM - GMT-6</time>
-          </span>
+    <div class="section-audio-note__author">
+      <img class="section-audio-note__author-image" src="/assets/img/card-opinion-1.png" alt="Imagen autor">
+      <div class="section-audio-note__info">
+        <span>por<a href="#" class="card-primary__author">Nombre y Apellido</a>
+          <span class="card-primary__point"></span>
+          <time datetime="12:32">12:23 hs</time>
+        </span>
+        <span>
+          <a href="#"><time datetime="2022-09-22">22 de Septiembre de 2022</time></a>
+          <span class="card-primary__point"></span>
+          <time datetime="12:15">12:15 PM - GMT-6</time>
+        </span>
+      </div>
+    </div>
+    <p class="section-audio-note__text">
+      El Ministerio de Defensa ruso reportó la explosión que tuvo lugar este martes en un depósito provisional de municiones del Ejército ruso en Crimea, una semana después de las explosiones en un aerodrómo militar en esa península anexionada por Rusia desde el 2014.
+    </p>
+    <article class="audio-note">
+      <div class="audio-note__top">
+        <div class="audio-note__top-left">
+          <a class="audio-note__tag" href="#">Actualidad</a>
+          <h3 class="audio-note__title">Ciudadanos se movilizan por los 30 años de la captura del terrorista Abimael Guzmán</h3>
+        </div>
+        <img class="audio-note__image" src="/assets/img/card-17.png" alt="Imagen artículo">
+      </div>
+      <div class="audio-note__bottom">
+        <button class="widget-player__button-play widget-player__button-play--hidden" aria-label="Play/Pause">
+          <svg width="62" height="62" viewBox="0 0 62 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path
+    d="M23.25 44.95L44.95 31L23.25 17.05V44.95ZM31 62C26.7117 62 22.6817 61.1857 18.91 59.5572C15.1383 57.9307 11.8575 55.7225 9.0675 52.9325C6.2775 50.1425 4.06927 46.8617 2.4428 43.09C0.814267 39.3183 0 35.2883 0 31C0 26.7117 0.814267 22.6817 2.4428 18.91C4.06927 15.1383 6.2775 11.8575 9.0675 9.0675C11.8575 6.2775 15.1383 4.06823 18.91 2.4397C22.6817 0.813233 26.7117 0 31 0C35.2883 0 39.3183 0.813233 43.09 2.4397C46.8617 4.06823 50.1425 6.2775 52.9325 9.0675C55.7225 11.8575 57.9307 15.1383 59.5572 18.91C61.1857 22.6817 62 26.7117 62 31C62 35.2883 61.1857 39.3183 59.5572 43.09C57.9307 46.8617 55.7225 50.1425 52.9325 52.9325C50.1425 55.7225 46.8617 57.9307 43.09 59.5572C39.3183 61.1857 35.2883 62 31 62Z"
+    fill="white" />
+</svg>
+        </button>
+        <button class="widget-player__button-pause" aria-label="Play/Pause">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 0C5.37321 0 0 5.37321 0 12C0 18.6268 5.37321 24 12 24C18.6268 24 24 18.6268 24 12C24 5.37321 18.6268 0 12 0ZM9.85714 16.0714C9.85714 16.1893 9.76071 16.2857 9.64286 16.2857H8.35714C8.23929 16.2857 8.14286 16.1893 8.14286 16.0714V7.92857C8.14286 7.81071 8.23929 7.71429 8.35714 7.71429H9.64286C9.76071 7.71429 9.85714 7.81071 9.85714 7.92857V16.0714ZM15.8571 16.0714C15.8571 16.1893 15.7607 16.2857 15.6429 16.2857H14.3571C14.2393 16.2857 14.1429 16.1893 14.1429 16.0714V7.92857C14.1429 7.81071 14.2393 7.71429 14.3571 7.71429H15.6429C15.7607 7.71429 15.8571 7.81071 15.8571 7.92857V16.0714Z" fill="white"/>
+</svg>
+
+        </button>
+        <div class="widget-player__progress">
+          <div class="widget-player__progress-bar">
+            <div class="widget-player__progress-bar--current" style="width: 50%;"></div>
+          </div>
+          <div class="widget-player__progress-time">
+            <time class="widget-player__progress-time--total" datetime="12:00">12:00</time>
+          </div>
         </div>
       </div>
-      <p class="section-audio-note__text">
-        El Ministerio de Defensa ruso reportó la explosión que tuvo lugar este martes en un depósito provisional de municiones del Ejército ruso en Crimea, una semana después de las explosiones en un aerodrómo militar en esa península anexionada por Rusia desde el 2014.
-      </p>
-      <article class="audio-note">
-        <div class="audio-note__top">
-          <div class="audio-note__top-left">
-            <a class="audio-note__tag" href="#">Actualidad</a>
-            <h3 class="audio-note__title">Ciudadanos se movilizan por los 30 años de la captura del terrorista Abimael Guzmán</h3>
-          </div>
-          <img class="audio-note__image" src="/assets/img/card-17.png" alt="">
-        </div>
-        <div class="audio-note__bottom">
-          <button class="widget-player__button-play widget-player__button-play--hidden" aria-label="Play/Pause">
-            <svg width="62" height="62" viewBox="0 0 62 62" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M23.25 44.95L44.95 31L23.25 17.05V44.95ZM31 62C26.7117 62 22.6817 61.1857 18.91 59.5572C15.1383 57.9307 11.8575 55.7225 9.0675 52.9325C6.2775 50.1425 4.06927 46.8617 2.4428 43.09C0.814267 39.3183 0 35.2883 0 31C0 26.7117 0.814267 22.6817 2.4428 18.91C4.06927 15.1383 6.2775 11.8575 9.0675 9.0675C11.8575 6.2775 15.1383 4.06823 18.91 2.4397C22.6817 0.813233 26.7117 0 31 0C35.2883 0 39.3183 0.813233 43.09 2.4397C46.8617 4.06823 50.1425 6.2775 52.9325 9.0675C55.7225 11.8575 57.9307 15.1383 59.5572 18.91C61.1857 22.6817 62 26.7117 62 31C62 35.2883 61.1857 39.3183 59.5572 43.09C57.9307 46.8617 55.7225 50.1425 52.9325 52.9325C50.1425 55.7225 46.8617 57.9307 43.09 59.5572C39.3183 61.1857 35.2883 62 31 62Z"></path>
-            </svg>
-          </button>
-          <button class="widget-player__button-pause" aria-label="Play/Pause">
-            <svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M22.5 0C10.0748 0 0 10.0748 0 22.5C0 34.9252 10.0748 45 22.5 45C34.9252 45 45 34.9252 45 22.5C45 10.0748 34.9252 0 22.5 0ZM18.4821 30.1339C18.4821 30.3549 18.3013 30.5357 18.0804 30.5357H15.6696C15.4487 30.5357 15.2679 30.3549 15.2679 30.1339V14.8661C15.2679 14.6451 15.4487 14.4643 15.6696 14.4643H18.0804C18.3013 14.4643 18.4821 14.6451 18.4821 14.8661V30.1339ZM29.7321 30.1339C29.7321 30.3549 29.5513 30.5357 29.3304 30.5357H26.9196C26.6987 30.5357 26.5179 30.3549 26.5179 30.1339V14.8661C26.5179 14.6451 26.6987 14.4643 26.9196 14.4643H29.3304C29.5513 14.4643 29.7321 14.6451 29.7321 14.8661V30.1339Z"></path>
-            </svg>
-          </button>
-    
-          <div class="widget-player__progress">
-            <div class="widget-player__progress-bar">
-              <div class="widget-player__progress-bar--current" style="width: 50%;"></div>
-            </div>
-            <div class="widget-player__progress-time">
-              <time class="widget-player__progress-time--total" datetime="12:00">12:00</time>
-            </div>
-          </div>
-        </div>
-      </article>
-      <p class="audio-note__pie-de-audio">lorem ipsum dolor sit amet</p>
-  
-      <div class="section-audio-note__icons">
-        <a class="section-audio-note__icon section-audio-note__icon--whatsapp" href="#" target="_blank" rel="noreferrer nofollow">
-          <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+    </article>
+    <p class="audio-note__pie-de-audio">
+      lorem ipsum dolor sit amet
+    </p>
+    <div class="section-audio-note__icons">
+      <a class="section-audio-note__icon section-audio-note__icon--whatsapp" href="#" target="_blank" rel="noreferrer nofollow">
+        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M9.30208 0.398438C4.20616 0.398438 0 4.6046 0 9.70052C0 11.6418 0.566214 13.4214 1.61775 14.9582L0.566214 18.1128C0.485326 18.2746 0.566214 18.4364 0.647101 18.5173C0.808877 18.5982 0.970652 18.6791 1.13243 18.5982L4.36794 17.5466C5.82391 18.5173 7.60344 19.0026 9.30208 19.0026C14.398 19.0026 18.6042 14.7964 18.6042 9.70052C18.6042 4.6046 14.398 0.398438 9.30208 0.398438ZM14.8833 13.5022C14.6407 14.2302 13.67 14.8773 12.8611 15.0391C12.6994 15.0391 12.5376 15.12 12.2949 15.12C11.6478 15.12 10.839 14.8773 9.54475 14.392C7.92699 13.7449 6.30924 12.2889 5.01504 10.4285L4.93415 10.3476C4.44882 9.70052 3.72083 8.56809 3.72083 7.35478C3.72083 5.97969 4.44882 5.2517 4.69149 4.92815C5.01504 4.6046 5.41948 4.44282 5.9048 4.44282C5.98569 4.44282 6.06658 4.44282 6.14746 4.44282H6.22835C6.63279 4.44282 6.87545 4.6046 7.11812 5.08992L7.27989 5.41347C7.52255 5.97969 7.84611 6.86945 7.92699 7.03123C8.08877 7.35478 8.08877 7.59744 7.92699 7.8401C7.84611 8.00188 7.76522 8.16366 7.60344 8.32543C7.52255 8.40632 7.44167 8.48721 7.44167 8.56809C7.36078 8.64898 7.27989 8.72987 7.199 8.81076C7.199 8.89164 7.199 8.89164 7.199 8.89164C7.44167 9.29608 7.92699 10.0241 8.57409 10.5903C9.46386 11.3992 10.111 11.6418 10.4345 11.8036H10.5154C10.5963 11.8036 10.6772 11.8845 10.6772 11.8036C10.839 11.6418 11.0007 11.3183 11.2434 11.0756L11.3243 10.9947C11.5669 10.6712 11.8905 10.5903 12.0523 10.5903C12.1332 10.5903 12.2949 10.5903 12.3758 10.6712C12.4567 10.6712 12.6185 10.7521 14.1553 11.5609L14.3171 11.6418C14.5598 11.7227 14.7216 11.8036 14.8024 12.0463C15.126 12.208 15.0451 12.936 14.8833 13.5022Z" fill="white"/>
 </svg>
 
-        </a>
-        <a class="section-audio-note__icon section-audio-note__icon--facebook" href="#" target="_blank" rel="noreferrer nofollow">
-          <svg width="9" height="19" viewBox="0 0 9 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+      </a>
+      <a class="section-audio-note__icon section-audio-note__icon--facebook" href="#" target="_blank" rel="noreferrer nofollow">
+        <svg width="9" height="19" viewBox="0 0 9 19" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M8.74674 6.49506H5.91491V4.72623C5.91491 4.06195 6.37719 3.90708 6.70278 3.90708C7.02764 3.90708 8.70118 3.90708 8.70118 3.90708V0.986793L5.94899 0.976562C2.8938 0.976562 2.19853 3.15461 2.19853 4.54843V6.49506H0.431641V9.50425H2.19853C2.19853 13.3661 2.19853 18.0192 2.19853 18.0192H5.91491C5.91491 18.0192 5.91491 13.3202 5.91491 9.50425H8.42263L8.74674 6.49506Z" fill="white"/>
 </svg>
 
-        </a>
-        <a class="section-audio-note__icon section-audio-note__icon--twitter" href="#" target="_blank" rel="noreferrer nofollow">
-          <svg width="24" height="20" viewBox="0 0 24 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+      </a>
+      <a class="section-audio-note__icon section-audio-note__icon--twitter" href="#" target="_blank" rel="noreferrer nofollow">
+        <svg width="24" height="20" viewBox="0 0 24 20" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M23.3681 2.96296C22.5331 3.33296 21.6361 3.58296 20.6931 3.69596C21.6661 3.11375 22.3941 2.19742 22.7411 1.11796C21.827 1.66095 20.8265 2.04315 19.7831 2.24796C19.0815 1.49882 18.1522 1.00228 17.1394 0.83543C16.1267 0.668578 15.0872 0.840747 14.1823 1.32521C13.2775 1.80967 12.5579 2.57932 12.1353 3.51466C11.7126 4.45 11.6106 5.49871 11.8451 6.49796C9.9928 6.40495 8.18074 5.92351 6.52653 5.08486C4.87233 4.24622 3.41295 3.06912 2.24311 1.62996C1.84311 2.31996 1.61311 3.11996 1.61311 3.97196C1.61266 4.73895 1.80154 5.4942 2.16299 6.17069C2.52443 6.84718 3.04727 7.42399 3.68511 7.84996C2.94539 7.82642 2.22198 7.62654 1.57511 7.26696V7.32696C1.57503 8.4027 1.94714 9.44533 2.62829 10.278C3.30944 11.1106 4.25768 11.6819 5.31211 11.895C4.62589 12.0807 3.90645 12.108 3.20811 11.975C3.50561 12.9006 4.0851 13.71 4.86548 14.2899C5.64585 14.8698 6.58803 15.1911 7.56011 15.209C5.90994 16.5044 3.872 17.207 1.77411 17.204C1.40249 17.2041 1.03119 17.1824 0.662109 17.139C2.79159 18.5081 5.27045 19.2348 7.80211 19.232C16.3721 19.232 21.0571 12.134 21.0571 5.97796C21.0571 5.77796 21.0521 5.57596 21.0431 5.37596C21.9544 4.71693 22.741 3.90085 23.3661 2.96596L23.3681 2.96296Z" fill="white"/>
 </svg>
 
-        </a>
-        <a class="section-audio-note__icon section-audio-note__icon--gmail" href="#" target="_blank" rel="noreferrer nofollow">
-          <svg width="19" height="13" viewBox="0 0 19 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+      </a>
+      <a class="section-audio-note__icon section-audio-note__icon--gmail" href="#" target="_blank" rel="noreferrer nofollow">
+        <svg width="19" height="13" viewBox="0 0 19 13" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M0.337155 3.36719C0.782601 3.61819 1.19847 3.85219 1.61361 4.08692C4.01162 5.44396 6.41001 6.79989 8.80654 8.15952C9.08121 8.31515 9.3359 8.29962 9.60613 8.14658C12.3509 6.58992 15.0975 5.03696 17.8437 3.48326C17.9014 3.45036 17.9613 3.42116 18.0393 3.37976C18.0434 3.44814 18.0493 3.49953 18.0493 3.55128C18.0496 6.30639 18.05 9.0615 18.0493 11.8166C18.0493 12.4768 17.5288 12.9973 16.8686 12.9973C11.7531 12.9981 6.63735 12.9981 1.52193 12.9973C0.859492 12.9973 0.337895 12.4787 0.337525 11.8203C0.336416 9.05892 0.337155 6.29789 0.337155 3.53649C0.337155 3.49361 0.337155 3.45073 0.337155 3.36719Z" fill="white"/>
 <path d="M9.20096 0.00780287C11.7276 0.00780287 14.2547 0.0196321 16.7813 3.99078e-05C17.5051 -0.00550506 18.1069 0.567475 18.0522 1.2861C18.0337 1.53045 18.1213 1.82175 18.0149 2.0088C17.9132 2.18772 17.6227 2.2598 17.4142 2.37698C14.7275 3.883 12.04 5.38827 9.35474 6.89688C9.24052 6.9612 9.15697 6.96563 9.03942 6.89946C6.19817 5.30251 3.35508 3.70889 0.509773 2.1197C0.381869 2.04835 0.323831 1.97405 0.334182 1.8236C0.354883 1.52417 0.318287 1.21587 0.374476 0.924941C0.482418 0.366008 0.958916 0.0085422 1.5282 0.00817253C4.08591 0.0074332 6.64325 0.00817253 9.20096 0.0074332V0.00780287Z" fill="white"/>
 </svg>
 
-        </a>
-        <a class="section-audio-note__icon section-audio-note__icon--link" href="#" target="_blank" rel="noreferrer nofollow">
-          <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+      </a>
+      <a class="section-audio-note__icon section-audio-note__icon--link" href="#" target="_blank" rel="noreferrer nofollow">
+        <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M4.48109 7.87825C5.48159 6.87775 7.2265 6.87775 8.227 7.87825L8.85132 8.50257L10.1 7.25393L9.47564 6.62961C8.64292 5.79601 7.5338 5.33594 6.35405 5.33594C5.17429 5.33594 4.06517 5.79601 3.23245 6.62961L1.35861 8.50257C0.532335 9.3315 0.0683594 10.4542 0.0683594 11.6246C0.0683594 12.795 0.532335 13.9177 1.35861 14.7466C1.76824 15.1568 2.25488 15.4821 2.79059 15.7036C3.32629 15.9252 3.90049 16.0387 4.48021 16.0377C5.06007 16.0389 5.63446 15.9254 6.17033 15.7039C6.7062 15.4823 7.19298 15.157 7.60268 14.7466L8.227 14.1223L6.97836 12.8737L6.35405 13.498C5.85642 13.9934 5.18283 14.2715 4.48065 14.2715C3.77847 14.2715 3.10488 13.9934 2.60725 13.498C2.11142 13.0006 1.83299 12.3269 1.83299 11.6246C1.83299 10.9223 2.11142 10.2486 2.60725 9.7512L4.48109 7.87825Z" fill="white"/>
 <path d="M7.60274 2.25973L6.97843 2.88405L8.22706 4.13269L8.85138 3.50837C9.34901 3.01297 10.0226 2.73484 10.7248 2.73484C11.427 2.73484 12.1005 3.01297 12.5982 3.50837C13.094 4.00577 13.3724 4.67945 13.3724 5.38177C13.3724 6.08409 13.094 6.75777 12.5982 7.25516L10.7243 9.12812C9.72384 10.1286 7.97892 10.1286 6.97843 9.12812L6.35411 8.5038L5.10547 9.75244L5.72979 10.3768C6.56251 11.2104 7.67162 11.6704 8.85138 11.6704C10.0311 11.6704 11.1403 11.2104 11.973 10.3768L13.8468 8.5038C14.6731 7.67487 15.1371 6.55218 15.1371 5.38177C15.1371 4.21135 14.6731 3.08867 13.8468 2.25973C13.0181 1.43302 11.8953 0.96875 10.7248 0.96875C9.55422 0.96875 8.43145 1.43302 7.60274 2.25973V2.25973Z" fill="white"/>
 </svg>
 
-        </a>
-      </div>
+      </a>
+    </div>
+    <div class="section-audio-note__banner-mobile-bottom">
       <div class="banner-mobile">
   <div class="banner-mobile__content">
     <span class="banner-mobile__text">Publicidad</span>
@@ -589,37 +605,34 @@
   </div>
 </div>
     </div>
-    
   </div>
 </section>
 
 
 
 
-
-  <div class="section-note__container-block-center container-notes">
-    <p class="section-note__text">
-      Después de tres derrotas consecutivas en el Torneo Clausura, Universitario de Deportes regresó al triunfo en la Liga 1 Betsson al vencer a Binacional en el Estadio Monumental. Los cremas contaron con el panameño Alberto Quintero como uno de sus jugadores claves, quien resaltó el objetivo de mejorar la actual posición del club. “Estoy centrado en el día a día, en sacar a la ‘U’ de la zona en la que se encuentra, a mitad de tabla. 
-    </p>
-
-    <div class="banner-mobile">
+ 
+          <div class="section-note__top-container-block-center container-notes">
+            <p class="section-note__text">
+              Después de tres derrotas consecutivas en el Torneo Clausura, Universitario de Deportes regresó al triunfo en la Liga 1 Betsson al vencer a Binacional en el Estadio Monumental. Los cremas contaron con el panameño Alberto Quintero como uno de sus jugadores claves, quien resaltó el objetivo de mejorar la actual posición del club. “Estoy centrado en el día a día, en sacar a la ‘U’ de la zona en la que se encuentra, a mitad de tabla. 
+            </p>
+            <div class="banner-mobile">
   <div class="banner-mobile__content">
     <span class="banner-mobile__text">Publicidad</span>
     <img class="banner-mobile__img-mobile" src="https://via.placeholder.com/320x460" alt="Placeholder">
   </div>
 </div>
-
-    <div class="banner-desktop">
+            <div class="banner-desktop">
   <div class="banner-desktop__content">
     <span class="banner-desktop__text">Publicidad</span>
     <img class="banner-desktop__img-desktop" src="https://via.placeholder.com/320x460" alt="Placeholder">
   </div>
 </div>
-  </div>
-</section>
-      <div class="container">
-        <div class="container-notes">
-          <section class="recommended-cards">
+          </div>
+        </section>
+        <div class="container">
+          <div class="container-notes">
+            <section class="recommended-cards">
   <h2 class="recommended-cards__title">Te recomendamos</h2>
   <div class="recommended-cards__container-cards">
     <div class="recommended-cards__container-cards-top">
@@ -768,40 +781,40 @@
     </div>
   </div>
 </section> 
-        </div>
-        <div class="section-note__text-and-list container-notes">
-          <div class="section-note__container-text">
-            <h2 class="section-note__text-and-list-title">Tras la ventaja</h2>
-            <p class="section-note__text">“Tengo contrato hasta diciembre. Lo ideal es terminar bien, no se me ha comunicado nada de no seguir. Si no entro en planes ya me lo harán saber, pero ahorita no es el momento. De aquí a fin de año pueden pasar muchas cosas”, señaló.</p>
           </div>
-          <div class="section-note__container-list">
-            <h2 class="section-note__text-and-list-title">Subtitulo con lista</h2>
-            <ul class="section-note__text">
-              <li>Tengo contrato hasta diciembre</li>
-              <li>Lo ideal es terminar bien</li>
-              <li>Si no entro en planes</li>
-              <li>Tengo contrato hasta diciembre</li>
-              <li>Lo ideal es terminar bien</li>
-              <li>Si no entro en planes</li>
-            </ul>
+          <div class="section-note__text-and-list container-notes">
+            <div class="section-note__container-text">
+              <h2 class="section-note__text-and-list-title">Tras la ventaja</h2>
+              <p class="section-note__text">“Tengo contrato hasta diciembre. Lo ideal es terminar bien, no se me ha comunicado nada de no seguir. Si no entro en planes ya me lo harán saber, pero ahorita no es el momento. De aquí a fin de año pueden pasar muchas cosas”, señaló.</p>
+            </div>
+            <div class="section-note__container-list">
+              <h2 class="section-note__text-and-list-title">Subtitulo con lista</h2>
+              <ul class="section-note__text">
+                <li>Tengo contrato hasta diciembre</li>
+                <li>Lo ideal es terminar bien</li>
+                <li>Si no entro en planes</li>
+                <li>Tengo contrato hasta diciembre</li>
+                <li>Lo ideal es terminar bien</li>
+                <li>Si no entro en planes</li>
+              </ul>
+            </div>
           </div>
-        </div>
-        <div class="container-notes">
-          <div class="banner-mobile">
+          <div class="container-notes">
+            <div class="banner-mobile">
   <div class="banner-mobile__content">
     <span class="banner-mobile__text">Publicidad</span>
     <img class="banner-mobile__img-mobile" src="https://via.placeholder.com/320x460" alt="Placeholder">
   </div>
 </div>
-          <div class="banner-desktop">
+            <div class="banner-desktop">
   <div class="banner-desktop__content">
     <span class="banner-desktop__text">Publicidad</span>
     <img class="banner-desktop__img-desktop" src="https://via.placeholder.com/320x460" alt="Placeholder">
   </div>
 </div>
+          </div>
         </div>
-      </div>
-      <div class="note-podcast-container-content">
+        <div class="note-podcast-container-content">
   <div class="note-podcast container-notes">
     <div class="note-podcast__container">
       <div class="note-podcast__top  container">
@@ -876,8 +889,8 @@
     </div>
   </div>
 </div> 
-      <div class="container">
-        <div class="section-note-video container-notes">
+        <div class="container">
+          <div class="section-note-video container-notes">
   <article class="video-primary">
   <div class="video-primary__wrap-video-overlay">
     <img class="video-primary__image" src="assets/img/card-28.png" alt="Video placeholder">
@@ -971,7 +984,7 @@
 </div>
 </div>
 
-        <div class="user-poll container-notes">
+          <div class="user-poll container-notes">
   <div class="user-poll__top">
     <span class="user-poll__tag">
       Participa
@@ -1049,10 +1062,10 @@
     </div>
   </div>
 </div>
-        <p class="section-note__text container-notes">
-          Después de tres derrotas consecutivas en el Torneo Clausura, Universitario de Deportes regresó al triunfo en la Liga 1 Betsson al vencer a Binacional en el Estadio Monumental. Los cremas contaron con el panameño Alberto Quintero como uno de sus jugadores claves, quien resaltó el objetivo de mejorar la actual posición del club. “Estoy centrado en el día a día, en sacar a la ‘U’ de la zona en la que se encuentra, a mitad de tabla. 
-        </p>
-        <div class="author-info container-notes">
+          <p class="section-note__text container-notes">
+            Después de tres derrotas consecutivas en el Torneo Clausura, Universitario de Deportes regresó al triunfo en la Liga 1 Betsson al vencer a Binacional en el Estadio Monumental. Los cremas contaron con el panameño Alberto Quintero como uno de sus jugadores claves, quien resaltó el objetivo de mejorar la actual posición del club. “Estoy centrado en el día a día, en sacar a la ‘U’ de la zona en la que se encuentra, a mitad de tabla. 
+          </p>
+          <div class="author-info container-notes">
   <div class="author-info__top">
     <figure class="author-info__media">
       <a href="#">
@@ -1097,8 +1110,14 @@
     </a>
   </div>
 </div>
-        <div class="container-notes">
-          <section class="recommended-cards">
+          <div class="banner-mobile">
+  <div class="banner-mobile__content">
+    <span class="banner-mobile__text">Publicidad</span>
+    <img class="banner-mobile__img-mobile" src="https://via.placeholder.com/320x460" alt="Placeholder">
+  </div>
+</div>
+          <div class="container-notes">
+            <section class="recommended-cards">
   <h2 class="recommended-cards__title">Te recomendamos</h2>
   <div class="recommended-cards__container-cards">
     <div class="recommended-cards__container-cards-top">
@@ -1247,7 +1266,7 @@
     </div>
   </div>
 </section>
-          <div class="section-notes-bottom">
+            <div class="section-notes-bottom">
   <div class="section-notes-bottom__top">
     <h3 class="section-notes-bottom__title">Tags</h3>
     <div class="section-notes-bottom__wrap-buttons">
@@ -1386,11 +1405,20 @@
   <div class="setup-newsletter__top">
     <div class="setup-newsletter__top--left">
       <h3 class="setup-newsletter__title">
-        Suscribirte al newsletter de tus noticias preferidas
+        Suscribirte al newsletter de #categoría
       </h3>
       <p class="setup-newsletter__description">
-        Suscríbete a nuestros newsletter y actualiza tus preferencias
+        Todas las novedades del mundo de la (categoria o temas de interés)
       </p>
+      <div class="setup-newsletter__update-disclaimer">
+        <svg width="9" height="9" viewBox="0 0 9 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4.26074 2.10938C4.26074 1.87559 4.43707 1.6875 4.65625 1.6875C4.87543 1.6875 5.05176 1.87559 5.05176 2.10938V4.275L6.45746 5.27344C6.63873 5.40352 6.68817 5.66543 6.55304 5.85879C6.44592 6.05215 6.20038 6.10488 6.0191 5.96074L4.43707 4.83574C4.32666 4.77246 4.26074 4.64062 4.26074 4.48418V2.10938ZM4.65625 0C6.98645 0 8.875 2.01445 8.875 4.5C8.875 6.98555 6.98645 9 4.65625 9C2.32605 9 0.4375 6.98555 0.4375 4.5C0.4375 2.01445 2.32605 0 4.65625 0ZM1.22852 4.5C1.22852 6.51973 2.76276 8.15625 4.65625 8.15625C6.54974 8.15625 8.08398 6.51973 8.08398 4.5C8.08398 2.48027 6.54974 0.84375 4.65625 0.84375C2.76276 0.84375 1.22852 2.48027 1.22852 4.5Z" fill="#2B2B2B"/>
+</svg>
+
+        <span class="setup-newsletter__update-disclaimer-text">
+          Enviado cada martes
+        </span>
+      </div>
     </div>
     <img src="/assets/img/buzon.png" alt="Buzon" class="setup-newsletter__img" width="145" height="146">
   </div>
@@ -1412,26 +1440,31 @@
     <a class="setup-newsletter__condition-link" href="#">políticas de privacidad</a>
   </div>
 </div>
+</div>
 
-  <div class="banner-desktop">
+          </div>
+        </div>
+        <div class="section-note__banner-bottom container">
+          <div class="banner-desktop">
   <div class="banner-desktop__content">
     <span class="banner-desktop__text">Publicidad</span>
     <img class="banner-desktop__img-desktop" src="https://via.placeholder.com/970x200" alt="Placeholder">
   </div>
 </div>
-</div>
-
         </div>
       </div>
+
       <section class="recommended-section container">
   <div class="recommended-section__container">
-    <h2 class="title border-top">Te puede interesar</h2>
+    <h2 class="title border-top">
+      Te puede interesar
+    </h2>
     <div class="recommended-section__wrap-cards">
       <article class="card-primary">
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-8.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1468,7 +1501,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-9.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1505,7 +1538,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-10.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1542,7 +1575,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-11.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1579,7 +1612,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-8.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1616,7 +1649,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-9.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1653,7 +1686,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-10.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1690,7 +1723,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-11.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1726,16 +1759,17 @@
     </div>
   </div>
 </section>
-
       <section class="recommended-section container">
   <div class="recommended-section__container">
-    <h2 class="title border-top">Te puede interesar</h2>
+    <h2 class="title border-top">
+      Ultimas noticias
+    </h2>
     <div class="recommended-section__wrap-cards">
       <article class="card-primary">
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-8.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1772,7 +1806,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-9.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1809,7 +1843,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-10.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1846,7 +1880,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-11.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1883,7 +1917,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-8.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1920,7 +1954,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-9.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1957,7 +1991,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-10.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -1994,7 +2028,7 @@
   <figure class="card-primary__media">
     <a href="#" class="card-primary__img-link">
       <span class="card-primary__picture-placeholder">
-        <img src="../assets/img/card-1.png"
+        <img src="../assets/img/card-11.png"
           alt="Imagen artículo"
           class="card-primary__image"
         />
@@ -2030,12 +2064,6 @@
     </div>
   </div>
 </section>
-
-
-
-
-      
-   
     </main>
     <footer class="footer border-top">
   <div class="container">
@@ -2215,5 +2243,4 @@
       }
     </script>
   </body>
-
 </html>

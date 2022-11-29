@@ -1,6 +1,6 @@
 <article class="card-primary card-primary--note">
   <div class="card-primary__container-image-and-banner">
-    <div class="card-primary__container-left">
+    <div class="card-primary__container-image">
       <figure class="card-primary__media">
         <a href="#" class="card-primary__img-link">
           <span class="card-primary__picture-placeholder">
@@ -15,23 +15,31 @@
         <sergey-slot name="pie-de-foto" />
       </p>
     </div>
-    <!-- <div class="card-primary__container-right">
-      <sergey-import src="banner-desktop">
-        <sergey-template name="desktopRes">300x608</sergey-template>
-      </sergey-import>
+    <div class="card-primary__banner-right-container">
+      <div class="card-primary__banner-right">
+        <sergey-import src="banner-desktop">
+          <sergey-template name="desktopRes">300x608</sergey-template>
+        </sergey-import>
 
-      <sergey-import src="setup-newsletter"></sergey-import>
-    </div> -->
+        <sergey-import src="setup-newsletter">
+          <sergey-template name="title">Suscribirte al newsletter de #categoría</sergey-template>
+          <sergey-template name="description">Todas las novedades del mundo de la (categoria o temas de interés)</sergey-template>
+          <sergey-template name="button">Configurar Newsletter</sergey-template>
+          <sergey-template name="update-disclaimer">Enviado cada martes</sergey-template>
+        </sergey-import>
+      </div>
+    </div>
   </div>
   <div class="card-primary__data">
-    <a href="#" class="card-primary__tag">
-      <sergey-slot name="tag" />
-    </a>
-    <span class="card-primary__point card-primary__point--tag"></span>
-    <a href="#" class="card-primary__tag card-primary__tag--secondary">
-      <sergey-slot name="tag-secondary" />
-    </a>
-
+    <div class="card-primary__wrap-tags">
+      <a href="#" class="card-primary__tag">
+        <sergey-slot name="tag" />
+      </a>
+      <span class="card-primary__point card-primary__point--tag"></span>
+      <a href="#" class="card-primary__tag card-primary__tag--secondary">
+        <sergey-slot name="tag-secondary" />
+      </a>
+    </div>
     <img src="<sergey-slot name="tag-image" />"
       alt="<sergey-slot name="alt-tag-img"/>"
       class="card-primary__tag-image"

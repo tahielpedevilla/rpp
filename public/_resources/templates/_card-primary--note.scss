@@ -13,6 +13,11 @@
     flex-direction: column;
     align-items: flex-start;
     padding: 0;
+
+    @media (min-width: 768px) {
+      margin-left: 90px;
+      margin-right: 137px;
+    }
   }
 
   & .card-primary__title{
@@ -20,19 +25,56 @@
     font-weight: 700;
     font-size: 27px;
     line-height: 30px;
+    @media (min-width: 768px) {
+      padding: 14px 0 40px 0;
+      font-size: 48px;
+      line-height: 58px;
+      color: #000000;
+    }
+  }
+
+  & .card-primary__container-image-and-banner{
+    @media (min-width: 768px) {
+      display: flex;
+    }
+  }
+
+  & .card-primary__container-image{
+    @media (min-width: 768px) {
+      width: 74.6%;
+    }
   }
 
   & .card-primary__picture-placeholder{
     padding-top: 54.7%;
+    @media (min-width: 768px) {
+      padding-top: 56.9%;
+    }
+  }
+
+  & .card-primary__wrap-tags{
+    @media (min-width: 768px) {
+      display: flex;
+      justify-content: center;
+      align-items: baseline;
+    }
+  }
+
+  & .card-primary__tag{
+    @media (min-width: 768px) {
+      font-size: 15px;
+      line-height: 18px;
+    }
   }
   
   & .card-primary__point--tag{
+    margin: 0 8px;
+    color: $texto;
     display: none;
   }
 
   & .card-primary__tag--secondary{
     display: none;
-
   }
 
   & .card-primary__pie-de-foto{
@@ -50,39 +92,34 @@
     }
   }
 
-  & .card-primary__container-image-and-banner{
+  & .card-primary__banner-right-container{
+    max-width: 300px;
+    position: absolute;
+    right: 0;
+    width: 24%;
+  }
+
+  & .card-primary__banner-right{
+    display: none;
     @media (min-width: 768px) {
       display: flex;
-      gap: 23px;
-    }
-
-  }
-
-  & .card-primary__container-left{
-    @media (min-width: 768px) {
-      width: 74%;
+      flex-shrink: 0;
+      flex-direction: column;
     } 
+
+    & .banner-desktop{
+      @media (min-width: 768px) {
+      justify-content: flex-start;
+       height: unset;
+       margin-bottom: 22px;
+      }
+    }
   }
 
-  // & .card-primary__container-right{
-  //   @media (min-width: 768px) {
-  //     width: 300px;
-  //     flex-shrink: 0;
-  //     display: flex;
-  //     flex-direction: column;
-  //     justify-content: center;
-  //   } 
-
-  //   & .banner-desktop{
-  //     @media (min-width: 768px) {
-  //      height: unset;
-  //      margin-bottom: 22px;
-  //     }
-  //   }
-  // }
-
-
-
-  
+  & .setup-newsletter{
+    &__top--left{
+      margin-right: 63px;
+    }
+  }
 }
 

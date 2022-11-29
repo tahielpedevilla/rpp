@@ -7,12 +7,6 @@
     position: relative;
   }
 
-  &__wrap-container{
-    @media (min-width: 768px) {
-      position: relative;
-    }
-  }
-
   &__author{
     margin-top: 18px;
     margin-bottom: 30px;
@@ -198,7 +192,7 @@
     }
   }
 
-  & .widget-player__button-pause svg{
+  & .widget-player__button-pause svg, & .widget-player__button-play svg {
     width: 24px;
     height: 24px;
     @media (min-width: 768px) {

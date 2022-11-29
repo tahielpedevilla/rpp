@@ -1,8 +1,4 @@
 .section-note{
-  font-family: $font_roobert;
-  padding-top: 24px;
-  margin-bottom: 55px;
-
   &__text{
     font-family: $font_roobert;
     font-weight: 400;
@@ -16,31 +12,12 @@
     }
   }
 
-  &__container-block-center{
-    margin-top: 40px;
-    @media (min-width: 768px) {
-      margin-top: 0px;
-    }
-
-  }
-
-  & .recommended{
-    margin-top: 55px;
-
-    & .recommended__container-cards-bottom{
-      display: none;
-      @media (min-width: 768px) {
-        display: flex;
-      }
-    }
-  }
-
   &__text-and-list{
     font-family: $font_roobert;
     margin-top: 46px;
     margin-bottom: 23px;
 
-    & .section-note__text-and-list-title{
+    &-title{
       font-weight: 700;
       font-size: 22px;
       line-height: 29px;
@@ -77,4 +54,50 @@
       }
     }
   }
+  
+  &__banner-bottom{
+    @media (min-width: 768px) {
+      margin-bottom: 57px;
+    }
+  }
+
+  .section-note__top{
+    font-family: $font_roobert;
+    padding-top: 24px;
+    margin-bottom: 55px;
+    @media (min-width: 768px) {
+      padding-top: 23px;
+    }
+  
+    &-container-block-center{
+      margin-top: 40px;
+      @media (min-width: 768px) {
+        margin-top: 0px;
+      }
+    }
+  
+    & .recommended{
+      margin-top: 55px;
+  
+      & .recommended__container-cards-bottom{
+        display: none;
+        @media (min-width: 768px) {
+          display: flex;
+        }
+      }
+    }
+  
+    & .card-primary .card-primary__tag--secondary{
+      @media (min-width: 768px) {
+        display: inline;
+      }
+    }
+     
+    & .card-primary .card-primary__point--tag{
+      @media (min-width: 768px) {
+        display: inline;
+      }
+    }
+  }
 }
+

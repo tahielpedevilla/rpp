@@ -1,5 +1,10 @@
 .recommended-cards {
   font-family: $font_roobert;
+  margin-top: 45px;
+  @media (min-width: 768px) {
+    margin-top: 38px;
+  }
+  
 
   &__title{
     font-weight: 700;
