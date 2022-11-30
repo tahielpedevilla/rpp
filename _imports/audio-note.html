@@ -1,0 +1,28 @@
+<article class="audio-note">
+  <div class="audio-note__top">
+    <div class="audio-note__top-left">
+      <a class="audio-note__tag" href="#"><sergey-slot name="tag"/></a>
+      <h3 class="audio-note__title"><sergey-slot name="title"/></h3>
+    </div>
+    <img class="audio-note__image" src="<sergey-slot name="image-audio"/>" alt="Imagen artículo">
+  </div>
+  <div class="audio-note__bottom">
+    <button class="widget-player__button-play widget-player__button-play--hidden" aria-label="Play/Pause">
+      <sergey-import src="widget-play-icon.html"/>
+    </button>
+    <button class="widget-player__button-pause" aria-label="Play/Pause">
+      <sergey-import src="icon-pause.html"/>
+    </button>
+    <div class="widget-player__progress">
+      <div class="widget-player__progress-bar">
+        <div class="widget-player__progress-bar--current" style="width: 50%;"></div>
+      </div>
+      <div class="widget-player__progress-time">
+        <time class="widget-player__progress-time--total" datetime="12:00">12:00</time>
+      </div>
+    </div>
+  </div>
+</article>
+<p class="audio-note__pie-de-audio">
+  <sergey-slot name="pie-de-audio"/>
+</p>
