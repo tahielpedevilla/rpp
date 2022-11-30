@@ -14,11 +14,16 @@
       <sergey-slot name="pie-de-foto" />
     </p>
   </div>
-
   <div class="card-primary__data">
-    <a href="#" class="card-primary__tag">
-      <sergey-slot name="tag" />
-    </a>
+    <div class="card-primary__container-tags">
+      <a href="#" class="card-primary__tag">
+        <sergey-slot name="tag" />
+      </a>
+      <span class="card-primary__point card-primary__point--display-none"></span>
+      <a href="#" class="card-primary__tag card-primary__tag--secondary">
+        <sergey-slot name="tag-secondary" />
+      </a> 
+    </div>
     <img src="<sergey-slot name="tag-image" />"
       alt="<sergey-slot name="alt-tag-img"/>"
       class="card-primary__tag-image"

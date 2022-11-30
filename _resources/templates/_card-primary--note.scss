@@ -4,6 +4,14 @@
   border-bottom: none;
   position: relative;
 
+  & .card-primary__point--display-none{
+    display: none;
+  }
+
+  & .card-primary__tag--secondary{
+    display: none;
+  }
+
   & .card-primary__info {
     display: none;
   }

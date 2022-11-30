@@ -179,5 +179,65 @@
   
   
   }
+
+  &__single-card{
+    margin: 30px 0px;
+    padding: 20px;
+    border-top: 1px solid #D5D5D5;
+    border-bottom: 1px solid #D5D5D5;
+    display: none;
+    @media (min-width: 768px) {
+      margin: 41px 0 49px 0;
+    }
+
+    & .card-primary-row{
+      border-bottom: none;
+      padding-bottom: 0px;
+
+      &__container{
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 20px;
+        @media (min-width: 768px) {
+          display: flex;
+        }
+      }
+
+      &__title{
+        padding: 10px 0 0px 0;
+        font-size: 14px;
+        line-height: 17px;
+
+        @media (min-width: 768px) {
+          font-size: 18px;
+          line-height: 22px;
+        }
+      }
+
+      &__data{
+        @media (min-width: 768px) {
+          padding: 0;
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+      }
   
+      &__info{
+        display: none;
+      }
+
+      &__media{
+        @media (min-width: 768px) {
+          width: 75px;
+          height: 75px;
+        } 
+      }
+
+      &__picture-placeholder{
+        padding-top: 100%;
+      }
+    }
+  }
 }

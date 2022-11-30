@@ -23,6 +23,21 @@
     align-items: center;
   }
 
+  &__top-title-and-icon{
+    @media (min-width: 768px) {
+      display: flex;
+      gap: 8px;
+    }
+    & svg{
+      display: none;
+      @media (min-width: 768px) {
+        display: inline;
+        width: 13px;
+        height: 18px;
+      }
+    }
+  }
+
   &__top-title{
     font-weight: 700;
     font-size: 17px;
