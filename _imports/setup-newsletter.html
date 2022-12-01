@@ -2,18 +2,24 @@
   <div class="setup-newsletter__top">
     <div class="setup-newsletter__top--left">
       <h3 class="setup-newsletter__title">
-        Suscribirte al newsletter de tus noticias preferidas
+        <sergey-slot name="title"/>
       </h3>
       <p class="setup-newsletter__description">
-        Suscríbete a nuestros newsletter y actualiza tus preferencias
+        <sergey-slot name="description"/>
       </p>
+      <div class="setup-newsletter__update-disclaimer">
+        <sergey-import src="icon-clock"/>
+        <span class="setup-newsletter__update-disclaimer-text">
+          <sergey-slot name="update-disclaimer"/>
+        </span>
+      </div>
     </div>
     <img src="/assets/img/buzon.png" alt="Buzon" class="setup-newsletter__img" width="145" height="146">
   </div>
   <div class="setup-newsletter__buttom">
     <sergey-import src="button-primary-black">
       <sergey-template name="text">
-        Configurar Newsletter
+        <sergey-slot name="button"/>
       </sergey-template>
     </sergey-import>
   </div>

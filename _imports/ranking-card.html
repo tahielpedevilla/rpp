@@ -1,0 +1,39 @@
+<article class="ranking-card">
+  <h2 class="ranking-card__title">
+    <a href="">
+      <sergey-slot name="title" />
+    </a>
+  </h2>
+  <p class="section-note__text">
+    <sergey-slot name="text-top" />
+  </p>
+  <p class="section-note__text">
+    <sergey-slot name="text-bottom" />
+  </p>
+
+  <figure class="ranking-card__media">
+    <a href="#" class="ranking-card__img-link">
+      <span class="ranking-card__picture-placeholder">
+        <img src="<sergey-slot name="image" />" alt="Imagen artículo" class="ranking-card__image">
+      </span>
+    </a>
+  </figure>
+
+  <div class="ranking-card__icons">
+    <a class="ranking-card__icon ranking-card__icon--whatsapp" href="#" target="_blank" rel="noreferrer nofollow">
+      <sergey-import src="icon-whatsapp"/>
+    </a>
+    <a class="ranking-card__icon ranking-card__icon--facebook" href="#" target="_blank" rel="noreferrer nofollow">
+      <sergey-import src="icon-facebook-2.html"/>
+    </a>
+    <a class="ranking-card__icon ranking-card__icon--twitter" href="#" target="_blank" rel="noreferrer nofollow">
+      <sergey-import src="icon-twitter.html"/>
+    </a>
+    <a class="ranking-card__icon ranking-card__icon--gmail" href="#" target="_blank" rel="noreferrer nofollow">
+      <sergey-import src="icon-gmail.html"/>
+    </a>
+    <a class="ranking-card__icon ranking-card__icon--link" href="#" target="_blank" rel="noreferrer nofollow">
+      <sergey-import src="icon-link.html"/>
+    </a>
+  </div>
+</article>

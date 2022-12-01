@@ -1,0 +1,182 @@
+.section-note--opinion{
+
+  & .section-note__top{
+    margin-bottom: 30px;
+
+    & .card-primary{
+
+      &__container-image{
+        display: none;
+      }
+  
+      &__text{
+        display: none;
+      }
+  
+      &__title{
+        padding-bottom: 0;
+      }
+    }
+
+    & .section-audio-note{
+      @media (min-width: 768px){
+        margin-top: 0;
+      }
+     
+      &__author{
+        @media (min-width: 768px){
+          display: none;
+        }
+      }
+
+      &__container{
+        @media (min-width: 768px){
+          margin-left: 0;
+          max-width: 841px;
+        }
+       
+      }
+
+      &__icons{
+        @media (min-width: 768px){
+          top: unset;
+        }
+      }
+    }
+  }
+
+  & .section-audio-note{
+    margin-top: 20px;
+
+    & .banner-mobile{
+      display: none;
+    }
+
+    &__author{
+      margin-top: 0;
+    }
+
+    & .audio-note{
+      display: none;
+    }
+
+    & .audio-note__pie-de-audio{
+      display: none;
+    }
+
+    & .news-audio-player{
+      margin-top: 20px;
+      margin-bottom: 30px;
+      @media (min-width: 768px){
+        margin-top: 31px;
+        margin-bottom: 50px;
+      }
+    }
+
+    & .section-audio-note__icons{
+      margin: 0;
+    }
+  }
+
+  & .section-note__top-container-block-center{
+    & .section-note__text{
+      margin-top: 30px;
+      @media (min-width: 768px){
+        margin-bottom: 30px;
+      }
+
+    }
+
+    & .section-note__text:first-of-type {
+      @media (min-width: 768px){
+        margin-top: 0px;
+      }
+
+    }
+  }
+
+  & .audio-note{
+    &__pie-de-audio{
+      margin-bottom: 30px;
+      @media (min-width: 768px){
+        margin-bottom: 54px;
+      }
+    }
+    
+  }
+
+  & .section-note__card-primary--center{
+    margin-bottom: 30px;
+
+    & .card-primary{
+      margin-bottom: 30px;
+
+      &__data{
+        display: none;
+      }
+  
+      &__media{
+        margin: 0 -20px;
+        @media (min-width: 768px){
+          margin: 0;
+        }
+      }
+  
+      &__picture-placeholder{
+        border-radius: 0;
+      }
+    }
+  }
+
+  & .section-notes-bottom{
+    margin-bottom: 30px;
+    @media (min-width: 768px) {
+      margin-bottom: 46px;
+    }
+  }
+
+  & .section-note__right{
+    @media (min-width: 768px){
+      margin-top: 15px;
+      flex-direction: column-reverse;
+      gap: 15px;
+    }
+  }
+}
+
+.section-note-title--opinion{
+  @media (min-width: 768px) {
+    font-family: $font_roobert;
+    margin-top: 25px;
+    margin-bottom:30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  & .section-note-title__container{
+    @media (min-width: 768px) {
+      margin: 0;
+      max-width: unset;
+    }
+  }
+
+  & .section-note-title__title{
+    @media (min-width: 768px){
+      margin-top: 0;
+    }
+  }
+
+  & .section-audio-note__author{
+    @media (min-width: 768px){
+      margin: 0px;
+    }
+  }
+
+  & .section-audio-note__author-image {
+    @media (min-width: 768px){
+      width: 107px;
+      height: 107px;
+    }
+  }
+}

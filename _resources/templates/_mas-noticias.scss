@@ -171,9 +171,12 @@
         margin-bottom: 20px;
       }
 
-      &>.setup-newsletter .button-primary-black__text {
+      & .setup-newsletter .button-primary-black__text {
         flex-shrink: unset;
+      }
 
+      & .setup-newsletter__update-disclaimer{
+        display: none;
       }
     }
   }

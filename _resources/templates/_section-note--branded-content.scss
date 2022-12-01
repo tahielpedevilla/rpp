@@ -1,0 +1,164 @@
+.section-note--branded-content{
+
+  & .thanks-sponsor{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-top: 0;
+    margin-bottom: 30px;
+
+    &__text{
+      font-size: 13px;
+      line-height: 16px;
+      color: #000000;
+    }
+
+    &__sponsor{
+      padding: 14px 37px 15px 45px;
+    }
+  }
+
+  & .section-note__top{
+    margin-top: 20px;
+    @media (min-width: 768px) {
+      margin-top: 0px;
+    }
+
+
+
+    & .setup-newsletter{
+      margin-top: 30px;
+      @media (min-width: 768px) {
+        display: none;
+      }
+
+      &__update-disclaimer{
+        margin-bottom: 14px;
+      }
+
+      &__buttom{
+        margin-top: 0;
+      }
+
+    }
+
+    & .thanks-sponsor{
+      @media (min-width: 768px) {
+        display: none;
+      }
+     
+    }
+  }
+
+  & .section-note__top-container-block-center{
+    & .section-note__text{
+      margin-top: 30px;
+    }
+  }
+
+  & .card-primary{
+    margin-bottom: 30px;
+
+
+    &__container-tags{
+      display: none;
+    }
+    &__title{
+      padding-top: 0;
+    }
+
+  }
+
+  & .section-audio-note{
+
+    & .banner-mobile{
+      display: none;
+    }
+
+  }
+
+  & .section-note-video{
+    & .section-note__text--display-none{
+      display: none;
+    }
+
+    & .featured-phrase{
+      margin-top: 40px;
+    }
+
+    &__single-card{
+      display: flex;
+    }
+  }
+
+  & .section-notes-bottom{
+    & .setup-newsletter{
+      display: none;
+    }
+  }
+
+}
+
+.section-note-title--branded-content{
+
+  @media (min-width: 768px) {
+    margin-top: 30px;
+    flex-direction: column;
+  }
+
+  & .thanks-sponsor{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-top: 0;
+    margin-bottom: 0px;
+
+    &__text{
+      font-size: 13px;
+      line-height: 16px;
+      color: #000000;
+    }
+
+    &__sponsor{
+      padding: 14px 37px 15px 45px;
+    }
+  }
+
+  & .section-note-title__title{
+    @media (min-width: 768px) {
+      margin-top: 20px;
+    }
+
+  }
+
+
+
+}
+
+
+.hero-topics-section--nota-branded-content{
+
+  & .hero-topics-section__buttons{
+    display: none;
+  }
+
+  & .hero-topics-section__icons{
+    margin-bottom: 0px;
+  }
+
+  & .hero-topics-section__container{
+    padding-bottom: 89px;
+    @media (min-width: 768px) {
+      padding-top: 92px;
+      padding-bottom: 80px;
+    }
+  }
+
+  & .hero-topics-section__background-decoration-img{
+    @media (min-width: 768px) {
+      height: 399px;
+    }
+  }
+}
+
+
