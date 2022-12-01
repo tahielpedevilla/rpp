@@ -1,0 +1,36 @@
+<article class="article-fotogaleria">
+  <figure class="article-fotogaleria__media">
+    <a href="#" class="article-fotogaleria__img-link">
+      <span class="article-fotogaleria__picture-placeholder">
+        <img src="<sergey-slot name="image"/>" alt="Imagen Artículo" class="article-fotogaleria__image">
+      </span>
+    </a>
+  </figure>
+  <div class="article-fotogaleria__wrap-content">
+    <div class="article-fotogaleria__texts">
+      <span class="article-fotogaleria__number-of-pages"><sergey-slot name="number-of-pages"/></span>
+      <p class="article-fotogaleria__text">
+        <sergey-slot name="text"/>
+      </p>
+      <span class="article-fotogaleria__source">Fuente: AFP</span>
+    </div>
+
+    <div class="article-fotogaleria__icons">
+      <a class="article-fotogaleria__icon article-fotogaleria__icon--whatsapp" href="#" target="_blank" rel="noreferrer nofollow">
+        <sergey-import src="icon-whatsapp"/>
+      </a>
+      <a class="article-fotogaleria__icon article-fotogaleria__icon--facebook" href="#" target="_blank" rel="noreferrer nofollow">
+        <sergey-import src="icon-facebook-2"/>
+      </a>
+      <a class="article-fotogaleria__icon article-fotogaleria__icon--twitter" href="#" target="_blank" rel="noreferrer nofollow">
+        <sergey-import src="icon-twitter"/>
+      </a>
+      <a class="article-fotogaleria__icon article-fotogaleria__icon--gmail" href="#" target="_blank" rel="noreferrer nofollow">
+        <sergey-import src="icon-gmail"/>
+      </a>
+      <a class="article-fotogaleria__icon article-fotogaleria__icon--link" href="#" target="_blank" rel="noreferrer nofollow">
+        <sergey-import src="icon-link"/>
+      </a>
+    </div>
+  </div>
+</article>

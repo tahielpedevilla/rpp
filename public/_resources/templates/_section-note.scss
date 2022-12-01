@@ -5,6 +5,7 @@
   }
 
   &-title{
+    font-family: $font_roobert;
     display: none;
     @media (min-width: 768px) {
       display: flex;
